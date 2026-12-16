@@ -145,6 +145,34 @@ Onaydan sonra `hyperframes snapshot` veya ayrı bir kompozisyonla PNG olarak ç�
    ve kapak çıkarma.**
 6. Final: `npx hyperframes render` → MP4 + kapak PNG, ikisini de `SendUserFile` ile ilet.
 
+## 8b. Belgeden Reels akışı (kullanıcının varsayılan akışı)
+
+Kullanıcı belge atar (PDF, makale, not, ekran görüntüsü, kod, link) → Claude metin yazar →
+kullanıcı o metni **kendi sesiyle** kaydedip atar → Claude videoyu kurar.
+
+1. **Belgeyi oku**, ana fikri ve 2–4 destek noktasını çıkar. Rakamları, adları, yılları
+   belgeden doğrula; belgede olmayan iddia ekleme.
+2. **Hedef süreyi sor** (ör. 30 / 45 / 60 / 90 sn) ve metni ona göre yaz. Türkçe konuşma hızı
+   ≈ 2.3 kelime/sn: 30 sn ≈ 65–75 kelime, 45 sn ≈ 100–110, 60 sn ≈ 130–145, 90 sn ≈ 195–210.
+3. **Metni teslim et** (dosya olarak da: `reels/<proje>/SCRIPT.md`), iki ayrı katman:
+   - *Okunacak metin*: sadece kullanıcının söyleyeceği cümleler, konuşma dilinde, kısa
+     cümleler, ilk 2–3 saniyede net bir giriş cümlesi (soru kalıbı/clickbait değil), sonda
+     kısa bir kapanış. §2'deki slop ifadeler yasak. Teknik terimlerin okunuşu belirsizse
+     parantezde yaz.
+   - *Sahne notları*: her cümlenin yanında hangi görsel/diyagram/ikon geleceği (taslak).
+   Tahmini süreyi yaz. Kullanıcı metni onaylayana kadar düzelt.
+4. **Kayıt ricası**: sessiz ortamda, telefon ağza ~20 cm, metne sadık, cümleler arası doğal
+   duraklama; mp3/m4a/wav, tek dosya. Hata yaparsa cümleyi baştan okuyabilir, Claude keser.
+5. **Ses gelince**: transkript al (§5), **onaylı metinle hizala** — altyazı metni whisper'dan
+   değil onaylı metinden gelir, whisper sadece zamanlamayı verir. Tekrarlanan/hatalı
+   denemeleri ve uzun sessizlikleri kes (ses efekti, filtre veya ses "iyileştirme" ekleme;
+   sadece kesme ve gerekirse `normalize-audio` ile seviye eşitleme). Metinden sapma varsa
+   storyboard'da göster.
+6. Sonra normal akış: palet (§3) → kapak (§7) → storyboard (§8) → onay → render.
+7. **Teslim**: bulutta çalışıldığı için MP4 ve kapak PNG `SendUserFile` ile indirme kartı
+   olarak gönderilir. Kullanıcının bilgisayarından bir klasör bağlıysa
+   (`list_computer_folders`), dosyalar doğrudan oraya da kaydedilir.
+
 ## 9. Bitirmeden önce kontrol listesi
 
 - [ ] Tüm metinler Newsreader (lint temiz, fallback serif görünmüyor, Türkçe karakterler doğru)
