@@ -5,3 +5,4 @@ Kurallar: `.claude/skills/reels-edit/SKILL.md`.
 
 | Tarih | Video | Palet |
 |---|---|---|
+| 2026-12-18 | Sağlık asistanı serisi (3 bölüm) | Laboratuvar |
