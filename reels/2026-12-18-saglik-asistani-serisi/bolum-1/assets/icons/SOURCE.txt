@@ -1,0 +1,1 @@
+Icons: Lucide (lucide-static 1.94.0), ISC License, https://lucide.dev

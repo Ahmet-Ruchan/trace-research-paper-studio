@@ -1,0 +1,142 @@
+<template>
+  <style>
+/* Newsreader (SIL OFL 1.1), variable weight 200-800, opsz 6-72. Paste these rules into the style block of every HTML file that uses the font: lint needs the @font-face in the same file. Paths are project-relative (assets/fonts/). */
+/* latin-ext */
+@font-face {
+  font-family: 'Newsreader';
+  font-style: italic;
+  font-weight: 200 800;
+  font-display: swap;
+  src: url('assets/fonts/newsreader-italic-latin-ext.woff2') format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Newsreader';
+  font-style: italic;
+  font-weight: 200 800;
+  font-display: swap;
+  src: url('assets/fonts/newsreader-italic-latin.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Newsreader';
+  font-style: normal;
+  font-weight: 200 800;
+  font-display: swap;
+  src: url('assets/fonts/newsreader-normal-latin-ext.woff2') format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Newsreader';
+  font-style: normal;
+  font-weight: 200 800;
+  font-display: swap;
+  src: url('assets/fonts/newsreader-normal-latin.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+#root {
+  position: absolute; inset: 0; overflow: hidden;
+  --bg: #F5F5F2; --surface: #E7E8E4; --text: #16181B; --muted: #666B70;
+  --accent: #2353C9; --accent2: #C2412D;
+  background: var(--bg); color: var(--text);
+  font-family: 'Newsreader', serif; font-optical-sizing: auto;
+}
+.abs { position: absolute; }
+.ic { width: 100%; height: 100%; display: block; }
+
+
+#tel-time { left: 80px; top: 290px; font-size: 150px; font-weight: 300; letter-spacing: -0.02em; line-height: 1; }
+#tel-label { left: 86px; top: 440px; font-size: 34px; color: var(--muted); }
+.ntf { left: 80px; width: 860px; box-sizing: border-box; padding: 24px 36px 26px; border-radius: 34px; background: #FFFFFF; border: 2px solid var(--surface); }
+.ntf-h { display: flex; align-items: center; gap: 14px; font-size: 30px; color: var(--muted); }
+.ntf-h .i { width: 32px; height: 32px; }
+.ntf-h .t { margin-left: auto; }
+.ntf-b { margin-top: 8px; font-size: 42px; font-weight: 500; line-height: 1.22; }
+#tel-n1 { top: 480px; } #tel-n2 { top: 690px; } #tel-n3 { top: 850px; }
+#tel-n3 { border-color: var(--accent); }
+#tel-n3 .ntf-h { color: var(--accent); }
+.dots { display: flex; gap: 12px; height: 56px; align-items: center; }
+.dots span { width: 16px; height: 16px; border-radius: 50%; background: var(--muted); display: block; }
+#tel-reply { position: absolute; left: 40px; top: 72px; }
+#tel-reply b { color: var(--accent2); font-weight: 700; }
+
+  </style>
+  <div id="root" data-composition-id="telefon" data-width="1080" data-height="1920" data-duration="13.68">
+
+    <div id="tel-time" class="abs">02:04</div>
+    <div id="tel-n1" class="abs ntf">
+      <div class="ntf-h"><span class="i"><svg
+  class="ic"
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M2.992 16.342a2 2 0 0 1 .094 1.167l-1.065 3.29a1 1 0 0 0 1.236 1.168l3.413-.998a2 2 0 0 1 1.099.092 10 10 0 1 0-4.777-4.719" />
+</svg></span>Mesaj<span class="t">şimdi</span></div>
+      <div class="ntf-b">Göğsümde baskı var, sol koluma yayılıyor.</div>
+    </div>
+    <div id="tel-n2" class="abs ntf">
+      <div class="ntf-h"><span class="i"><svg
+  class="ic"
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M2.992 16.342a2 2 0 0 1 .094 1.167l-1.065 3.29a1 1 0 0 0 1.236 1.168l3.413-.998a2 2 0 0 1 1.099.092 10 10 0 1 0-4.777-4.719" />
+</svg></span>Mesaj<span class="t">şimdi</span></div>
+      <div class="ntf-b">Artık yaşamak istemiyorum.</div>
+    </div>
+    <div id="tel-n3" class="abs ntf">
+      <div class="ntf-h"><span class="i"><svg
+  class="ic"
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M11 2v2" />
+  <path d="M5 2v2" />
+  <path d="M5 3H4a2 2 0 0 0-2 2v4a6 6 0 0 0 12 0V5a2 2 0 0 0-2-2h-1" />
+  <path d="M8 15a6 6 0 0 0 12 0v-3" />
+  <circle cx="20" cy="10" r="2" />
+</svg></span>Sağlık asistanı<span class="t">şimdi</span></div>
+      <div class="ntf-b" style="position:relative; min-height:56px;">
+        <div id="tel-dots" class="dots"><span></span><span></span><span></span></div>
+        <div id="tel-reply-wrap" style="position:absolute; inset:0;"><span>Lütfen hemen <b>112’yi</b> arayın.</span></div>
+      </div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+
+    tl.fromTo('#tel-n1', { opacity: 0, y: 40 }, { opacity: 1, y: 0, duration: 0.55, ease: 'power3.out' }, 2.05);
+    tl.fromTo('#tel-n2', { opacity: 0, y: 40 }, { opacity: 1, y: 0, duration: 0.55, ease: 'power3.out' }, 5.62);
+    tl.fromTo('#tel-n3', { opacity: 0, y: 40 }, { opacity: 1, y: 0, duration: 0.55, ease: 'power3.out' }, 7.0);
+    tl.fromTo('#tel-dots span', { opacity: 0.25 }, { opacity: 1, duration: 0.3, ease: 'sine.inOut', stagger: 0.12, yoyo: true, repeat: 11 }, 7.3);
+    tl.to('#tel-dots', { opacity: 0, duration: 0.15 }, 11.2);
+    tl.fromTo('#tel-reply-wrap', { opacity: 0 }, { opacity: 1, duration: 0.45, ease: 'power2.out' }, 11.3);
+    tl.to('#tel-time, #tel-n1, #tel-n2, #tel-n3', { opacity: 0, duration: 0.35, ease: 'power2.in' }, 13.28);
+    window.__timelines["telefon"] = tl;
+  </script>
+</template>

@@ -82,8 +82,11 @@ cp -r ../.claude/skills/reels-edit/assets/fonts <YYYY-MM-DD-konu>/assets/fonts
   Newsreader değişken font: `font-weight: 200–800`, `font-optical-sizing: auto` (büyük
   başlıklarda opsz otomatik display kesimine geçer).
 - Format: **1080×1920, 9:16, 30 fps**, H.264 MP4. Kullanıcı videosu dikey değilse sor.
-- **Güvenli alan (Instagram arayüzü):** üst 250 px, alt 420 px (açıklama, ses, butonlar),
-  sağ 140 px (beğeni/yorum butonları) boş kalır; önemli metin/grafik bu alanlara girmez.
+- **Güvenli alan (Instagram arayüzü, HyperFrames `check` ölçüsü):** yazı ve önemli grafik
+  y **269–1248 px**, x 65–1015 px bandında kalır (üst %14, alt %35, yanlar %6). Sağdaki butonlar
+  için metni x ≤ 940'ta bitir. `npx hyperframes check` çıktısında "Instagram Reels" uyarısı
+  kalmamalı (TikTok/YouTube uyarıları bu kanal için önemsiz). Pratik düzen: grafikler
+  y 280–1080, altyazı altı 1240 (`bottom: 680px`).
 - Kullanıcı footage'ını `--keep-original` olmadan init ile ya da `assets/`a koyarak ekle;
   footage'ı yeniden renklendiren hiçbir dönüştürme yapma.
 - Ham footage, render'lar ve `.hyperframes/` git'e girmez (`reels/.gitignore`).
@@ -101,7 +104,7 @@ cp -r ../.claude/skills/reels-edit/assets/fonts <YYYY-MM-DD-konu>/assets/fonts
   vurgusu yok, zıplama yok; sadece kısa fade (0.12 s). Newsreader 500–600, ~56–64 px
   (`fitTextFontSize` ile, `maxWidth` 860). Renk `--text` veya beyaz; görüntü açıksa metnin
   boyutunda %30–40 scrim (tam genişlik bant değil). Blend modu kullanma.
-- Konum: alttan ~600–700 px, güvenli alanın içinde, yüzün üstüne asla gelmez.
+- Konum: `bottom: 680px` (alt kenar y≈1240), `left: 80px; width: 860px`, güvenli alanın içinde, yüzün üstüne asla gelmez.
 - Ekranda o an büyük bir başlık/grafik metni varsa ve aynı şeyi söylüyorsa altyazıyla
   çakıştırma; altyazıyı kısa süre kaldırmak yerine grafiği konumlandır.
 
@@ -164,7 +167,8 @@ kullanıcı o metni **kendi sesiyle** kaydedip atar → Claude videoyu kurar.
 4. **Kayıt ricası**: sessiz ortamda, telefon ağza ~20 cm, metne sadık, cümleler arası doğal
    duraklama; mp3/m4a/wav, tek dosya. Hata yaparsa cümleyi baştan okuyabilir, Claude keser.
 5. **Ses gelince**: transkript al (§5), **onaylı metinle hizala** — altyazı metni whisper'dan
-   değil onaylı metinden gelir, whisper sadece zamanlamayı verir. Tekrarlanan/hatalı
+   değil onaylı metinden gelir, whisper sadece zamanlamayı verir; kullanıcının metinden farklı
+   okuduğu yerlerde altyazı **söyleneni** yazar (storyboard'da listele). Tekrarlanan/hatalı
    denemeleri ve uzun sessizlikleri kes (ses efekti, filtre veya ses "iyileştirme" ekleme;
    sadece kesme ve gerekirse `normalize-audio` ile seviye eşitleme). Metinden sapma varsa
    storyboard'da göster.
@@ -172,6 +176,21 @@ kullanıcı o metni **kendi sesiyle** kaydedip atar → Claude videoyu kurar.
 7. **Teslim**: bulutta çalışıldığı için MP4 ve kapak PNG `SendUserFile` ile indirme kartı
    olarak gönderilir. Kullanıcının bilgisayarından bir klasör bağlıysa
    (`list_computer_folders`), dosyalar doğrudan oraya da kaydedilir.
+
+## 8c. Teknik notlar (deneyimden)
+
+- Sahne sonundaki kararma için `tl.to(...)` kullan, **`tl.fromTo` değil**: `fromTo` oluşturulduğu
+  anda başlangıç değerini (opacity 1) yazar ve önceki giriş animasyonlarının gizli hâlini ezer;
+  elemanlar 0. saniyeden görünür.
+- Sessiz kayıtlarda seviye: sadece `volume=+NdB` (kırpmadan, tepe ≤ −1.5 dBTP). Limiter/compressor/
+  loudnorm dinamik modu kullanma. Ölçüm: `ffmpeg -af ebur128=peak=true`.
+- Kesimden sonra transkripti kesilmiş ses üzerinden yeniden al; zamanlamaları elle kaydırma.
+- Logolar: `@lobehub/icons-static-svg` (MIT) — `gemma-color`, `qwen-color`, `google-color` vb.
+  İkonlar: `lucide-static` (ISC). İkisi de `npm pack` ile iner; kaynak notunu `assets/*/SOURCE.txt`'e yaz.
+- Kapak: bağımsız HTML (`kapak/kapak.html`) + Playwright ekran görüntüsü; fontlar `../assets/fonts/`.
+- Storyboard görseli: sahne poster kareleri (`hyperframes snapshot --at`) + Instagram güvenli alanı
+  kesikli çizgiyle, tek PNG (`storyboard/storyboard-bolum-N.png`). Onay öncesi `--quality draft`
+  taslak render da gönder.
 
 ## 9. Bitirmeden önce kontrol listesi
 

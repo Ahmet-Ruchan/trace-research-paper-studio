@@ -1,0 +1,479 @@
+<template>
+  <style>
+/* Newsreader (SIL OFL 1.1), variable weight 200-800, opsz 6-72. Paste these rules into the style block of every HTML file that uses the font: lint needs the @font-face in the same file. Paths are project-relative (assets/fonts/). */
+/* latin-ext */
+@font-face {
+  font-family: 'Newsreader';
+  font-style: italic;
+  font-weight: 200 800;
+  font-display: swap;
+  src: url('assets/fonts/newsreader-italic-latin-ext.woff2') format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Newsreader';
+  font-style: italic;
+  font-weight: 200 800;
+  font-display: swap;
+  src: url('assets/fonts/newsreader-italic-latin.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Newsreader';
+  font-style: normal;
+  font-weight: 200 800;
+  font-display: swap;
+  src: url('assets/fonts/newsreader-normal-latin-ext.woff2') format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Newsreader';
+  font-style: normal;
+  font-weight: 200 800;
+  font-display: swap;
+  src: url('assets/fonts/newsreader-normal-latin.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+#root {
+  position: absolute; inset: 0; overflow: hidden;
+  --bg: #F5F5F2; --surface: #E7E8E4; --text: #16181B; --muted: #666B70;
+  --accent: #2353C9; --accent2: #C2412D;
+  background: var(--bg); color: var(--text);
+  font-family: 'Newsreader', serif; font-optical-sizing: auto;
+}
+.abs { position: absolute; }
+.ic { width: 100%; height: 100%; display: block; }
+
+
+#par-h { left: 80px; top: 290px; font-size: 40px; color: var(--muted); display: flex; gap: 36px; align-items: center; }
+#par-h .sw { display: inline-block; width: 26px; height: 40px; vertical-align: middle; margin-right: 12px; border-radius: 4px; }
+.pr { left: 80px; width: 860px; }
+.pr-h { display: flex; align-items: center; gap: 18px; height: 72px; }
+.pr-h .lg { width: 60px; height: 60px; }
+.pr-h .n { font-size: 50px; font-weight: 600; }
+.pr-h .num { margin-left: auto; font-size: 36px; color: var(--muted); }
+.pr-h .act { color: var(--accent); font-weight: 600; }
+.bar { display: flex; gap: 2px; margin-top: 18px; height: 58px; }
+.sg { width: 22px; height: 58px; box-sizing: border-box; border: 2px solid #B9BCB8; border-radius: 4px; background: transparent; display: block; }
+#par-moe { left: 80px; top: 590px; width: 860px; }
+#par-moe .k { font-size: 38px; color: var(--muted); margin-bottom: 22px; }
+#par-moe .g { display: grid; grid-template-columns: repeat(13, 56px); gap: 10px 10px; }
+.pp { width: 56px; height: 56px; color: #A9ACA8; display: block; }
+
+  </style>
+  <div id="root" data-composition-id="parametre" data-width="1080" data-height="1920" data-duration="15.76">
+
+    <div id="par-h" class="abs"><span><span class="sw" style="border:2px solid #B9BCB8"></span>toplam parametre</span><span><span class="sw" style="background:var(--accent)"></span>her kelimede çalışan</span></div>
+    
+    <div id="par-r1" class="abs pr" style="top:390px">
+      <div class="pr-h"><img class="lg" src="assets/logos/gemma-color.svg" alt="" /><span class="n">MedGemma 2</span><span class="num"><span id="par-r1-tot">26 milyar</span> · <span id="par-r1-act" class="act">—</span></span></div>
+      <div id="par-r1-bar" class="bar"><i class="sg"></i><i class="sg"></i><i class="sg"></i><i class="sg"></i><i class="sg"></i><i class="sg"></i><i class="sg"></i><i class="sg"></i><i class="sg"></i><i class="sg"></i><i class="sg"></i><i class="sg"></i><i class="sg"></i><i class="sg"></i><i class="sg"></i><i class="sg"></i><i class="sg"></i><i class="sg"></i><i class="sg"></i><i class="sg"></i><i class="sg"></i><i class="sg"></i><i class="sg"></i><i class="sg"></i><i class="sg"></i><i class="sg"></i></div>
+    </div>
+    <div id="par-moe" class="abs"><div class="k">Uzmanlar karışımı (MoE)</div><div class="g"><span class="pp"><svg
+  class="ic"
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <circle cx="12" cy="8" r="5" />
+  <path d="M20 21a8 8 0 0 0-16 0" />
+</svg></span><span class="pp"><svg
+  class="ic"
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <circle cx="12" cy="8" r="5" />
+  <path d="M20 21a8 8 0 0 0-16 0" />
+</svg></span><span class="pp"><svg
+  class="ic"
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <circle cx="12" cy="8" r="5" />
+  <path d="M20 21a8 8 0 0 0-16 0" />
+</svg></span><span class="pp"><svg
+  class="ic"
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <circle cx="12" cy="8" r="5" />
+  <path d="M20 21a8 8 0 0 0-16 0" />
+</svg></span><span class="pp"><svg
+  class="ic"
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <circle cx="12" cy="8" r="5" />
+  <path d="M20 21a8 8 0 0 0-16 0" />
+</svg></span><span class="pp"><svg
+  class="ic"
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <circle cx="12" cy="8" r="5" />
+  <path d="M20 21a8 8 0 0 0-16 0" />
+</svg></span><span class="pp"><svg
+  class="ic"
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <circle cx="12" cy="8" r="5" />
+  <path d="M20 21a8 8 0 0 0-16 0" />
+</svg></span><span class="pp"><svg
+  class="ic"
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <circle cx="12" cy="8" r="5" />
+  <path d="M20 21a8 8 0 0 0-16 0" />
+</svg></span><span class="pp"><svg
+  class="ic"
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <circle cx="12" cy="8" r="5" />
+  <path d="M20 21a8 8 0 0 0-16 0" />
+</svg></span><span class="pp"><svg
+  class="ic"
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <circle cx="12" cy="8" r="5" />
+  <path d="M20 21a8 8 0 0 0-16 0" />
+</svg></span><span class="pp"><svg
+  class="ic"
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <circle cx="12" cy="8" r="5" />
+  <path d="M20 21a8 8 0 0 0-16 0" />
+</svg></span><span class="pp"><svg
+  class="ic"
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <circle cx="12" cy="8" r="5" />
+  <path d="M20 21a8 8 0 0 0-16 0" />
+</svg></span><span class="pp"><svg
+  class="ic"
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <circle cx="12" cy="8" r="5" />
+  <path d="M20 21a8 8 0 0 0-16 0" />
+</svg></span><span class="pp"><svg
+  class="ic"
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <circle cx="12" cy="8" r="5" />
+  <path d="M20 21a8 8 0 0 0-16 0" />
+</svg></span><span class="pp"><svg
+  class="ic"
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <circle cx="12" cy="8" r="5" />
+  <path d="M20 21a8 8 0 0 0-16 0" />
+</svg></span><span class="pp"><svg
+  class="ic"
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <circle cx="12" cy="8" r="5" />
+  <path d="M20 21a8 8 0 0 0-16 0" />
+</svg></span><span class="pp"><svg
+  class="ic"
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <circle cx="12" cy="8" r="5" />
+  <path d="M20 21a8 8 0 0 0-16 0" />
+</svg></span><span class="pp"><svg
+  class="ic"
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <circle cx="12" cy="8" r="5" />
+  <path d="M20 21a8 8 0 0 0-16 0" />
+</svg></span><span class="pp"><svg
+  class="ic"
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <circle cx="12" cy="8" r="5" />
+  <path d="M20 21a8 8 0 0 0-16 0" />
+</svg></span><span class="pp"><svg
+  class="ic"
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <circle cx="12" cy="8" r="5" />
+  <path d="M20 21a8 8 0 0 0-16 0" />
+</svg></span><span class="pp"><svg
+  class="ic"
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <circle cx="12" cy="8" r="5" />
+  <path d="M20 21a8 8 0 0 0-16 0" />
+</svg></span><span class="pp"><svg
+  class="ic"
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <circle cx="12" cy="8" r="5" />
+  <path d="M20 21a8 8 0 0 0-16 0" />
+</svg></span><span class="pp"><svg
+  class="ic"
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <circle cx="12" cy="8" r="5" />
+  <path d="M20 21a8 8 0 0 0-16 0" />
+</svg></span><span class="pp"><svg
+  class="ic"
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <circle cx="12" cy="8" r="5" />
+  <path d="M20 21a8 8 0 0 0-16 0" />
+</svg></span><span class="pp"><svg
+  class="ic"
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <circle cx="12" cy="8" r="5" />
+  <path d="M20 21a8 8 0 0 0-16 0" />
+</svg></span><span class="pp"><svg
+  class="ic"
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <circle cx="12" cy="8" r="5" />
+  <path d="M20 21a8 8 0 0 0-16 0" />
+</svg></span></div></div>
+    
+    <div id="par-r2" class="abs pr" style="top:600px">
+      <div class="pr-h"><img class="lg" src="assets/logos/gemma-color.svg" alt="" /><span class="n">Gemma 4</span><span class="num"><span id="par-r2-tot">31 milyar</span> · <span id="par-r2-act" class="act">—</span></span></div>
+      <div id="par-r2-bar" class="bar"><i class="sg"></i><i class="sg"></i><i class="sg"></i><i class="sg"></i><i class="sg"></i><i class="sg"></i><i class="sg"></i><i class="sg"></i><i class="sg"></i><i class="sg"></i><i class="sg"></i><i class="sg"></i><i class="sg"></i><i class="sg"></i><i class="sg"></i><i class="sg"></i><i class="sg"></i><i class="sg"></i><i class="sg"></i><i class="sg"></i><i class="sg"></i><i class="sg"></i><i class="sg"></i><i class="sg"></i><i class="sg"></i><i class="sg"></i><i class="sg"></i><i class="sg"></i><i class="sg"></i><i class="sg"></i><i class="sg"></i></div>
+    </div>
+    
+    <div id="par-r3" class="abs pr" style="top:810px">
+      <div class="pr-h"><img class="lg" src="assets/logos/qwen-color.svg" alt="" /><span class="n">Qwen4</span><span class="num"><span id="par-r3-tot">35 milyar</span> · <span id="par-r3-act" class="act">—</span></span></div>
+      <div id="par-r3-bar" class="bar"><i class="sg"></i><i class="sg"></i><i class="sg"></i><i class="sg"></i><i class="sg"></i><i class="sg"></i><i class="sg"></i><i class="sg"></i><i class="sg"></i><i class="sg"></i><i class="sg"></i><i class="sg"></i><i class="sg"></i><i class="sg"></i><i class="sg"></i><i class="sg"></i><i class="sg"></i><i class="sg"></i><i class="sg"></i><i class="sg"></i><i class="sg"></i><i class="sg"></i><i class="sg"></i><i class="sg"></i><i class="sg"></i><i class="sg"></i><i class="sg"></i><i class="sg"></i><i class="sg"></i><i class="sg"></i><i class="sg"></i><i class="sg"></i><i class="sg"></i><i class="sg"></i><i class="sg"></i></div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+
+    const seg = (sel) => gsap.utils.toArray(sel);
+    tl.fromTo('#par-h', { opacity: 0 }, { opacity: 1, duration: 0.45, ease: 'power2.out' }, 0.05);
+    tl.fromTo('#par-r1', { opacity: 0, y: 40 }, { opacity: 1, y: 0, duration: 0.55, ease: 'power3.out' }, 0.1);
+    tl.fromTo(seg('#par-r1-bar .sg'), { opacity: 0 }, { opacity: 1, duration: 0.2, stagger: 0.02 }, 0.35);
+    tl.fromTo('#par-r1-act', { opacity: 0 }, { opacity: 1, duration: 0.3 }, 2.70);
+    tl.set('#par-r1-act', { textContent: '4 milyar' }, 2.70);
+    tl.fromTo(seg('#par-r1-bar .sg').slice(0, 4), { backgroundColor: 'rgba(35,83,201,0)', borderColor: '#B9BCB8' }, { backgroundColor: 'rgba(35,83,201,1)', borderColor: '#2353C9', duration: 0.25, stagger: 0.08 }, 3.10);
+    tl.fromTo('#par-moe', { opacity: 0 }, { opacity: 1, duration: 0.45, ease: 'power2.out' }, 4.40);
+    tl.fromTo(seg('#par-moe .pp'), { opacity: 0 }, { opacity: 1, duration: 0.25, stagger: 0.03 }, 4.45);
+    tl.fromTo(seg('#par-moe .pp').slice(0, 4), { color: '#A9ACA8' }, { color: '#2353C9', duration: 0.3, stagger: 0.1 }, 6.65);
+    tl.to('#par-moe', { opacity: 0, duration: 0.3, ease: 'power2.in' }, 8.00);
+    tl.fromTo('#par-r2', { opacity: 0, y: 40 }, { opacity: 1, y: 0, duration: 0.55, ease: 'power3.out' }, 8.50);
+    tl.fromTo(seg('#par-r2-bar .sg'), { opacity: 0 }, { opacity: 1, duration: 0.2, stagger: 0.015 }, 8.75);
+    tl.fromTo(seg('#par-r2-bar .sg'), { backgroundColor: 'rgba(35,83,201,0)', borderColor: '#B9BCB8' }, { backgroundColor: 'rgba(35,83,201,1)', borderColor: '#2353C9', duration: 0.2, stagger: 0.025 }, 10.45);
+    tl.fromTo('#par-r2-act', { opacity: 0 }, { opacity: 1, duration: 0.3 }, 10.45);
+    tl.set('#par-r2-act', { textContent: '31 milyar' }, 10.45);
+    tl.fromTo('#par-r3', { opacity: 0, y: 40 }, { opacity: 1, y: 0, duration: 0.55, ease: 'power3.out' }, 11.72);
+    tl.fromTo(seg('#par-r3-bar .sg'), { opacity: 0 }, { opacity: 1, duration: 0.2, stagger: 0.015 }, 12.00);
+    tl.fromTo(seg('#par-r3-bar .sg').slice(0, 3), { backgroundColor: 'rgba(35,83,201,0)', borderColor: '#B9BCB8' }, { backgroundColor: 'rgba(35,83,201,1)', borderColor: '#2353C9', duration: 0.25, stagger: 0.08 }, 14.82);
+    tl.fromTo('#par-r3-act', { opacity: 0 }, { opacity: 1, duration: 0.3 }, 14.82);
+    tl.set('#par-r3-act', { textContent: '3 milyar' }, 14.82);
+    tl.to('#par-h, #par-r1, #par-r2, #par-r3', { opacity: 0, duration: 0.3, ease: 'power2.in' }, 15.41);
+    window.__timelines["parametre"] = tl;
+  </script>
+</template>

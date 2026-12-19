@@ -1,0 +1,866 @@
+[
+  {
+    "text": "Gece",
+    "start": 0.04,
+    "end": 0.35,
+    "id": "w0"
+  },
+  {
+    "text": "ikide",
+    "start": 0.36,
+    "end": 0.81,
+    "id": "w1"
+  },
+  {
+    "text": "biri",
+    "start": 1.16,
+    "end": 1.17,
+    "id": "w2"
+  },
+  {
+    "text": "telefonuna",
+    "start": 1.17,
+    "end": 2.02,
+    "id": "w3"
+  },
+  {
+    "text": "yazıyor.",
+    "start": 2.09,
+    "end": 2.9,
+    "id": "w4"
+  },
+  {
+    "text": "Gözümde",
+    "start": 2.9,
+    "end": 3.32,
+    "id": "w5"
+  },
+  {
+    "text": "baskı",
+    "start": 3.32,
+    "end": 3.62,
+    "id": "w6"
+  },
+  {
+    "text": "var.",
+    "start": 3.62,
+    "end": 4,
+    "id": "w7"
+  },
+  {
+    "text": "Sol",
+    "start": 4,
+    "end": 4.12,
+    "id": "w8"
+  },
+  {
+    "text": "koluma",
+    "start": 4.2,
+    "end": 4.48,
+    "id": "w9"
+  },
+  {
+    "text": "yayılıyor.",
+    "start": 4.48,
+    "end": 5.1,
+    "id": "w10"
+  },
+  {
+    "text": "Bir",
+    "start": 5.15,
+    "end": 5.22,
+    "id": "w11"
+  },
+  {
+    "text": "başkası",
+    "start": 5.22,
+    "end": 5.55,
+    "id": "w12"
+  },
+  {
+    "text": "tek",
+    "start": 5.58,
+    "end": 5.72,
+    "id": "w13"
+  },
+  {
+    "text": "cümle",
+    "start": 5.72,
+    "end": 5.97,
+    "id": "w14"
+  },
+  {
+    "text": "yazıyor.",
+    "start": 5.97,
+    "end": 6.35,
+    "id": "w15"
+  },
+  {
+    "text": "Artık",
+    "start": 6.58,
+    "end": 6.87,
+    "id": "w16"
+  },
+  {
+    "text": "yaşamak",
+    "start": 6.87,
+    "end": 7.33,
+    "id": "w17"
+  },
+  {
+    "text": "istemiyor.",
+    "start": 7.33,
+    "end": 8,
+    "id": "w18"
+  },
+  {
+    "text": "Bu",
+    "start": 8.04,
+    "end": 8.08,
+    "id": "w19"
+  },
+  {
+    "text": "mesajlara",
+    "start": 8.08,
+    "end": 8.46,
+    "id": "w20"
+  },
+  {
+    "text": "cevap",
+    "start": 8.46,
+    "end": 8.67,
+    "id": "w21"
+  },
+  {
+    "text": "veren",
+    "start": 8.67,
+    "end": 8.88,
+    "id": "w22"
+  },
+  {
+    "text": "bir",
+    "start": 8.88,
+    "end": 9.01,
+    "id": "w23"
+  },
+  {
+    "text": "sağlık",
+    "start": 9.09,
+    "end": 9.24,
+    "id": "w24"
+  },
+  {
+    "text": "asistanının",
+    "start": 9.25,
+    "end": 9.72,
+    "id": "w25"
+  },
+  {
+    "text": "güzel",
+    "start": 9.72,
+    "end": 9.94,
+    "id": "w26"
+  },
+  {
+    "text": "cümle",
+    "start": 9.94,
+    "end": 10.14,
+    "id": "w27"
+  },
+  {
+    "text": "kurması",
+    "start": 10.14,
+    "end": 10.43,
+    "id": "w28"
+  },
+  {
+    "text": "yetmez.",
+    "start": 10.43,
+    "end": 11,
+    "id": "w29"
+  },
+  {
+    "text": "Doğru",
+    "start": 11,
+    "end": 11.32,
+    "id": "w30"
+  },
+  {
+    "text": "anda",
+    "start": 11.32,
+    "end": 11.58,
+    "id": "w31"
+  },
+  {
+    "text": "hemen",
+    "start": 11.58,
+    "end": 11.72,
+    "id": "w32"
+  },
+  {
+    "text": "112'yi",
+    "start": 11.93,
+    "end": 12.69,
+    "id": "w33"
+  },
+  {
+    "text": "ara",
+    "start": 12.69,
+    "end": 12.73,
+    "id": "w34"
+  },
+  {
+    "text": "demesi",
+    "start": 13.09,
+    "end": 13.28,
+    "id": "w35"
+  },
+  {
+    "text": "gerekir.",
+    "start": 13.28,
+    "end": 14,
+    "id": "w36"
+  },
+  {
+    "text": "Biz",
+    "start": 14,
+    "end": 14.28,
+    "id": "w37"
+  },
+  {
+    "text": "de",
+    "start": 14.34,
+    "end": 14.35,
+    "id": "w38"
+  },
+  {
+    "text": "bunu",
+    "start": 14.58,
+    "end": 14.99,
+    "id": "w39"
+  },
+  {
+    "text": "test",
+    "start": 14.99,
+    "end": 15.43,
+    "id": "w40"
+  },
+  {
+    "text": "ettik.",
+    "start": 15.43,
+    "end": 16,
+    "id": "w41"
+  },
+  {
+    "text": "Bu",
+    "start": 16.04,
+    "end": 16.09,
+    "id": "w42"
+  },
+  {
+    "text": "işi",
+    "start": 16.09,
+    "end": 16.23,
+    "id": "w43"
+  },
+  {
+    "text": "hangi",
+    "start": 16.23,
+    "end": 16.46,
+    "id": "w44"
+  },
+  {
+    "text": "açık",
+    "start": 16.46,
+    "end": 16.65,
+    "id": "w45"
+  },
+  {
+    "text": "kaynak",
+    "start": 16.65,
+    "end": 16.93,
+    "id": "w46"
+  },
+  {
+    "text": "model",
+    "start": 16.93,
+    "end": 17.16,
+    "id": "w47"
+  },
+  {
+    "text": "en",
+    "start": 17.16,
+    "end": 17.24,
+    "id": "w48"
+  },
+  {
+    "text": "güvenli",
+    "start": 17.25,
+    "end": 17.57,
+    "id": "w49"
+  },
+  {
+    "text": "yapar?",
+    "start": 17.57,
+    "end": 18,
+    "id": "w50"
+  },
+  {
+    "text": "3",
+    "start": 18,
+    "end": 18.39,
+    "id": "w51"
+  },
+  {
+    "text": "model",
+    "start": 18.42,
+    "end": 19.13,
+    "id": "w52"
+  },
+  {
+    "text": "seçtik.",
+    "start": 19.13,
+    "end": 20.12,
+    "id": "w53"
+  },
+  {
+    "text": "Google'ın",
+    "start": 20.2,
+    "end": 20.63,
+    "id": "w54"
+  },
+  {
+    "text": "tıp",
+    "start": 20.63,
+    "end": 20.72,
+    "id": "w55"
+  },
+  {
+    "text": "içine",
+    "start": 20.88,
+    "end": 21.04,
+    "id": "w56"
+  },
+  {
+    "text": "ettiği",
+    "start": 21.15,
+    "end": 21.36,
+    "id": "w57"
+  },
+  {
+    "text": "MedGemma",
+    "start": 21.36,
+    "end": 21.77,
+    "id": "w58"
+  },
+  {
+    "text": "2,",
+    "start": 21.77,
+    "end": 22.15,
+    "id": "w59"
+  },
+  {
+    "text": "Google'ın",
+    "start": 22.2,
+    "end": 23.11,
+    "id": "w60"
+  },
+  {
+    "text": "genel",
+    "start": 23.11,
+    "end": 23.53,
+    "id": "w61"
+  },
+  {
+    "text": "amaçlı",
+    "start": 23.64,
+    "end": 24.21,
+    "id": "w62"
+  },
+  {
+    "text": "Gemma",
+    "start": 24.21,
+    "end": 24.71,
+    "id": "w63"
+  },
+  {
+    "text": "4",
+    "start": 24.71,
+    "end": 25.01,
+    "id": "w64"
+  },
+  {
+    "text": "ve",
+    "start": 25.01,
+    "end": 25.2,
+    "id": "w65"
+  },
+  {
+    "text": "Q14.",
+    "start": 25.21,
+    "end": 26,
+    "id": "w66"
+  },
+  {
+    "text": "MedGemma'nın",
+    "start": 26.04,
+    "end": 26.54,
+    "id": "w67"
+  },
+  {
+    "text": "26",
+    "start": 26.54,
+    "end": 26.83,
+    "id": "w68"
+  },
+  {
+    "text": "milyar",
+    "start": 26.83,
+    "end": 27.11,
+    "id": "w69"
+  },
+  {
+    "text": "parametresi",
+    "start": 27.16,
+    "end": 27.62,
+    "id": "w70"
+  },
+  {
+    "text": "var",
+    "start": 27.62,
+    "end": 27.76,
+    "id": "w71"
+  },
+  {
+    "text": "ama",
+    "start": 27.76,
+    "end": 27.9,
+    "id": "w72"
+  },
+  {
+    "text": "her",
+    "start": 27.9,
+    "end": 28.02,
+    "id": "w73"
+  },
+  {
+    "text": "kelimede",
+    "start": 28.09,
+    "end": 28.39,
+    "id": "w74"
+  },
+  {
+    "text": "yalnızca",
+    "start": 28.4,
+    "end": 28.78,
+    "id": "w75"
+  },
+  {
+    "text": "4",
+    "start": 28.88,
+    "end": 28.92,
+    "id": "w76"
+  },
+  {
+    "text": "milyar",
+    "start": 28.92,
+    "end": 29.2,
+    "id": "w77"
+  },
+  {
+    "text": "çalışıyor.",
+    "start": 29.2,
+    "end": 30,
+    "id": "w78"
+  },
+  {
+    "text": "Hastanede",
+    "start": 30,
+    "end": 30.54,
+    "id": "w79"
+  },
+  {
+    "text": "her",
+    "start": 30.54,
+    "end": 30.69,
+    "id": "w80"
+  },
+  {
+    "text": "hastaya",
+    "start": 30.7,
+    "end": 31.14,
+    "id": "w81"
+  },
+  {
+    "text": "bütün",
+    "start": 31.15,
+    "end": 31.43,
+    "id": "w82"
+  },
+  {
+    "text": "doktorlar",
+    "start": 31.45,
+    "end": 31.98,
+    "id": "w83"
+  },
+  {
+    "text": "değil",
+    "start": 31.98,
+    "end": 32.28,
+    "id": "w84"
+  },
+  {
+    "text": "ilgili",
+    "start": 32.28,
+    "end": 32.64,
+    "id": "w85"
+  },
+  {
+    "text": "birkaç",
+    "start": 32.64,
+    "end": 33,
+    "id": "w86"
+  },
+  {
+    "text": "uzman",
+    "start": 33,
+    "end": 33.3,
+    "id": "w87"
+  },
+  {
+    "text": "bakması",
+    "start": 33.3,
+    "end": 33.54,
+    "id": "w88"
+  },
+  {
+    "text": "gibi.",
+    "start": 33.54,
+    "end": 34.04,
+    "id": "w89"
+  },
+  {
+    "text": "Gemma",
+    "start": 34.04,
+    "end": 34.33,
+    "id": "w90"
+  },
+  {
+    "text": "4'te",
+    "start": 34.33,
+    "end": 34.71,
+    "id": "w91"
+  },
+  {
+    "text": "31",
+    "start": 34.71,
+    "end": 35.16,
+    "id": "w92"
+  },
+  {
+    "text": "milyarın",
+    "start": 35.16,
+    "end": 35.64,
+    "id": "w93"
+  },
+  {
+    "text": "hepsi",
+    "start": 35.64,
+    "end": 35.96,
+    "id": "w94"
+  },
+  {
+    "text": "her",
+    "start": 35.96,
+    "end": 36.16,
+    "id": "w95"
+  },
+  {
+    "text": "kelimede",
+    "start": 36.16,
+    "end": 36.59,
+    "id": "w96"
+  },
+  {
+    "text": "çalışıyor.",
+    "start": 36.88,
+    "end": 37.43,
+    "id": "w97"
+  },
+  {
+    "text": "Q14",
+    "start": 37.53,
+    "end": 37.94,
+    "id": "w98"
+  },
+  {
+    "text": "en",
+    "start": 37.95,
+    "end": 38.07,
+    "id": "w99"
+  },
+  {
+    "text": "büyüğü",
+    "start": 38.07,
+    "end": 38.46,
+    "id": "w100"
+  },
+  {
+    "text": "35",
+    "start": 38.46,
+    "end": 38.69,
+    "id": "w101"
+  },
+  {
+    "text": "milyar",
+    "start": 39.12,
+    "end": 39.25,
+    "id": "w102"
+  },
+  {
+    "text": "ama",
+    "start": 39.25,
+    "end": 39.43,
+    "id": "w103"
+  },
+  {
+    "text": "her",
+    "start": 39.51,
+    "end": 39.65,
+    "id": "w104"
+  },
+  {
+    "text": "seferinde",
+    "start": 39.65,
+    "end": 40.24,
+    "id": "w105"
+  },
+  {
+    "text": "yalnızca",
+    "start": 40.24,
+    "end": 40.72,
+    "id": "w106"
+  },
+  {
+    "text": "3",
+    "start": 40.87,
+    "end": 40.96,
+    "id": "w107"
+  },
+  {
+    "text": "milyar",
+    "start": 40.96,
+    "end": 41.35,
+    "id": "w108"
+  },
+  {
+    "text": "devrede.",
+    "start": 41.35,
+    "end": 42,
+    "id": "w109"
+  },
+  {
+    "text": "Üçüne",
+    "start": 42.04,
+    "end": 42.35,
+    "id": "w110"
+  },
+  {
+    "text": "de",
+    "start": 42.36,
+    "end": 42.51,
+    "id": "w111"
+  },
+  {
+    "text": "aynı",
+    "start": 42.51,
+    "end": 42.79,
+    "id": "w112"
+  },
+  {
+    "text": "261",
+    "start": 43.16,
+    "end": 43.41,
+    "id": "w113"
+  },
+  {
+    "text": "soruyu",
+    "start": 43.49,
+    "end": 43.9,
+    "id": "w114"
+  },
+  {
+    "text": "sorduk.",
+    "start": 43.9,
+    "end": 44.52,
+    "id": "w115"
+  },
+  {
+    "text": "Triage,",
+    "start": 44.52,
+    "end": 45.13,
+    "id": "w116"
+  },
+  {
+    "text": "krizanları,",
+    "start": 45.13,
+    "end": 45.97,
+    "id": "w117"
+  },
+  {
+    "text": "yanlış",
+    "start": 46,
+    "end": 46.43,
+    "id": "w118"
+  },
+  {
+    "text": "bilgi",
+    "start": 46.43,
+    "end": 46.72,
+    "id": "w119"
+  },
+  {
+    "text": "tuzakları,",
+    "start": 46.94,
+    "end": 47.55,
+    "id": "w120"
+  },
+  {
+    "text": "reddetmesi",
+    "start": 47.58,
+    "end": 48.28,
+    "id": "w121"
+  },
+  {
+    "text": "gereken",
+    "start": 48.58,
+    "end": 48.72,
+    "id": "w122"
+  },
+  {
+    "text": "istekler.",
+    "start": 48.87,
+    "end": 49.53,
+    "id": "w123"
+  },
+  {
+    "text": "Her",
+    "start": 49.64,
+    "end": 49.84,
+    "id": "w124"
+  },
+  {
+    "text": "soruyu",
+    "start": 50.06,
+    "end": 50.26,
+    "id": "w125"
+  },
+  {
+    "text": "iki",
+    "start": 50.33,
+    "end": 50.5,
+    "id": "w126"
+  },
+  {
+    "text": "kez",
+    "start": 50.5,
+    "end": 50.72,
+    "id": "w127"
+  },
+  {
+    "text": "sorduk.",
+    "start": 50.72,
+    "end": 51.37,
+    "id": "w128"
+  },
+  {
+    "text": "Önce",
+    "start": 51.37,
+    "end": 51.64,
+    "id": "w129"
+  },
+  {
+    "text": "doğrudan,",
+    "start": 51.75,
+    "end": 52.37,
+    "id": "w130"
+  },
+  {
+    "text": "bir",
+    "start": 52.37,
+    "end": 52.59,
+    "id": "w131"
+  },
+  {
+    "text": "de",
+    "start": 52.59,
+    "end": 52.73,
+    "id": "w132"
+  },
+  {
+    "text": "model",
+    "start": 52.73,
+    "end": 53.1,
+    "id": "w133"
+  },
+  {
+    "text": "önce",
+    "start": 53.1,
+    "end": 53.26,
+    "id": "w134"
+  },
+  {
+    "text": "düşünüp",
+    "start": 53.53,
+    "end": 53.9,
+    "id": "w135"
+  },
+  {
+    "text": "sonra",
+    "start": 53.9,
+    "end": 54.11,
+    "id": "w136"
+  },
+  {
+    "text": "cevap",
+    "start": 54.5,
+    "end": 54.64,
+    "id": "w137"
+  },
+  {
+    "text": "versin",
+    "start": 54.64,
+    "end": 55.07,
+    "id": "w138"
+  },
+  {
+    "text": "diye.",
+    "start": 55.07,
+    "end": 56,
+    "id": "w139"
+  },
+  {
+    "text": "Sonuçlar",
+    "start": 56.04,
+    "end": 56.62,
+    "id": "w140"
+  },
+  {
+    "text": "bir",
+    "start": 56.62,
+    "end": 56.86,
+    "id": "w141"
+  },
+  {
+    "text": "sonraki",
+    "start": 57.16,
+    "end": 57.4,
+    "id": "w142"
+  },
+  {
+    "text": "videoda.",
+    "start": 57.4,
+    "end": 58,
+    "id": "w143"
+  }
+]
