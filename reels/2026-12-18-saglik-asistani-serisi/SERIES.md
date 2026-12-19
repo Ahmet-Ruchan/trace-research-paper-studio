@@ -6,4 +6,4 @@
 - Ekranda tam adlar: MedGemma 2 26B-A4B · Gemma 4 31B · Qwen4 35B-A3B.
 - Altyazı: koyu, sade (sarı kutulu denendi, geri alındı).
 - Ses: kullanıcının kendi kaydı, her bölüm ayrı dosya. Altyazı onaylı `SCRIPT.md` metninden.
-- Durum: Bölüm 1 tamam; Bölüm 2 ve 3 ses kaydı bekleniyor.
+- Durum: Bölüm 1 ve 2 tamam (Bölüm 2 seste "13", ekranda 12); Bölüm 3 ses kaydı bekleniyor.
