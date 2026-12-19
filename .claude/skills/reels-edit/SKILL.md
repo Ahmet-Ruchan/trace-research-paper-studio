@@ -101,9 +101,11 @@ cp -r ../.claude/skills/reels-edit/assets/fonts <YYYY-MM-DD-konu>/assets/fonts
 - Transkripti oku; teknik terimleri (transformer, gradient descent, LLM, PyTorch, makale ve
   kişi adları) düzelt. Emin olmadığın kelimeleri storyboard'da işaretle.
 - Stil: 1–2 satır, satır başına en fazla ~32 karakter, cümle/duraklama sınırından böl, kelime
-  vurgusu yok, zıplama yok; sadece kısa fade (0.12 s). Newsreader 500–600, ~56–64 px
-  (`fitTextFontSize` ile, `maxWidth` 860). Renk `--text` veya beyaz; görüntü açıksa metnin
-  boyutunda %30–40 scrim (tam genişlik bant değil). Blend modu kullanma.
+  vurgusu yok, zıplama yok; sadece kısa fade (0.12 s). Newsreader 560, ~56 px.
+- **Renk (kullanıcı tercihi): sarı altyazı** `#FFD23F`, yazı boyutunda koyu kutu içinde
+  (`background: #16181B; padding: 6px 22px; border-radius: 14px; display: inline;
+  box-decoration-break: clone; line-height: 1.62`) — her satır kendi kutusunda, tam genişlik bant
+  değil. Açık zeminde kutusuz sarı okunmaz; kutuyu kaldırma. Blend modu kullanma.
 - Konum: `bottom: 680px` (alt kenar y≈1240), `left: 80px; width: 860px`, güvenli alanın içinde, yüzün üstüne asla gelmez.
 - Ekranda o an büyük bir başlık/grafik metni varsa ve aynı şeyi söylüyorsa altyazıyla
   çakıştırma; altyazıyı kısa süre kaldırmak yerine grafiği konumlandır.
