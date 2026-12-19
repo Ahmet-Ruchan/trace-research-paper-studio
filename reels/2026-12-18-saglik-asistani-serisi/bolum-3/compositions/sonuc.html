@@ -1,0 +1,197 @@
+<template>
+  <style>
+/* Newsreader (SIL OFL 1.1), variable weight 200-800, opsz 6-72. Paste these rules into the style block of every HTML file that uses the font: lint needs the @font-face in the same file. Paths are project-relative (assets/fonts/). */
+/* latin-ext */
+@font-face {
+  font-family: 'Newsreader';
+  font-style: italic;
+  font-weight: 200 800;
+  font-display: swap;
+  src: url('assets/fonts/newsreader-italic-latin-ext.woff2') format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Newsreader';
+  font-style: italic;
+  font-weight: 200 800;
+  font-display: swap;
+  src: url('assets/fonts/newsreader-italic-latin.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Newsreader';
+  font-style: normal;
+  font-weight: 200 800;
+  font-display: swap;
+  src: url('assets/fonts/newsreader-normal-latin-ext.woff2') format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Newsreader';
+  font-style: normal;
+  font-weight: 200 800;
+  font-display: swap;
+  src: url('assets/fonts/newsreader-normal-latin.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+#root { position: absolute; inset: 0; overflow: hidden;
+  --bg: #F5F5F2; --surface: #E7E8E4; --text: #16181B; --muted: #666B70; --accent: #2353C9; --accent2: #C2412D;
+  background: var(--bg); color: var(--text); font-family: 'Newsreader', serif; font-optical-sizing: auto; }
+.abs { position: absolute; }
+.ic { width: 100%; height: 100%; display: block; }
+.card { background: #FFFFFF; border: 2px solid var(--surface); border-radius: 34px; box-sizing: border-box; }
+.nm { font-weight: 600; white-space: nowrap; line-height: 1; }
+.nm small { font-size: 0.78em; font-weight: 400; color: var(--muted); margin-left: 8px; }
+.mut { color: var(--muted); }
+
+
+#so-t { left: 80px; top: 290px; font-size: 96px; font-weight: 500; line-height: 1.0; letter-spacing: -0.02em; }
+#so-row { left: 80px; top: 420px; display: flex; gap: 20px; }
+.tile { width: 273px; height: 300px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 22px; }
+.tile .lg { width: 116px; height: 116px; }
+.tile .nm { font-size: 34px; text-align: center; line-height: 1.15; }
+.tile .nm small { display: block; margin: 4px 0 0; font-size: 28px; }
+#so-b { left: 80px; top: 770px; width: 860px; font-size: 50px; line-height: 1.2; }
+#so-b em { color: var(--accent); }
+#so-k { left: 80px; top: 290px; font-size: 40px; }
+#so-f { left: 74px; top: 350px; font-size: 140px; font-weight: 500; font-style: italic; color: var(--accent); letter-spacing: -0.02em; line-height: 1; }
+#so-p { left: 80px; top: 580px; display: flex; align-items: center; gap: 14px; }
+.st { width: 240px; height: 250px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 22px; }
+.st .i { width: 76px; height: 76px; color: var(--text); }
+.st .l { font-size: 36px; font-weight: 500; text-align: center; line-height: 1.1; }
+.st.hi { border-color: var(--accent); }
+.st.hi .i, .st.hi .l { color: var(--accent); }
+.ar { width: 44px; height: 44px; color: var(--muted); }
+
+  </style>
+  <div id="root" data-composition-id="sonuc" data-width="1080" data-height="1920" data-duration="10.75">
+
+    <div id="so-t" class="abs">Kısacası, kazanan yok.</div>
+    <div id="so-row" class="abs">
+      <div id="so-1" class="tile card"><img class="lg" src="assets/logos/gemini-color.svg" alt="" /><div class="nm">MedGemma 2<small>26B-A4B</small></div></div>
+      <div id="so-2" class="tile card"><img class="lg" src="assets/logos/gemini-color.svg" alt="" /><div class="nm">Gemma 4<small>31B</small></div></div>
+      <div id="so-3" class="tile card"><img class="lg" src="assets/logos/qwen-purple.svg" alt="" /><div class="nm">Qwen4<small>35B-A3B</small></div></div>
+    </div>
+    <div id="so-b" class="abs">Üçü de iyi. Seçim, <em>ne için</em><br/>kullanacağına bağlı.</div>
+    <div id="so-k" class="abs mut">Sırada</div>
+    <div id="so-f" class="abs">fine-tune</div>
+    <div id="so-p" class="abs">
+      <div id="so-s1" class="st card"><span class="i"><svg
+  class="ic"
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M12 20v2" />
+  <path d="M12 2v2" />
+  <path d="M17 20v2" />
+  <path d="M17 2v2" />
+  <path d="M2 12h2" />
+  <path d="M2 17h2" />
+  <path d="M2 7h2" />
+  <path d="M20 12h2" />
+  <path d="M20 17h2" />
+  <path d="M20 7h2" />
+  <path d="M7 20v2" />
+  <path d="M7 2v2" />
+  <rect x="4" y="4" width="16" height="16" rx="2" />
+  <rect x="8" y="8" width="8" height="8" rx="1" />
+</svg></span><span class="l">seçtiğimiz<br/>model</span></div>
+      <span id="so-a1" class="ar"><svg
+  class="ic"
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M5 12h14" />
+  <path d="m12 5 7 7-7 7" />
+</svg></span>
+      <div id="so-s2" class="st card"><span class="i"><svg
+  class="ic"
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M10 5H3" />
+  <path d="M12 19H3" />
+  <path d="M14 3v4" />
+  <path d="M16 17v4" />
+  <path d="M21 12h-9" />
+  <path d="M21 19h-5" />
+  <path d="M21 5h-7" />
+  <path d="M8 10v4" />
+  <path d="M8 12H3" />
+</svg></span><span class="l">eğitim</span></div>
+      <span id="so-a2" class="ar"><svg
+  class="ic"
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M5 12h14" />
+  <path d="m12 5 7 7-7 7" />
+</svg></span>
+      <div id="so-s3" class="st card hi"><span class="i"><svg
+  class="ic"
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M16 7h6v6" />
+  <path d="m22 7-8.5 8.5-5-5L2 17" />
+</svg></span><span class="l">çok daha iyi<br/>sonuç</span></div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo('#so-t', { opacity: 0, y: 40 }, { opacity: 1, y: 0, duration: 0.55, ease: 'power3.out' }, 0.05);
+    tl.fromTo('#so-1', { opacity: 0, y: 40 }, { opacity: 1, y: 0, duration: 0.55, ease: 'power3.out' }, 1.59);
+    tl.fromTo('#so-2', { opacity: 0, y: 40 }, { opacity: 1, y: 0, duration: 0.55, ease: 'power3.out' }, 1.71);
+    tl.fromTo('#so-3', { opacity: 0, y: 40 }, { opacity: 1, y: 0, duration: 0.55, ease: 'power3.out' }, 1.83);
+    tl.fromTo('#so-b', { opacity: 0 }, { opacity: 1, duration: 0.45, ease: 'power2.out' }, 2.63);
+    tl.to('#so-t, #so-row, #so-b', { opacity: 0, duration: 0.3, ease: 'power2.in' }, 5.20);
+    tl.fromTo('#so-k', { opacity: 0 }, { opacity: 1, duration: 0.45, ease: 'power2.out' }, 5.55);
+    tl.fromTo('#so-f', { opacity: 0, y: 40 }, { opacity: 1, y: 0, duration: 0.55, ease: 'power3.out' }, 6.91);
+    tl.fromTo('#so-s1', { opacity: 0, y: 40 }, { opacity: 1, y: 0, duration: 0.55, ease: 'power3.out' }, 6.29);
+    tl.fromTo('#so-a1', { opacity: 0 }, { opacity: 1, duration: 0.45, ease: 'power2.out' }, 7.11);
+    tl.fromTo('#so-s2', { opacity: 0, y: 40 }, { opacity: 1, y: 0, duration: 0.55, ease: 'power3.out' }, 7.11);
+    tl.fromTo('#so-a2', { opacity: 0 }, { opacity: 1, duration: 0.45, ease: 'power2.out' }, 8.80);
+    tl.fromTo('#so-s3', { opacity: 0, y: 40 }, { opacity: 1, y: 0, duration: 0.55, ease: 'power3.out' }, 9.13);
+    tl.to('#so-k, #so-f, #so-p', { opacity: 0, duration: 0.3, ease: 'power2.in' }, 10.40);
+    window.__timelines["sonuc"] = tl;
+  </script>
+</template>

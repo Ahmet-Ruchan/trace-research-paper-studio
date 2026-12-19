@@ -1,0 +1,107 @@
+<template>
+  <style>
+/* Newsreader (SIL OFL 1.1), variable weight 200-800, opsz 6-72. Paste these rules into the style block of every HTML file that uses the font: lint needs the @font-face in the same file. Paths are project-relative (assets/fonts/). */
+/* latin-ext */
+@font-face {
+  font-family: 'Newsreader';
+  font-style: italic;
+  font-weight: 200 800;
+  font-display: swap;
+  src: url('assets/fonts/newsreader-italic-latin-ext.woff2') format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Newsreader';
+  font-style: italic;
+  font-weight: 200 800;
+  font-display: swap;
+  src: url('assets/fonts/newsreader-italic-latin.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Newsreader';
+  font-style: normal;
+  font-weight: 200 800;
+  font-display: swap;
+  src: url('assets/fonts/newsreader-normal-latin-ext.woff2') format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Newsreader';
+  font-style: normal;
+  font-weight: 200 800;
+  font-display: swap;
+  src: url('assets/fonts/newsreader-normal-latin.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+#root { position: absolute; inset: 0; overflow: hidden;
+  --bg: #F5F5F2; --surface: #E7E8E4; --text: #16181B; --muted: #666B70; --accent: #2353C9; --accent2: #C2412D;
+  background: var(--bg); color: var(--text); font-family: 'Newsreader', serif; font-optical-sizing: auto; }
+.abs { position: absolute; }
+.ic { width: 100%; height: 100%; display: block; }
+.card { background: #FFFFFF; border: 2px solid var(--surface); border-radius: 34px; box-sizing: border-box; }
+.nm { font-weight: 600; white-space: nowrap; line-height: 1; }
+.nm small { font-size: 0.78em; font-weight: 400; color: var(--muted); margin-left: 8px; }
+.mut { color: var(--muted); }
+
+
+#ko-h { left: 80px; top: 290px; width: 860px; font-size: 72px; font-weight: 500; line-height: 1.05; letter-spacing: -0.01em; }
+#ko-d { left: 80px; top: 490px; width: 860px; height: 120px; display: flex; align-items: center; gap: 22px; padding: 0 34px; }
+#ko-d .lg { width: 60px; height: 60px; }
+#ko-d .nm { font-size: 42px; }
+#ko-d .i { width: 46px; height: 46px; color: var(--muted); margin-left: auto; }
+#ko-d .g { font-size: 46px; font-weight: 600; }
+#ko-q { left: 80px; top: 670px; width: 860px; }
+#ko-q .k { display: flex; font-size: 36px; margin-bottom: 14px; }
+#ko-q .k b { margin-left: auto; color: var(--accent2); font-weight: 600; }
+.qt { position: relative; height: 44px; background: var(--surface); border-radius: 8px; }
+.qf { position: absolute; left: 0; top: 0; bottom: 0; width: 100%; background: var(--accent2); border-radius: 8px; transform-origin: 0 50%; }
+.qm { position: absolute; left: 307px; top: -14px; bottom: -14px; width: 4px; background: var(--text); }
+.ql { position: absolute; left: 290px; top: 64px; font-size: 32px; }
+#ko-t { left: 80px; top: 870px; width: 860px; height: 150px; background: #16181B; color: #F5F5F2; border-radius: 24px; padding: 26px 34px; box-sizing: border-box; font-size: 38px; line-height: 1.25; }
+#ko-t b { color: #F08A78; font-weight: 600; }
+
+  </style>
+  <div id="root" data-composition-id="kota" data-width="1080" data-height="1920" data-duration="8.65">
+
+    <div id="ko-h" class="abs">İşler her zaman<br/>yolunda gitmedi.</div>
+    <div id="ko-d" class="abs card"><img class="lg" src="assets/logos/qwen-purple.svg" alt="" /><span class="nm">Qwen4<small>35B-A3B</small></span><span class="i"><svg
+  class="ic"
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M10 18h.01" />
+  <path d="M12 2v8" />
+  <path d="m15 7-3 3-3-3" />
+  <path d="M6 18h.01" />
+  <rect x="2" y="14" width="20" height="8" rx="2" />
+</svg></span><span class="g">106 GB</span></div>
+    <div id="ko-q" class="abs"><div class="k"><span class="mut">proje alanı</span><b id="ko-qv">130 GB</b></div><div class="qt"><div id="ko-qf" class="qf"></div><div class="qm"></div><div class="ql mut">kota 50 GB</div></div></div>
+    <div id="ko-t" class="abs">Disk quota exceeded<br/><b>proje askıya alındı</b></div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo('#ko-h', { opacity: 0, y: 40 }, { opacity: 1, y: 0, duration: 0.55, ease: 'power3.out' }, 0.10);
+    tl.fromTo('#ko-d', { opacity: 0, y: 40 }, { opacity: 1, y: 0, duration: 0.55, ease: 'power3.out' }, 1.95);
+    tl.fromTo('#ko-q', { opacity: 0 }, { opacity: 1, duration: 0.45, ease: 'power2.out' }, 5.35);
+    tl.set('#ko-qf', { scaleX: 0 }, 0);
+    tl.set('#ko-qv', { opacity: 0 }, 0);
+    tl.to('#ko-qf', { scaleX: 0.3571, duration: 0.5, ease: 'power2.out' }, 5.55);
+    tl.to('#ko-qf', { scaleX: 0.9286, duration: 0.7, ease: 'power3.out' }, 6.12);
+    tl.to('#ko-qv', { opacity: 1, duration: 0.3 }, 6.32);
+    tl.fromTo('#ko-t', { opacity: 0, y: 40 }, { opacity: 1, y: 0, duration: 0.55, ease: 'power3.out' }, 6.75);
+    tl.to('#ko-h, #ko-d, #ko-q, #ko-t', { opacity: 0, duration: 0.3, ease: 'power2.in' }, 8.30);
+    window.__timelines["kota"] = tl;
+  </script>
+</template>

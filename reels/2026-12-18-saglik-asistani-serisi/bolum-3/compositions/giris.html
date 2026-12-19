@@ -1,0 +1,93 @@
+<template>
+  <style>
+/* Newsreader (SIL OFL 1.1), variable weight 200-800, opsz 6-72. Paste these rules into the style block of every HTML file that uses the font: lint needs the @font-face in the same file. Paths are project-relative (assets/fonts/). */
+/* latin-ext */
+@font-face {
+  font-family: 'Newsreader';
+  font-style: italic;
+  font-weight: 200 800;
+  font-display: swap;
+  src: url('assets/fonts/newsreader-italic-latin-ext.woff2') format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Newsreader';
+  font-style: italic;
+  font-weight: 200 800;
+  font-display: swap;
+  src: url('assets/fonts/newsreader-italic-latin.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Newsreader';
+  font-style: normal;
+  font-weight: 200 800;
+  font-display: swap;
+  src: url('assets/fonts/newsreader-normal-latin-ext.woff2') format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Newsreader';
+  font-style: normal;
+  font-weight: 200 800;
+  font-display: swap;
+  src: url('assets/fonts/newsreader-normal-latin.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+#root { position: absolute; inset: 0; overflow: hidden;
+  --bg: #F5F5F2; --surface: #E7E8E4; --text: #16181B; --muted: #666B70; --accent: #2353C9; --accent2: #C2412D;
+  background: var(--bg); color: var(--text); font-family: 'Newsreader', serif; font-optical-sizing: auto; }
+.abs { position: absolute; }
+.ic { width: 100%; height: 100%; display: block; }
+.card { background: #FFFFFF; border: 2px solid var(--surface); border-radius: 34px; box-sizing: border-box; }
+.nm { font-weight: 600; white-space: nowrap; line-height: 1; }
+.nm small { font-size: 0.78em; font-weight: 400; color: var(--muted); margin-left: 8px; }
+.mut { color: var(--muted); }
+
+
+#gi-k { left: 80px; top: 290px; font-size: 40px; }
+#gi-t { left: 76px; top: 360px; font-size: 118px; font-weight: 500; line-height: 1.0; letter-spacing: -0.02em; }
+#gi-t em { color: var(--accent); }
+#gi-l { left: 80px; top: 380px; width: 300px; height: 300px; color: var(--text); }
+#gi-x { left: 40px; top: 610px; width: 380px; height: 8px; background: var(--accent2); border-radius: 4px; transform-origin: 0 50%; rotate: -24deg; }
+#gi-n { left: 460px; top: 470px; font-size: 64px; font-weight: 500; line-height: 1.1; }
+#gi-n b { color: var(--accent2); font-weight: 600; }
+
+  </style>
+  <div id="root" data-composition-id="giris" data-width="1080" data-height="1920" data-duration="4.65">
+
+    <div id="gi-k" class="abs mut">Bölüm 3 / 3</div>
+    <div id="gi-t" class="abs">Perde arkası<br/>ve <em>sonraki adım</em></div>
+    <div id="gi-l" class="abs"><svg
+  class="ic"
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M18 5a2 2 0 0 1 2 2v8.526a2 2 0 0 0 .212.897l1.068 2.127a1 1 0 0 1-.9 1.45H3.62a1 1 0 0 1-.9-1.45l1.068-2.127A2 2 0 0 0 4 15.526V7a2 2 0 0 1 2-2z" />
+  <path d="M20.054 15.987H3.946" />
+</svg></div>
+    <div id="gi-x" class="abs"></div>
+    <div id="gi-n" class="abs">Dizüstü?<br/><b>Yetmez.</b></div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.to('#gi-t', { opacity: 0, duration: 0.3, ease: 'power2.in' }, 2.22);
+    tl.fromTo('#gi-l', { opacity: 0, y: 40 }, { opacity: 1, y: 0, duration: 0.55, ease: 'power3.out' }, 2.52);
+    tl.fromTo('#gi-n', { opacity: 0 }, { opacity: 1, duration: 0.45, ease: 'power2.out' }, 3.39);
+    tl.fromTo('#gi-x', { scaleX: 0 }, { scaleX: 1, duration: 0.4, ease: 'power2.out' }, 4.04);
+    tl.set('#gi-x', { scaleX: 0 }, 0);
+    tl.to('#gi-k, #gi-l, #gi-x, #gi-n', { opacity: 0, duration: 0.3, ease: 'power2.in' }, 4.30);
+    window.__timelines["giris"] = tl;
+  </script>
+</template>

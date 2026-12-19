@@ -1,0 +1,96 @@
+<template>
+  <style>
+/* Newsreader (SIL OFL 1.1), variable weight 200-800, opsz 6-72. Paste these rules into the style block of every HTML file that uses the font: lint needs the @font-face in the same file. Paths are project-relative (assets/fonts/). */
+/* latin-ext */
+@font-face {
+  font-family: 'Newsreader';
+  font-style: italic;
+  font-weight: 200 800;
+  font-display: swap;
+  src: url('assets/fonts/newsreader-italic-latin-ext.woff2') format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Newsreader';
+  font-style: italic;
+  font-weight: 200 800;
+  font-display: swap;
+  src: url('assets/fonts/newsreader-italic-latin.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Newsreader';
+  font-style: normal;
+  font-weight: 200 800;
+  font-display: swap;
+  src: url('assets/fonts/newsreader-normal-latin-ext.woff2') format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Newsreader';
+  font-style: normal;
+  font-weight: 200 800;
+  font-display: swap;
+  src: url('assets/fonts/newsreader-normal-latin.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+#root { position: absolute; inset: 0; overflow: hidden;
+  --bg: #F5F5F2; --surface: #E7E8E4; --text: #16181B; --muted: #666B70; --accent: #2353C9; --accent2: #C2412D;
+  background: var(--bg); color: var(--text); font-family: 'Newsreader', serif; font-optical-sizing: auto; }
+.abs { position: absolute; }
+.ic { width: 100%; height: 100%; display: block; }
+.card { background: #FFFFFF; border: 2px solid var(--surface); border-radius: 34px; box-sizing: border-box; }
+.nm { font-weight: 600; white-space: nowrap; line-height: 1; }
+.nm small { font-size: 0.78em; font-weight: 400; color: var(--muted); margin-left: 8px; }
+.mut { color: var(--muted); }
+
+
+#gp-s { left: 80px; top: 300px; display: flex; align-items: center; gap: 26px; font-size: 56px; font-weight: 500; }
+#gp-s .i { width: 72px; height: 72px; }
+#gp-m { left: 80px; top: 440px; width: 860px; }
+#gp-m .k { display: flex; font-size: 38px; margin-bottom: 16px; }
+#gp-m .k b { margin-left: auto; font-weight: 600; }
+.cells { display: grid; grid-template-columns: repeat(20, 1fr); gap: 6px; }
+.cells i { display: block; height: 30px; border-radius: 4px; background: var(--accent); }
+#gp-g { left: 80px; top: 690px; width: 860px; height: 350px; display: flex; flex-direction: column; justify-content: center; padding: 0 56px; }
+#gp-g .v { font-size: 38px; letter-spacing: 0.12em; }
+#gp-g .n { font-size: 190px; font-weight: 500; line-height: 1; letter-spacing: -0.02em; }
+#gp-g .b { font-size: 40px; }
+
+  </style>
+  <div id="root" data-composition-id="gpu" data-width="1080" data-height="1920" data-duration="5.45">
+
+    <div id="gp-s" class="abs"><span class="i"><svg
+  class="ic"
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <rect width="20" height="8" x="2" y="2" rx="2" ry="2" />
+  <rect width="20" height="8" x="2" y="14" rx="2" ry="2" />
+  <line x1="6" x2="6.01" y1="6" y2="6" />
+  <line x1="6" x2="6.01" y1="18" y2="18" />
+</svg></span>Süper bilgisayar</div>
+    <div id="gp-m" class="abs"><div class="k"><span class="mut">GPU belleği</span><b>80 GB</b></div><div class="cells"><i id="gp-c0"></i><i id="gp-c1"></i><i id="gp-c2"></i><i id="gp-c3"></i><i id="gp-c4"></i><i id="gp-c5"></i><i id="gp-c6"></i><i id="gp-c7"></i><i id="gp-c8"></i><i id="gp-c9"></i><i id="gp-c10"></i><i id="gp-c11"></i><i id="gp-c12"></i><i id="gp-c13"></i><i id="gp-c14"></i><i id="gp-c15"></i><i id="gp-c16"></i><i id="gp-c17"></i><i id="gp-c18"></i><i id="gp-c19"></i><i id="gp-c20"></i><i id="gp-c21"></i><i id="gp-c22"></i><i id="gp-c23"></i><i id="gp-c24"></i><i id="gp-c25"></i><i id="gp-c26"></i><i id="gp-c27"></i><i id="gp-c28"></i><i id="gp-c29"></i><i id="gp-c30"></i><i id="gp-c31"></i><i id="gp-c32"></i><i id="gp-c33"></i><i id="gp-c34"></i><i id="gp-c35"></i><i id="gp-c36"></i><i id="gp-c37"></i><i id="gp-c38"></i><i id="gp-c39"></i><i id="gp-c40"></i><i id="gp-c41"></i><i id="gp-c42"></i><i id="gp-c43"></i><i id="gp-c44"></i><i id="gp-c45"></i><i id="gp-c46"></i><i id="gp-c47"></i><i id="gp-c48"></i><i id="gp-c49"></i><i id="gp-c50"></i><i id="gp-c51"></i><i id="gp-c52"></i><i id="gp-c53"></i><i id="gp-c54"></i><i id="gp-c55"></i><i id="gp-c56"></i><i id="gp-c57"></i><i id="gp-c58"></i><i id="gp-c59"></i><i id="gp-c60"></i><i id="gp-c61"></i><i id="gp-c62"></i><i id="gp-c63"></i><i id="gp-c64"></i><i id="gp-c65"></i><i id="gp-c66"></i><i id="gp-c67"></i><i id="gp-c68"></i><i id="gp-c69"></i><i id="gp-c70"></i><i id="gp-c71"></i><i id="gp-c72"></i><i id="gp-c73"></i><i id="gp-c74"></i><i id="gp-c75"></i><i id="gp-c76"></i><i id="gp-c77"></i><i id="gp-c78"></i><i id="gp-c79"></i></div></div>
+    <div id="gp-g" class="abs card"><div class="v mut">NVIDIA</div><div class="n">A100</div><div class="b mut">her kutu = 1 GB</div></div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo('#gp-s', { opacity: 0, y: 40 }, { opacity: 1, y: 0, duration: 0.55, ease: 'power3.out' }, 0.81);
+    tl.fromTo('#gp-m', { opacity: 0 }, { opacity: 1, duration: 0.45, ease: 'power2.out' }, 1.91);
+    tl.fromTo('#gp-m .cells i', { opacity: 0, scale: 0.6 }, { opacity: 1, scale: 1, duration: 0.25, stagger: 0.012, ease: 'power2.out' }, 2.01);
+    tl.fromTo('#gp-g', { opacity: 0, y: 40 }, { opacity: 1, y: 0, duration: 0.55, ease: 'power3.out' }, 3.23);
+    tl.to('#gp-s, #gp-m, #gp-g', { opacity: 0, duration: 0.3, ease: 'power2.in' }, 5.10);
+    window.__timelines["gpu"] = tl;
+  </script>
+</template>
