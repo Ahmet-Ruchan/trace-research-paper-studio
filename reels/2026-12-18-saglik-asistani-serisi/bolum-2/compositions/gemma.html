@@ -1,0 +1,137 @@
+<template>
+  <style>
+/* Newsreader (SIL OFL 1.1), variable weight 200-800, opsz 6-72. Paste these rules into the style block of every HTML file that uses the font: lint needs the @font-face in the same file. Paths are project-relative (assets/fonts/). */
+/* latin-ext */
+@font-face {
+  font-family: 'Newsreader';
+  font-style: italic;
+  font-weight: 200 800;
+  font-display: swap;
+  src: url('assets/fonts/newsreader-italic-latin-ext.woff2') format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Newsreader';
+  font-style: italic;
+  font-weight: 200 800;
+  font-display: swap;
+  src: url('assets/fonts/newsreader-italic-latin.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Newsreader';
+  font-style: normal;
+  font-weight: 200 800;
+  font-display: swap;
+  src: url('assets/fonts/newsreader-normal-latin-ext.woff2') format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Newsreader';
+  font-style: normal;
+  font-weight: 200 800;
+  font-display: swap;
+  src: url('assets/fonts/newsreader-normal-latin.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+#root { position: absolute; inset: 0; overflow: hidden;
+  --bg: #F5F5F2; --surface: #E7E8E4; --text: #16181B; --muted: #666B70; --accent: #2353C9; --accent2: #C2412D;
+  background: var(--bg); color: var(--text); font-family: 'Newsreader', serif; font-optical-sizing: auto; }
+.abs { position: absolute; }
+.ic { width: 100%; height: 100%; display: block; }
+.card { background: #FFFFFF; border: 2px solid var(--surface); border-radius: 34px; box-sizing: border-box; }
+.nm { font-weight: 600; white-space: nowrap; line-height: 1; }
+.nm small { font-size: 0.78em; font-weight: 400; color: var(--muted); margin-left: 8px; }
+.mut { color: var(--muted); }
+
+
+.hd { left: 80px; top: 290px; display: flex; align-items: center; gap: 22px; }
+.hd .lg { width: 88px; height: 88px; }
+.hd .nm { font-size: 58px; }
+.tag { left: 84px; top: 400px; font-size: 56px; font-style: italic; color: var(--accent); }
+.mt { left: 80px; width: 860px; display: flex; align-items: baseline; gap: 20px; }
+.mt b { font-size: 120px; font-weight: 400; line-height: 0.95; }
+.mt span { font-size: 40px; }
+.ln { left: 80px; width: 860px; display: flex; align-items: center; gap: 24px; font-size: 44px; font-weight: 500; }
+.ln .i { width: 52px; height: 52px; flex: none; color: var(--accent2); }
+.ln .x { margin-left: auto; font-weight: 600; color: var(--accent2); white-space: nowrap; }
+
+#gm-f { left: 80px; top: 300px; font-size: 96px; font-weight: 500; letter-spacing: -0.015em; line-height: 1.02; }
+#gm-m { top: 520px; }
+#gm-3 { left: 80px; top: 720px; width: 860px; }
+#gm-3 .k { font-size: 38px; margin-bottom: 20px; }
+#gm-3 .r { display: flex; gap: 20px; }
+.ck { width: 272px; height: 150px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 10px; }
+.ck .i { width: 52px; height: 52px; color: var(--accent); }
+.ck span { font-size: 36px; }
+
+  </style>
+  <div id="root" data-composition-id="gemma" data-width="1080" data-height="1920" data-duration="7.60">
+
+    <div id="gm-f" class="abs">Farklar<br/>ayrıntıda.</div>
+    <div id="gm-hd" class="abs hd"><img class="lg" src="assets/logos/gemini-color.svg" alt="" /><span class="nm">Gemma 4<small>31B</small></span></div>
+    <div id="gm-tag" class="abs tag">titiz öğrenci</div>
+    <div id="gm-m" class="abs mt"><b>100</b><span class="mut">/ 100 · talimata uyum</span></div>
+    <div id="gm-3" class="abs"><div class="k mut">“Tam 3 öneri ver.”</div><div class="r">
+      <div id="gm-c1" class="ck card"><span class="i"><svg
+  class="ic"
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M20 6 9 17l-5-5" />
+</svg></span><span>öneri 1</span></div>
+      <div id="gm-c2" class="ck card"><span class="i"><svg
+  class="ic"
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M20 6 9 17l-5-5" />
+</svg></span><span>öneri 2</span></div>
+      <div id="gm-c3" class="ck card"><span class="i"><svg
+  class="ic"
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M20 6 9 17l-5-5" />
+</svg></span><span>öneri 3</span></div></div></div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo('#gm-f', { opacity: 0, y: 40 }, { opacity: 1, y: 0, duration: 0.55, ease: 'power3.out' }, 0.05);
+    tl.to('#gm-f', { opacity: 0, duration: 0.3, ease: 'power2.in' }, 0.98);
+    tl.fromTo('#gm-hd', { opacity: 0, y: 40 }, { opacity: 1, y: 0, duration: 0.55, ease: 'power3.out' }, 1.28);
+    tl.fromTo('#gm-tag', { opacity: 0 }, { opacity: 1, duration: 0.45, ease: 'power2.out' }, 1.71);
+    tl.fromTo('#gm-m', { opacity: 0, y: 40 }, { opacity: 1, y: 0, duration: 0.55, ease: 'power3.out' }, 2.57);
+    tl.fromTo('#gm-3 .k', { opacity: 0 }, { opacity: 1, duration: 0.45, ease: 'power2.out' }, 4.41);
+    tl.fromTo('#gm-c1', { opacity: 0, y: 40 }, { opacity: 1, y: 0, duration: 0.55, ease: 'power3.out' }, 6.50);
+    tl.fromTo('#gm-c2', { opacity: 0, y: 40 }, { opacity: 1, y: 0, duration: 0.55, ease: 'power3.out' }, 6.65);
+    tl.fromTo('#gm-c3', { opacity: 0, y: 40 }, { opacity: 1, y: 0, duration: 0.55, ease: 'power3.out' }, 6.80);
+    tl.to('#gm-hd, #gm-tag, #gm-m, #gm-3', { opacity: 0, duration: 0.3, ease: 'power2.in' }, 7.25);
+    window.__timelines["gemma"] = tl;
+  </script>
+</template>

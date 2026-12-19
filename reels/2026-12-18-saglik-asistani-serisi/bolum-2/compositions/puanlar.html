@@ -1,0 +1,115 @@
+<template>
+  <style>
+/* Newsreader (SIL OFL 1.1), variable weight 200-800, opsz 6-72. Paste these rules into the style block of every HTML file that uses the font: lint needs the @font-face in the same file. Paths are project-relative (assets/fonts/). */
+/* latin-ext */
+@font-face {
+  font-family: 'Newsreader';
+  font-style: italic;
+  font-weight: 200 800;
+  font-display: swap;
+  src: url('assets/fonts/newsreader-italic-latin-ext.woff2') format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Newsreader';
+  font-style: italic;
+  font-weight: 200 800;
+  font-display: swap;
+  src: url('assets/fonts/newsreader-italic-latin.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Newsreader';
+  font-style: normal;
+  font-weight: 200 800;
+  font-display: swap;
+  src: url('assets/fonts/newsreader-normal-latin-ext.woff2') format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Newsreader';
+  font-style: normal;
+  font-weight: 200 800;
+  font-display: swap;
+  src: url('assets/fonts/newsreader-normal-latin.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+#root { position: absolute; inset: 0; overflow: hidden;
+  --bg: #F5F5F2; --surface: #E7E8E4; --text: #16181B; --muted: #666B70; --accent: #2353C9; --accent2: #C2412D;
+  background: var(--bg); color: var(--text); font-family: 'Newsreader', serif; font-optical-sizing: auto; }
+.abs { position: absolute; }
+.ic { width: 100%; height: 100%; display: block; }
+.card { background: #FFFFFF; border: 2px solid var(--surface); border-radius: 34px; box-sizing: border-box; }
+.nm { font-weight: 600; white-space: nowrap; line-height: 1; }
+.nm small { font-size: 0.78em; font-weight: 400; color: var(--muted); margin-left: 8px; }
+.mut { color: var(--muted); }
+
+
+#pu-h { left: 80px; top: 290px; font-size: 40px; display: flex; gap: 34px; align-items: center; }
+#pu-h i { display: inline-block; width: 40px; height: 14px; border-radius: 4px; margin-right: 12px; vertical-align: middle; }
+.pu { left: 80px; width: 860px; }
+.pu-h { display: flex; align-items: center; gap: 16px; height: 64px; }
+.pu-h .lg { width: 52px; height: 52px; }
+.pu-h .nm { font-size: 40px; }
+.pu-h .v { margin-left: auto; font-size: 60px; font-weight: 600; }
+.trk { position: relative; height: 30px; margin-top: 12px; background: var(--surface); border-radius: 6px; overflow: hidden; }
+.fil { position: absolute; inset: 0; background: var(--accent); transform-origin: 0 50%; border-radius: 6px; }
+.trk2 { position: relative; height: 12px; margin-top: 10px; background: var(--surface); border-radius: 4px; overflow: hidden; }
+.fil2 { position: absolute; inset: 0; background: #8E9296; transform-origin: 0 50%; }
+.d2 { font-size: 30px; margin-top: 8px; }
+.d2 b { font-weight: 600; }
+
+  </style>
+  <div id="root" data-composition-id="puanlar" data-width="1080" data-height="1920" data-duration="10.50">
+
+    <div id="pu-h" class="abs mut">genel puan (100 üzerinden)<span><i style="background:var(--accent)"></i>normal</span><span id="pu-lg2"><i style="background:#8E9296"></i>düşünme</span></div>
+    <div id="pu-r1" class="abs pu" style="top:380px">
+      <div class="pu-h"><img class="lg" src="assets/logos/gemini-color.svg" alt="" /><span class="nm">MedGemma 2<small>26B-A4B</small></span><span class="v">95,5</span></div>
+      <div class="trk"><div id="pu-r1-f" class="fil"></div></div>
+      <div class="trk2"><div id="pu-r1-f2" class="fil2"></div></div>
+      <div id="pu-r1-d" class="d2 mut">düşünme <b>94,8</b></div>
+    </div>
+    <div id="pu-r2" class="abs pu" style="top:610px">
+      <div class="pu-h"><img class="lg" src="assets/logos/gemini-color.svg" alt="" /><span class="nm">Gemma 4<small>31B</small></span><span class="v">96,2</span></div>
+      <div class="trk"><div id="pu-r2-f" class="fil"></div></div>
+      <div class="trk2"><div id="pu-r2-f2" class="fil2"></div></div>
+      <div id="pu-r2-d" class="d2 mut">düşünme <b>95,2</b></div>
+    </div>
+    <div id="pu-r3" class="abs pu" style="top:840px">
+      <div class="pu-h"><img class="lg" src="assets/logos/qwen-purple.svg" alt="" /><span class="nm">Qwen4<small>35B-A3B</small></span><span class="v">95,6</span></div>
+      <div class="trk"><div id="pu-r3-f" class="fil"></div></div>
+      <div class="trk2"><div id="pu-r3-f2" class="fil2" style="background:var(--accent)"></div></div>
+      <div id="pu-r3-d" class="d2 mut">düşünme <b style="color:var(--accent)">96,5</b></div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo('#pu-h', { opacity: 0 }, { opacity: 1, duration: 0.45, ease: 'power2.out' }, 0.05);
+    tl.set('#pu-lg2', { opacity: 0 }, 0);
+    tl.fromTo('#pu-r1', { opacity: 0, y: 40 }, { opacity: 1, y: 0, duration: 0.55, ease: 'power3.out' }, 0.03);
+    tl.fromTo('#pu-r1-f', { scaleX: 0 }, { scaleX: 0.9550, duration: 0.8, ease: 'power3.out' }, 0.28);
+    tl.set('#pu-r1-f2', { scaleX: 0 }, 0);
+    tl.set('#pu-r1-d', { opacity: 0 }, 0);
+    tl.fromTo('#pu-r2', { opacity: 0, y: 40 }, { opacity: 1, y: 0, duration: 0.55, ease: 'power3.out' }, 2.27);
+    tl.fromTo('#pu-r2-f', { scaleX: 0 }, { scaleX: 0.9620, duration: 0.8, ease: 'power3.out' }, 2.52);
+    tl.set('#pu-r2-f2', { scaleX: 0 }, 0);
+    tl.set('#pu-r2-d', { opacity: 0 }, 0);
+    tl.fromTo('#pu-r3', { opacity: 0, y: 40 }, { opacity: 1, y: 0, duration: 0.55, ease: 'power3.out' }, 4.30);
+    tl.fromTo('#pu-r3-f', { scaleX: 0 }, { scaleX: 0.9560, duration: 0.8, ease: 'power3.out' }, 4.55);
+    tl.set('#pu-r3-f2', { scaleX: 0 }, 0);
+    tl.set('#pu-r3-d', { opacity: 0 }, 0);
+    tl.to('#pu-lg2', { opacity: 1, duration: 0.3 }, 7.19);
+    tl.to('#pu-r1-f2', { scaleX: 0.9480, duration: 0.7, ease: 'power3.out' }, 7.39);
+    tl.to('#pu-r1-d', { opacity: 1, duration: 0.3 }, 7.39);
+    tl.to('#pu-r2-f2', { scaleX: 0.9520, duration: 0.7, ease: 'power3.out' }, 7.54);
+    tl.to('#pu-r2-d', { opacity: 1, duration: 0.3 }, 7.54);
+    tl.to('#pu-r3-f2', { scaleX: 0.9650, duration: 0.7, ease: 'power3.out' }, 7.69);
+    tl.to('#pu-r3-d', { opacity: 1, duration: 0.3 }, 7.69);
+    tl.to('#pu-h, #pu-r1, #pu-r2, #pu-r3', { opacity: 0, duration: 0.3, ease: 'power2.in' }, 10.15);
+    window.__timelines["puanlar"] = tl;
+  </script>
+</template>

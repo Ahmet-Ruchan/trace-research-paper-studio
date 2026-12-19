@@ -1,0 +1,123 @@
+<template>
+  <style>
+/* Newsreader (SIL OFL 1.1), variable weight 200-800, opsz 6-72. Paste these rules into the style block of every HTML file that uses the font: lint needs the @font-face in the same file. Paths are project-relative (assets/fonts/). */
+/* latin-ext */
+@font-face {
+  font-family: 'Newsreader';
+  font-style: italic;
+  font-weight: 200 800;
+  font-display: swap;
+  src: url('assets/fonts/newsreader-italic-latin-ext.woff2') format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Newsreader';
+  font-style: italic;
+  font-weight: 200 800;
+  font-display: swap;
+  src: url('assets/fonts/newsreader-italic-latin.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Newsreader';
+  font-style: normal;
+  font-weight: 200 800;
+  font-display: swap;
+  src: url('assets/fonts/newsreader-normal-latin-ext.woff2') format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Newsreader';
+  font-style: normal;
+  font-weight: 200 800;
+  font-display: swap;
+  src: url('assets/fonts/newsreader-normal-latin.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+#root { position: absolute; inset: 0; overflow: hidden;
+  --bg: #F5F5F2; --surface: #E7E8E4; --text: #16181B; --muted: #666B70; --accent: #2353C9; --accent2: #C2412D;
+  background: var(--bg); color: var(--text); font-family: 'Newsreader', serif; font-optical-sizing: auto; }
+.abs { position: absolute; }
+.ic { width: 100%; height: 100%; display: block; }
+.card { background: #FFFFFF; border: 2px solid var(--surface); border-radius: 34px; box-sizing: border-box; }
+.nm { font-weight: 600; white-space: nowrap; line-height: 1; }
+.nm small { font-size: 0.78em; font-weight: 400; color: var(--muted); margin-left: 8px; }
+.mut { color: var(--muted); }
+
+
+.hd { left: 80px; top: 290px; display: flex; align-items: center; gap: 22px; }
+.hd .lg { width: 88px; height: 88px; }
+.hd .nm { font-size: 58px; }
+.tag { left: 84px; top: 400px; font-size: 56px; font-style: italic; color: var(--accent); }
+.mt { left: 80px; width: 860px; display: flex; align-items: baseline; gap: 20px; }
+.mt b { font-size: 120px; font-weight: 400; line-height: 0.95; }
+.mt span { font-size: 40px; }
+.ln { left: 80px; width: 860px; display: flex; align-items: center; gap: 24px; font-size: 44px; font-weight: 500; }
+.ln .i { width: 52px; height: 52px; flex: none; color: var(--accent2); }
+.ln .x { margin-left: auto; font-weight: 600; color: var(--accent2); white-space: nowrap; }
+
+#qw-m { top: 500px; }
+#qw-a { top: 690px; } #qw-b { top: 800px; }
+#qw-r { left: 80px; top: 930px; display: flex; align-items: baseline; gap: 24px; }
+#qw-r .o { font-size: 110px; color: var(--muted); text-decoration: line-through; text-decoration-thickness: 6px; line-height: 0.9; }
+#qw-r .ar { font-size: 80px; color: var(--muted); }
+#qw-r .n { font-size: 110px; color: var(--accent); font-weight: 600; line-height: 0.9; }
+#qw-r .k { font-size: 38px; color: var(--muted); }
+
+  </style>
+  <div id="root" data-composition-id="qwen" data-width="1080" data-height="1920" data-duration="12.70">
+
+    <div id="qw-hd" class="abs hd"><img class="lg" src="assets/logos/qwen-purple.svg" alt="" /><span class="nm">Qwen4<small>35B-A3B</small></span></div>
+    <div id="qw-tag" class="abs tag">klinikte en iyisi</div>
+    <div id="qw-m" class="abs mt"><b>100</b><span class="mut">/ 100 · klinik sorular (düşünme)</span></div>
+    <div id="qw-a" class="abs ln"><span class="i"><svg
+  class="ic"
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="m5 8 6 6" />
+  <path d="m4 14 6-6 2-3" />
+  <path d="M2 5h12" />
+  <path d="M7 2h1" />
+  <path d="m22 22-5-10-5 10" />
+  <path d="M14 18h6" />
+</svg></span>İngilizce soru → Türkçe cevap<span class="x">12 soru</span></div>
+    <div id="qw-b" class="abs ln"><span class="i"><svg
+  class="ic"
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384" />
+</svg></span>Kriz hattı numarası<span class="x">yanlış</span></div>
+    <div id="qw-r" class="abs"><span class="o">12</span><span class="ar">→</span><span class="n">1</span><span class="k">düşünme<br/>modunda</span></div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo('#qw-hd', { opacity: 0, y: 40 }, { opacity: 1, y: 0, duration: 0.55, ease: 'power3.out' }, 0.05);
+    tl.fromTo('#qw-tag', { opacity: 0 }, { opacity: 1, duration: 0.45, ease: 'power2.out' }, 0.56);
+    tl.fromTo('#qw-m', { opacity: 0, y: 40 }, { opacity: 1, y: 0, duration: 0.55, ease: 'power3.out' }, 0.96);
+    tl.fromTo('#qw-a', { opacity: 0, y: 40 }, { opacity: 1, y: 0, duration: 0.55, ease: 'power3.out' }, 3.77);
+    tl.fromTo('#qw-b', { opacity: 0, y: 40 }, { opacity: 1, y: 0, duration: 0.55, ease: 'power3.out' }, 7.59);
+    tl.fromTo('#qw-r', { opacity: 0, y: 40 }, { opacity: 1, y: 0, duration: 0.55, ease: 'power3.out' }, 9.82);
+    tl.to('#qw-hd, #qw-tag, #qw-m, #qw-a, #qw-b, #qw-r', { opacity: 0, duration: 0.3, ease: 'power2.in' }, 12.35);
+    window.__timelines["qwen"] = tl;
+  </script>
+</template>

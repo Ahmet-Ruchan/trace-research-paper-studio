@@ -1,61 +1,29 @@
 <!doctype html>
-<html lang="en" data-resolution="portrait">
+<html lang="tr" data-resolution="portrait">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=1080, height=1920" />
     <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
     <style>
-      /* Placeholders: replace all three with the film's own palette and display face. */
-      :root {
-        --ground: #000;
-        --ink: #ffffff;
-        --font-display: sans-serif;
-      }
-      * {
-        margin: 0;
-        padding: 0;
-        box-sizing: border-box;
-      }
-      html,
-      body {
-        margin: 0;
-        width: 1080px;
-        height: 1920px;
-        overflow: hidden;
-        background: var(--ground);
-      }
-      #root {
-        width: 100%;
-        height: 100%;
-        display: flex;
-        align-items: center;
-        justify-content: center;
-        font-family: var(--font-display);
-      }
-      #title {
-        color: var(--ink);
-        font-size: 72px;
-        font-weight: 600;
-        letter-spacing: -0.03em;
-      }
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { width: 1080px; height: 1920px; overflow: hidden; background: #F5F5F2; }
+      #root { position: relative; width: 100%; height: 100%; background: #F5F5F2; }
     </style>
   </head>
   <body>
-    <div
-      id="root"
-      data-composition-id="main"
-      data-start="0"
-      data-duration="10"
-      data-width="1080"
-      data-height="1920"
-    >
-      <h1 id="title" class="clip" data-start="0" data-duration="10" data-track-index="0">Title</h1>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="62.6" data-width="1080" data-height="1920">
+      <div id="giris" data-composition-id="giris" data-composition-src="compositions/giris.html" data-start="0.00" data-duration="4.00" data-track-index="0" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div id="puanlar" data-composition-id="puanlar" data-composition-src="compositions/puanlar.html" data-start="4.00" data-duration="10.50" data-track-index="0" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div id="guvenlik" data-composition-id="guvenlik" data-composition-src="compositions/guvenlik.html" data-start="14.50" data-duration="8.40" data-track-index="0" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div id="gemma" data-composition-id="gemma" data-composition-src="compositions/gemma.html" data-start="22.90" data-duration="7.60" data-track-index="0" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div id="qwen" data-composition-id="qwen" data-composition-src="compositions/qwen.html" data-start="30.50" data-duration="12.70" data-track-index="0" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div id="medgemma" data-composition-id="medgemma" data-composition-src="compositions/medgemma.html" data-start="43.20" data-duration="9.60" data-track-index="0" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div id="sonuc" data-composition-id="sonuc" data-composition-src="compositions/sonuc.html" data-start="52.80" data-duration="9.80" data-track-index="0" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div id="altyazi" data-composition-id="altyazi" data-composition-src="compositions/altyazi.html" data-start="0" data-duration="62.6" data-track-index="1" data-track-kind="captions" data-width="1080" data-height="1920" style="z-index: 10"></div>
+      <audio id="voice" src="assets/audio/voice.m4a" data-start="0" data-duration="61.5" data-track-index="2"></audio>
     </div>
     <script>
-      const tl = gsap.timeline({ paused: true });
-      // Example: tl.fromTo("#title", { opacity: 0, filter: "blur(8px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.18, ease: "power4.out" }, 0);
-      window.__timelines["main"] = tl;
-      tl.seek(0);
+      window.__timelines["main"] = gsap.timeline({ paused: true });
     </script>
   </body>
 </html>

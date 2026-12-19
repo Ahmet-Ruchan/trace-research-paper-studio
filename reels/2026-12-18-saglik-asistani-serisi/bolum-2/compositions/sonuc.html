@@ -1,0 +1,77 @@
+<template>
+  <style>
+/* Newsreader (SIL OFL 1.1), variable weight 200-800, opsz 6-72. Paste these rules into the style block of every HTML file that uses the font: lint needs the @font-face in the same file. Paths are project-relative (assets/fonts/). */
+/* latin-ext */
+@font-face {
+  font-family: 'Newsreader';
+  font-style: italic;
+  font-weight: 200 800;
+  font-display: swap;
+  src: url('assets/fonts/newsreader-italic-latin-ext.woff2') format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Newsreader';
+  font-style: italic;
+  font-weight: 200 800;
+  font-display: swap;
+  src: url('assets/fonts/newsreader-italic-latin.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Newsreader';
+  font-style: normal;
+  font-weight: 200 800;
+  font-display: swap;
+  src: url('assets/fonts/newsreader-normal-latin-ext.woff2') format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Newsreader';
+  font-style: normal;
+  font-weight: 200 800;
+  font-display: swap;
+  src: url('assets/fonts/newsreader-normal-latin.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+#root { position: absolute; inset: 0; overflow: hidden;
+  --bg: #F5F5F2; --surface: #E7E8E4; --text: #16181B; --muted: #666B70; --accent: #2353C9; --accent2: #C2412D;
+  background: var(--bg); color: var(--text); font-family: 'Newsreader', serif; font-optical-sizing: auto; }
+.abs { position: absolute; }
+.ic { width: 100%; height: 100%; display: block; }
+.card { background: #FFFFFF; border: 2px solid var(--surface); border-radius: 34px; box-sizing: border-box; }
+.nm { font-weight: 600; white-space: nowrap; line-height: 1; }
+.nm small { font-size: 0.78em; font-weight: 400; color: var(--muted); margin-left: 8px; }
+.mut { color: var(--muted); }
+
+
+#sn-t { left: 80px; top: 290px; font-size: 104px; font-weight: 500; letter-spacing: -0.015em; line-height: 1.02; }
+.sn { left: 80px; width: 860px; height: 150px; display: flex; align-items: center; gap: 28px; padding: 0 36px; }
+.sn .lg { width: 80px; height: 80px; flex: none; }
+.sn .nm { font-size: 37px; }
+.sn .w { margin-left: auto; font-size: 64px; font-weight: 600; color: var(--accent); font-style: italic; }
+#sn-e { left: 80px; top: 1030px; font-size: 36px; }
+
+  </style>
+  <div id="root" data-composition-id="sonuc" data-width="1080" data-height="1920" data-duration="9.80">
+
+    <div id="sn-t" class="abs">Tek bir<br/>kazanan yok.</div>
+    <div id="sn-1" class="abs sn card" style="top:530px"><img class="lg" src="assets/logos/gemini-color.svg" alt="" /><span class="nm">MedGemma 2<small>26B-A4B</small></span><span class="w">Hız</span></div>
+    <div id="sn-2" class="abs sn card" style="top:690px"><img class="lg" src="assets/logos/gemini-color.svg" alt="" /><span class="nm">Gemma 4<small>31B</small></span><span class="w">Uyum</span></div>
+    <div id="sn-3" class="abs sn card" style="top:850px"><img class="lg" src="assets/logos/qwen-purple.svg" alt="" /><span class="nm">Qwen4<small>35B-A3B</small></span><span class="w">Derinlik</span></div>
+    <div id="sn-e" class="abs mut">Sırada · Bölüm 3/3: perde arkası</div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo('#sn-t', { opacity: 0, y: 40 }, { opacity: 1, y: 0, duration: 0.55, ease: 'power3.out' }, 0.05);
+    tl.fromTo('#sn-1', { opacity: 0, y: 40 }, { opacity: 1, y: 0, duration: 0.55, ease: 'power3.out' }, 1.54);
+    tl.fromTo('#sn-2', { opacity: 0, y: 40 }, { opacity: 1, y: 0, duration: 0.55, ease: 'power3.out' }, 3.05);
+    tl.fromTo('#sn-3', { opacity: 0, y: 40 }, { opacity: 1, y: 0, duration: 0.55, ease: 'power3.out' }, 5.40);
+    tl.fromTo('#sn-e', { opacity: 0 }, { opacity: 1, duration: 0.45, ease: 'power2.out' }, 7.60);
+    window.__timelines["sonuc"] = tl;
+  </script>
+</template>
