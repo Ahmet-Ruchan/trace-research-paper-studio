@@ -52,7 +52,8 @@
 #mod-h { left: 80px; top: 290px; font-size: 76px; font-weight: 500; }
 .mc { left: 80px; width: 860px; height: 190px; box-sizing: border-box; border-radius: 34px; background: #FFFFFF; border: 2px solid var(--surface); display: flex; align-items: center; gap: 40px; padding: 0 44px; }
 .mc .lg { width: 124px; height: 124px; flex: none; }
-.mc .n { font-size: 66px; font-weight: 600; line-height: 1; }
+.mc .n { font-size: 58px; font-weight: 600; line-height: 1; white-space: nowrap; }
+.mc .n small { font-size: 0.78em; font-weight: 400; color: var(--muted); margin-left: 6px; }
 .mc .d { font-size: 34px; color: var(--muted); margin-top: 12px; }
 #mod-c1 { top: 410px; } #mod-c2 { top: 620px; } #mod-c3 { top: 830px; }
 
@@ -60,9 +61,9 @@
   <div id="root" data-composition-id="modeller" data-width="1080" data-height="1920" data-duration="7.00">
 
     <div id="mod-h" class="abs">Üç model</div>
-    <div id="mod-c1" class="abs mc"><img class="lg" src="assets/logos/gemma-color.svg" alt="" /><div><div class="n">MedGemma 2</div><div class="d">Google · tıbba özel</div></div></div>
-    <div id="mod-c2" class="abs mc"><img class="lg" src="assets/logos/gemma-color.svg" alt="" /><div><div class="n">Gemma 4</div><div class="d">Google · genel amaçlı</div></div></div>
-    <div id="mod-c3" class="abs mc"><img class="lg" src="assets/logos/qwen-color.svg" alt="" /><div><div class="n">Qwen4</div><div class="d">Qwen · en büyük</div></div></div>
+    <div id="mod-c1" class="abs mc"><img class="lg" src="assets/logos/gemini-color.svg" alt="" /><div><div class="n">MedGemma 2<small>26B-A4B</small></div><div class="d">Google · tıbba özel</div></div></div>
+    <div id="mod-c2" class="abs mc"><img class="lg" src="assets/logos/gemini-color.svg" alt="" /><div><div class="n">Gemma 4<small>31B</small></div><div class="d">Google · genel amaçlı</div></div></div>
+    <div id="mod-c3" class="abs mc"><img class="lg" src="assets/logos/qwen-purple.svg" alt="" /><div><div class="n">Qwen4<small>35B-A3B</small></div><div class="d">Qwen · en büyük</div></div></div>
   </div>
   <script>
     const tl = gsap.timeline({ paused: true });

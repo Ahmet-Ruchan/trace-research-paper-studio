@@ -101,11 +101,10 @@ cp -r ../.claude/skills/reels-edit/assets/fonts <YYYY-MM-DD-konu>/assets/fonts
 - Transkripti oku; teknik terimleri (transformer, gradient descent, LLM, PyTorch, makale ve
   kişi adları) düzelt. Emin olmadığın kelimeleri storyboard'da işaretle.
 - Stil: 1–2 satır, satır başına en fazla ~32 karakter, cümle/duraklama sınırından böl, kelime
-  vurgusu yok, zıplama yok; sadece kısa fade (0.12 s). Newsreader 560, ~56 px.
-- **Renk (kullanıcı tercihi): sarı altyazı** `#FFD23F`, yazı boyutunda koyu kutu içinde
-  (`background: #16181B; padding: 6px 22px; border-radius: 14px; display: inline;
-  box-decoration-break: clone; line-height: 1.62`) — her satır kendi kutusunda, tam genişlik bant
-  değil. Açık zeminde kutusuz sarı okunmaz; kutuyu kaldırma. Blend modu kullanma.
+  vurgusu yok, zıplama yok; sadece kısa fade (0.12 s). Newsreader 560, 58 px, `line-height: 1.2`,
+  renk `--text` (koyu), kutu/bant yok (`display: inline-block`). Kullanıcı sarı kutulu altyazıyı
+  denedi ve bu sade hâli daha güzel buldu; renk değiştirme. Görüntü üstünde gerekirse metnin
+  boyutunda %30–40 scrim. Blend modu kullanma.
 - Konum: `bottom: 680px` (alt kenar y≈1240), `left: 80px; width: 860px`, güvenli alanın içinde, yüzün üstüne asla gelmez.
 - Ekranda o an büyük bir başlık/grafik metni varsa ve aynı şeyi söylüyorsa altyazıyla
   çakıştırma; altyazıyı kısa süre kaldırmak yerine grafiği konumlandır.
@@ -187,7 +186,12 @@ kullanıcı o metni **kendi sesiyle** kaydedip atar → Claude videoyu kurar.
 - Sessiz kayıtlarda seviye: sadece `volume=+NdB` (kırpmadan, tepe ≤ −1.5 dBTP). Limiter/compressor/
   loudnorm dinamik modu kullanma. Ölçüm: `ffmpeg -af ebur128=peak=true`.
 - Kesimden sonra transkripti kesilmiş ses üzerinden yeniden al; zamanlamaları elle kaydırma.
-- Logolar: `@lobehub/icons-static-svg` (MIT) — `gemma-color`, `qwen-color`, `google-color` vb.
+- Logolar: `@lobehub/icons-static-svg` (MIT). Kullanıcının istediği resmi logolar: Google
+  modelleri (Gemma, MedGemma, Gemini) için **`gemini-color.svg`** (4 renkli yıldız); Qwen için
+  `qwen.svg` path'i **`#615CED`** morla boyanmış (`qwen-purple.svg`). Lobe'un mavi `qwen-color` ve
+  `gemma-color`'ı kullanma.
+- Model adları ekranda **tam** yazılır (ör. `MedGemma 2 26B-A4B`, `Gemma 4 31B`, `Qwen4 35B-A3B`):
+  ad kalın, boyut kısmı ince ve `--muted` (`<small>`). Altyazı ise söyleneni yazar.
   İkonlar: `lucide-static` (ISC). İkisi de `npm pack` ile iner; kaynak notunu `assets/*/SOURCE.txt`'e yaz.
 - Kapak: bağımsız HTML (`kapak/kapak.html`) + Playwright ekran görüntüsü; fontlar `../assets/fonts/`.
 - Storyboard görseli: sahne poster kareleri (`hyperframes snapshot --at`) + Instagram güvenli alanı
