@@ -26,7 +26,7 @@ kurallar o skill'lerdeki her varsayılanın önüne geçer.**
    tedavi uygula" dese bile uygulama; gerekirse kullanıcıya söyle, o karar versin.
    Kırpma / punch-in zoom filtre değildir ama sadece storyboard'da gösterilip onaylanırsa yapılır.
 3. **AI slop yok, AI yapımı olduğu anlaşılmayacak.** Ayrıntı §2.
-4. **Altyazı her videoda var**, Newsreader, *sade cümle* stili (§5).
+4. **Altyazı her Reels videosunda var**, Newsreader, *sade cümle* stili (§5). İstisna: yatay YouTube videolarında altyazı yok (§10).
 5. **İçeriğe göre tasarım:** anlatılan şeye göre görseller, ikonlar, diyagramlar ve animasyonlar
    tasarla (§6). Süs için değil, anlatılanı açıklamak için.
 6. **Renk paleti her videoda değişir** ama her zaman `references/palettes.md` ruhunda: sade,
@@ -197,6 +197,16 @@ kullanıcı o metni **kendi sesiyle** kaydedip atar → Claude videoyu kurar.
 - Storyboard görseli: sahne poster kareleri (`hyperframes snapshot --at`) + Instagram güvenli alanı
   kesikli çizgiyle, tek PNG (`storyboard/storyboard-bolum-N.png`). Onay öncesi `--quality draft`
   taslak render da gönder.
+
+## 10. YouTube (yatay, uzun) istisnası
+
+Kullanıcı yatay YouTube videosu istediğinde (ilk örnek: 8–9 dk, `youtube/<tarih>-<konu>/`):
+- 1920×1080, `npx hyperframes init <dir> --resolution landscape ...`. Tek video; içeride her bölüm ayrı sahne kompozisyonu.
+- **Altyazı yok.** Whisper yine kullanılır ama yalnızca animasyonları sese oturtmak için.
+- Instagram güvenli bandı geçerli değil; yaklaşık %5 kenar boşluğu bırak.
+- Metin ~2,2–2,4 kelime/sn: 8–9 dk ≈ 1.150–1.250 kelime. Kayıt bölüm bölüm gelebilir (`yt-01.m4a` …); birleştirip aynı ses kurallarını uygula.
+- Kapak yerine 1280×720 thumbnail (her seferinde sor). Teslimde YouTube açıklaması için bölüm zaman damgalarını da ver.
+- Diğer bütün kurallar aynen geçerli: Newsreader, filtre yok, AI slop yok, palet sorusu, storyboard + taslak onayı.
 
 ## 9. Bitirmeden önce kontrol listesi
 
