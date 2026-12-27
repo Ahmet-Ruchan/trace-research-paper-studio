@@ -3,6 +3,6 @@
 - Palet: **Kâğıt & ultramarin** (bg #FBF8F1 · surface #EFEAE0 · text #141414 · muted #6B6760 · accent #2A3FBF · accent2 #A86A0E). Bütün seri aynı palet.
 - Kapak: **Büyük notasyon** — konunun simgesi kapağın yarısını kaplar (1: a · b, 2: AB, 3: ‖x‖), altında konu adı ve "Math Foundations for ML · n".
 - Kod kartları: evet, 1 satırlık NumPy (Newsreader ile, kod kartı içinde).
-- Terimler: ekranda ve seste hem Türkçe hem İngilizce (“nokta çarpım · dot product”).
+- Terimler: yalnızca ana konu başlıklarının İngilizcesi (ör. “nokta çarpım · dot product”, “scalar multiplication”, “normalization”), hem seste hem ekranda. Her kelime çevrilmez.
 - Altyazı: sade cümle, her videoda (Reels kuralı).
 - Durum: Video 1 metni hazır, ses kaydı bekleniyor. Kalan 18 konunun listesi bekleniyor.
