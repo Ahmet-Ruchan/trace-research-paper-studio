@@ -6,4 +6,4 @@
 - Terimler: yalnızca ana konu başlıklarının İngilizcesi (ör. “nokta çarpım · dot product”, “scalar multiplication”, “normalization”), hem seste hem ekranda. Her kelime çevrilmez.
 - Altyazı: sade cümle, her videoda (Reels kuralı).
 - Görseller: Manim (2D düzlem, 3D x-y-z eksenleri, oklar, matrisler); yazı yalnızca destek.
-- Durum: Video 1 tamam. Video 2 ses geldi; storyboard, kapak, taslak hazır (onay bekliyor). Video 3 metni verildi.
+- Durum: Video 1, 2, 3 tamam (video 3 final 99,9 sn, -20,4 LUFS, tepe -1,9). Sıradaki konular bekleniyor.
