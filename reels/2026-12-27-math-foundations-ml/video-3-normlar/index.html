@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="tr" data-resolution="portrait">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=1080, height=1920" />
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+<style>
+/* Newsreader (SIL OFL 1.1), variable weight 200-800, opsz 6-72. Paste these rules into the style block of every HTML file that uses the font: lint needs the @font-face in the same file. Paths are project-relative (assets/fonts/). */
+/* latin-ext */
+@font-face {
+  font-family: 'Newsreader';
+  font-style: italic;
+  font-weight: 200 800;
+  font-display: swap;
+  src: url('assets/fonts/newsreader-italic-latin-ext.woff2') format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Newsreader';
+  font-style: italic;
+  font-weight: 200 800;
+  font-display: swap;
+  src: url('assets/fonts/newsreader-italic-latin.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Newsreader';
+  font-style: normal;
+  font-weight: 200 800;
+  font-display: swap;
+  src: url('assets/fonts/newsreader-normal-latin-ext.woff2') format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Newsreader';
+  font-style: normal;
+  font-weight: 200 800;
+  font-display: swap;
+  src: url('assets/fonts/newsreader-normal-latin.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html, body { width: 1080px; height: 1920px; overflow: hidden; background: #FBF8F1; }
+#root { position: relative; width: 100%; height: 100%; overflow: hidden;
+  --bg: #FBF8F1; --surface: #EFEAE0; --text: #141414; --muted: #6B6760; --accent: #2A3FBF; --accent2: #A86A0E;
+  background: var(--bg); color: var(--text); font-family: 'Newsreader', serif; font-optical-sizing: auto; }
+.mv { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; z-index: 1; }
+.lay { position: absolute; z-index: 5; }
+.ic { width: 100%; height: 100%; display: block; }
+.hd { left: 80px; top: 290px; width: 920px; text-align: center; }
+.hd .k { font-size: 36px; line-height: 1.15; color: var(--muted); font-weight: 450; margin-bottom: 6px; }
+.hd .k em { color: var(--accent); font-style: italic; font-weight: 500; }
+.hd .t { font-size: 60px; line-height: 1.15; font-weight: 560; white-space: nowrap; }
+#intro { left: 80px; top: 330px; width: 920px; text-align: center; }
+#intro .s { font-size: 36px; color: var(--muted); font-weight: 450; }
+#intro .n { font-size: 132px; font-weight: 600; line-height: 1.05; margin-top: 28px; }
+#intro .e { font-size: 64px; font-style: italic; color: var(--accent); font-weight: 450; margin-top: 4px; }
+.card { left: 110px; width: 860px; background: var(--surface); border-radius: 28px; padding: 30px 44px; }
+.code { font-size: 38px; line-height: 1.45; white-space: nowrap; }
+.code .c { color: var(--muted); }
+.code .r { color: var(--accent); font-weight: 600; }
+.code .x { color: var(--accent2); font-weight: 600; }
+.code .ln { display: block; }
+.code .ln b { font-weight: 400; display: inline-block; width: 520px; }
+.inf { width: 0.62em; height: 0.3em; display: inline-block; vertical-align: -0.02em; margin-left: 0.04em; }
+.hd sub { font-size: 0.8em; }
+.note { font-size: 36px; color: var(--accent2); margin-top: 10px; }
+.chips { left: 80px; top: 400px; width: 920px; display: flex; justify-content: center; gap: 28px; }
+.chip { display: flex; align-items: center; gap: 16px; background: var(--surface); border-radius: 999px;
+  padding: 16px 30px; font-size: 38px; font-weight: 500; white-space: nowrap; }
+.chip .i { width: 44px; height: 44px; color: var(--accent); flex: none; }
+#next { left: 80px; top: 840px; width: 920px; text-align: center; }
+#next .s { font-size: 36px; color: var(--muted); }
+#next .n { font-size: 84px; font-weight: 600; line-height: 1.1; }
+#next .n em { font-size: 60px; font-style: italic; color: var(--accent); font-weight: 450; }
+.cap { position: absolute; left: 80px; width: 860px; bottom: 680px; text-align: center; z-index: 9; }
+.cap span { display: inline-block; font-size: 58px; font-weight: 560; line-height: 1.2; color: var(--text); }
+
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="99.9" data-width="1080" data-height="1920">
+<video id="m1" class="clip mv" src="assets/manim/S1Giris.mp4" muted playsinline data-start="0.00" data-duration="5.75" data-track-index="0"></video>
+<video id="m2" class="clip mv" src="assets/manim/S2Normlar.mp4" muted playsinline data-start="5.75" data-duration="29.26" data-track-index="0"></video>
+<video id="m3" class="clip mv" src="assets/manim/S3Birim.mp4" muted playsinline data-start="35.01" data-duration="10.41" data-track-index="0"></video>
+<video id="m4" class="clip mv" src="assets/manim/S4Regul.mp4" muted playsinline data-start="45.42" data-duration="11.25" data-track-index="0"></video>
+<video id="m5" class="clip mv" src="assets/manim/S5Frob.mp4" muted playsinline data-start="56.67" data-duration="8.31" data-track-index="0"></video>
+<video id="m6" class="clip mv" src="assets/manim/S6Bagimsiz.mp4" muted playsinline data-start="64.98" data-duration="28.53" data-track-index="0"></video>
+<div id="intro" class="clip lay" data-start="0.00" data-duration="5.75" data-track-index="1"><div class="s">Math Foundations for Machine Learning</div><div class="n">3 · Normlar</div><div class="e">Norms</div></div>
+<div id="h2" class="clip lay hd" data-start="5.75" data-duration="6.34" data-track-index="1"><div class="k"><em>norm</em></div><div class="t">bir vektör ne kadar büyük?</div></div>
+<div id="h3" class="clip lay hd" data-start="12.09" data-duration="7.90" data-track-index="1"><div class="k"><em>L<sub>2</sub> norm</em></div><div class="t">Pisagor uzunluğu</div></div>
+<div id="h4" class="clip lay hd" data-start="19.99" data-duration="10.65" data-track-index="1"><div class="k"><em>L<sub>1</sub> norm</em></div><div class="t">mutlak değerlerin toplamı</div></div>
+<div id="h5" class="clip lay hd" data-start="30.64" data-duration="4.37" data-track-index="1"><div class="k"><em>L<svg class="inf" viewBox="0 0 26 12"><path d="M13 6C10 1.5 3 1.5 3 6s7 4.5 10 0 10-4.5 10 0-7 4.5-10 0Z" fill="none" stroke="currentColor" stroke-width="1.9"/></svg> norm</em></div><div class="t">en büyük mutlak değer</div></div>
+<div id="h6" class="clip lay hd" data-start="35.01" data-duration="10.41" data-track-index="1"><div class="k">normu 1 olan noktalar</div><div class="t">üç norm, üç şekil</div></div>
+<div id="h7" class="clip lay hd" data-start="45.42" data-duration="11.25" data-track-index="1"><div class="k"><em>regularization</em></div><div class="t">düzenlileştirme</div></div>
+<div id="h8" class="clip lay hd" data-start="56.67" data-duration="8.31" data-track-index="1"><div class="k"><em>Frobenius norm</em></div><div class="t">matrisin normu</div></div>
+<div id="h9" class="clip lay hd" data-start="64.98" data-duration="28.53" data-track-index="1"><div class="k"><em>linear independence</em></div><div class="t">doğrusal bağımsızlık</div></div>
+<div id="h10" class="clip lay hd" data-start="93.51" data-duration="6.39" data-track-index="1"><div class="k">kod · NumPy</div><div class="t">norm tek satır</div></div>
+<div id="card1" class="clip lay card" style="top:450px" data-start="93.55" data-duration="6.35" data-track-index="2"><div class="code"><span class="ln c">import numpy as np</span><span class="ln">x = np.array([3, 4])</span><span class="ln" id="c1a"><b>np.linalg.norm(x)</b><span class="c"># <span class="r">5.0</span></span></span><span class="ln" id="c1b"><b>np.linalg.norm(x, 1)</b><span class="c"># <span class="r">7.0</span></span></span><span class="ln" id="c1c"><b>np.linalg.norm(x, np.inf)</b><span class="c"># <span class="r">4.0</span></span></span></div></div>
+<div id="next" class="clip lay" style="top:900px" data-start="97.55" data-duration="2.35" data-track-index="2"><div class="s">Math Foundations for Machine Learning</div><div class="n">3 · Normlar <em>Norms</em></div></div>
+<div id="cap-01" class="clip cap" data-start="0.07" data-duration="2.20" data-track-index="3"><span>Vektörleri ve matrisleri gördük.</span></div>
+<div id="cap-02" class="clip cap" data-start="2.27" data-duration="2.28" data-track-index="3"><span>Şimdi soru şu: bir vektör ne kadar büyük?</span></div>
+<div id="cap-03" class="clip cap" data-start="4.55" data-duration="1.20" data-track-index="3"><span>Cevap: norm.</span></div>
+<div id="cap-04" class="clip cap" data-start="5.75" data-duration="2.12" data-track-index="3"><span>Norm, bir vektörün büyüklüğünü</span></div>
+<div id="cap-05" class="clip cap" data-start="7.87" data-duration="1.63" data-track-index="3"><span>tek bir sayıyla ölçer.</span></div>
+<div id="cap-06" class="clip cap" data-start="9.50" data-duration="1.73" data-track-index="3"><span>Ama ölçmenin birden fazla yolu var.</span></div>
+<div id="cap-07" class="clip cap" data-start="11.23" data-duration="2.04" data-track-index="3"><span>En bilineni L2 norm.</span></div>
+<div id="cap-08" class="clip cap" data-start="13.27" data-duration="4.15" data-track-index="3"><span>Pisagor&#x27;u hatırla: 3, 4 vektörünün uzunluğu,</span></div>
+<div id="cap-09" class="clip cap" data-start="17.42" data-duration="2.57" data-track-index="3"><span>karelerinin toplamının karekökü, yani 5.</span></div>
+<div id="cap-10" class="clip cap" data-start="19.99" data-duration="2.46" data-track-index="3"><span>L1 norm ise mutlak değerleri toplar.</span></div>
+<div id="cap-11" class="clip cap" data-start="22.45" data-duration="1.79" data-track-index="3"><span>3 artı 4, yani 7.</span></div>
+<div id="cap-12" class="clip cap" data-start="24.24" data-duration="2.18" data-track-index="3"><span>Bunun diğer adı Manhattan.</span></div>
+<div id="cap-13" class="clip cap" data-start="26.42" data-duration="2.71" data-track-index="3"><span>Yani şehirlerde bloklar arasında yürümek gibi.</span></div>
+<div id="cap-14" class="clip cap" data-start="29.13" data-duration="1.51" data-track-index="3"><span>Çapraz gidemezsin.</span></div>
+<div id="cap-15" class="clip cap" data-start="30.64" data-duration="3.24" data-track-index="3"><span>L sonsuz norm ise en büyük mutlak değeri alır.</span></div>
+<div id="cap-16" class="clip cap" data-start="33.88" data-duration="1.13" data-track-index="3"><span>Burada 4.</span></div>
+<div id="cap-17" class="clip cap" data-start="35.01" data-duration="1.89" data-track-index="3"><span>Üçünü yan yana görmek için</span></div>
+<div id="cap-18" class="clip cap" data-start="36.90" data-duration="2.64" data-track-index="3"><span>normu 1 olan bütün noktaları çiz.</span></div>
+<div id="cap-19" class="clip cap" data-start="39.54" data-duration="5.88" data-track-index="3"><span>L2 bir daire, L1 elmas, L sonsuz bir kare.</span></div>
+<div id="cap-20" class="clip cap" data-start="45.42" data-duration="1.94" data-track-index="3"><span>Makine öğrenmesinde bu fark önemli.</span></div>
+<div id="cap-21" class="clip cap" data-start="47.36" data-duration="3.52" data-track-index="3"><span>Buna düzenlileştirme, regularization deniyor.</span></div>
+<div id="cap-22" class="clip cap" data-start="50.88" data-duration="2.93" data-track-index="3"><span>L1 bazı ağırlıkları tam sıfıra iter.</span></div>
+<div id="cap-23" class="clip cap" data-start="53.81" data-duration="2.86" data-track-index="3"><span>L2 ise hepsini biraz küçültüyor.</span></div>
+<div id="cap-24" class="clip cap" data-start="56.67" data-duration="2.91" data-track-index="3"><span>Matrisler için de bir norm var: Frobenius norm.</span></div>
+<div id="cap-25" class="clip cap" data-start="59.58" data-duration="2.37" data-track-index="3"><span>Bütün elemanların karelerini toplar,</span></div>
+<div id="cap-26" class="clip cap" data-start="61.95" data-duration="1.25" data-track-index="3"><span>karekökünü alırsın.</span></div>
+<div id="cap-27" class="clip cap" data-start="63.20" data-duration="1.78" data-track-index="3"><span>Yani L2&#x27;ye benziyor.</span></div>
+<div id="cap-28" class="clip cap" data-start="64.98" data-duration="2.62" data-track-index="3"><span>Son kavram: doğrusal bağımsızlık.</span></div>
+<div id="cap-29" class="clip cap" data-start="67.60" data-duration="1.98" data-track-index="3"><span>Linear independence.</span></div>
+<div id="cap-30" class="clip cap" data-start="69.58" data-duration="3.14" data-track-index="3"><span>Bir vektör, diğerlerinin katı ya da toplamı olarak</span></div>
+<div id="cap-31" class="clip cap" data-start="72.72" data-duration="3.38" data-track-index="3"><span>yazılamıyorsa bu vektörler bağımsızdır.</span></div>
+<div id="cap-32" class="clip cap" data-start="76.10" data-duration="2.25" data-track-index="3"><span>1, 2 ile 2, 4&#x27;e bak.</span></div>
+<div id="cap-33" class="clip cap" data-start="78.35" data-duration="3.05" data-track-index="3"><span>İkincisi, birincinin tam iki katı.</span></div>
+<div id="cap-34" class="clip cap" data-start="81.40" data-duration="2.87" data-track-index="3"><span>Aynı doğru üzerindeler, yani bağımlılar.</span></div>
+<div id="cap-35" class="clip cap" data-start="84.27" data-duration="4.37" data-track-index="3"><span>1, 2 ile 3, 1 ise bütün düzleme ulaşabilir.</span></div>
+<div id="cap-36" class="clip cap" data-start="88.64" data-duration="2.23" data-track-index="3"><span>Bağımsız vektörler, verinin kaç farklı yönde</span></div>
+<div id="cap-37" class="clip cap" data-start="90.87" data-duration="2.64" data-track-index="3"><span>gerçekten yeni bilgi taşıdığını söyler.</span></div>
+<div id="cap-38" class="clip cap" data-start="93.51" data-duration="4.06" data-track-index="3"><span>Kodda np.linalg.norm.</span></div>
+<div id="cap-39" class="clip cap" data-start="97.57" data-duration="2.33" data-track-index="3"><span>Sıradaki konuda görüşmek üzere.</span></div>
+<audio id="vo" src="assets/audio/voice.m4a" data-start="0" data-duration="99.37" data-track-index="8"></audio>
+</div>
+<script>
+window.__timelines = window.__timelines || {};
+const tl = gsap.timeline({ paused: true });
+tl.to("#intro", {opacity: 0, duration: 0.3}, 5.40);
+tl.fromTo("#h2", {opacity: 0, y: 14}, {opacity: 1, y: 0, duration: 0.4, ease: "power2.out"}, 5.80);
+tl.to("#h2", {opacity: 0, duration: 0.25}, 11.79);
+tl.fromTo("#h3", {opacity: 0, y: 14}, {opacity: 1, y: 0, duration: 0.4, ease: "power2.out"}, 12.14);
+tl.to("#h3", {opacity: 0, duration: 0.25}, 19.69);
+tl.fromTo("#h4", {opacity: 0, y: 14}, {opacity: 1, y: 0, duration: 0.4, ease: "power2.out"}, 20.04);
+tl.to("#h4", {opacity: 0, duration: 0.25}, 30.34);
+tl.fromTo("#h5", {opacity: 0, y: 14}, {opacity: 1, y: 0, duration: 0.4, ease: "power2.out"}, 30.69);
+tl.to("#h5", {opacity: 0, duration: 0.25}, 34.71);
+tl.fromTo("#h6", {opacity: 0, y: 14}, {opacity: 1, y: 0, duration: 0.4, ease: "power2.out"}, 35.06);
+tl.to("#h6", {opacity: 0, duration: 0.25}, 45.12);
+tl.fromTo("#h7", {opacity: 0, y: 14}, {opacity: 1, y: 0, duration: 0.4, ease: "power2.out"}, 45.47);
+tl.to("#h7", {opacity: 0, duration: 0.25}, 56.37);
+tl.fromTo("#h8", {opacity: 0, y: 14}, {opacity: 1, y: 0, duration: 0.4, ease: "power2.out"}, 56.72);
+tl.to("#h8", {opacity: 0, duration: 0.25}, 64.68);
+tl.fromTo("#h9", {opacity: 0, y: 14}, {opacity: 1, y: 0, duration: 0.4, ease: "power2.out"}, 65.03);
+tl.to("#h9", {opacity: 0, duration: 0.25}, 93.21);
+tl.fromTo("#h10", {opacity: 0, y: 14}, {opacity: 1, y: 0, duration: 0.4, ease: "power2.out"}, 93.56);
+tl.fromTo("#card1", {opacity: 0, y: 20}, {opacity: 1, y: 0, duration: 0.45, ease: "power2.out"}, 95.40);
+tl.fromTo("#c1a", {opacity: 0}, {opacity: 1, duration: 0.3}, 94.3);
+tl.fromTo("#c1b", {opacity: 0}, {opacity: 1, duration: 0.3}, 95.1);
+tl.fromTo("#c1c", {opacity: 0}, {opacity: 1, duration: 0.3}, 95.9);
+tl.fromTo("#next", {opacity: 0, y: 18}, {opacity: 1, y: 0, duration: 0.45, ease: "power2.out"}, 97.6);
+window.__timelines["main"] = tl;
+</script>
+</body>
+</html>
