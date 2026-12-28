@@ -1,9 +1,19 @@
 # Math Foundations for Machine Learning — seri kararları
 
 - Palet: **Kâğıt & ultramarin** (bg #FBF8F1 · surface #EFEAE0 · text #141414 · muted #6B6760 · accent #2A3FBF · accent2 #A86A0E). Bütün seri aynı palet.
-- Kapak: **Büyük notasyon** — konunun simgesi kapağın yarısını kaplar (1: a · b, 2: AB, 3: ‖x‖), altında konu adı ve "Math Foundations for ML · n".
+- Kapak: **Büyük notasyon** — konunun simgesi kapağın yarısını kaplar (1: a · b, 2: AB, 3: ‖x‖₂, 4: cos θ, 5: Aᵀ, 6: ∇f, 7: w − η∇L), altında konu adı ve "Math Foundations for ML · n".
 - Kod kartları: evet, 1 satırlık NumPy (Newsreader ile, kod kartı içinde).
 - Terimler: yalnızca ana konu başlıklarının İngilizcesi (ör. “nokta çarpım · dot product”, “scalar multiplication”, “normalization”), hem seste hem ekranda. Her kelime çevrilmez.
 - Altyazı: sade cümle, her videoda (Reels kuralı).
 - Görseller: Manim (2D düzlem, 3D x-y-z eksenleri, oklar, matrisler); yazı yalnızca destek.
-- Durum: Video 1, 2, 3 tamam (video 3 final 99,9 sn, -20,4 LUFS, tepe -1,9). Sıradaki konular bekleniyor.
+- Gruplama (kurs konuları 1–14):
+  | Video | Konular |
+  |---|---|
+  | 1 · Vektörler | Vector Operations, Element-wise Sum, Dot Product |
+  | 2 · Matrisler | Matrix Basics, Matrix Multiplication (12 · Matrix times Matrix) |
+  | 3 · Normlar | Norms, Linear Independence |
+  | 4 · Kosinüs benzerliği | 8 · Cosine Similarity |
+  | 5 · Matris işlemleri | 9 · Transpose, 10 · Scalar Multiplication of a Matrix, 11 · Matrix-Vector Product |
+  | 6 · Türev ve gradyan | 13 · Derivatives and Gradients |
+  | 7 · Gradient descent | 14 · Gradient Descent Updates |
+- Durum: Video 1, 2, 3 tamam (video 3 final 99,9 sn, -20,4 LUFS, tepe -1,9). Video 4 metni verildi, ses bekleniyor.
