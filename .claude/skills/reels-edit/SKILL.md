@@ -124,6 +124,18 @@ cp -r ../.claude/skills/reels-edit/assets/fonts <YYYY-MM-DD-konu>/assets/fonts
 - Grafikler kullanıcıyı kapatmaz: konuşan kafa varsa grafikler üst/yan alanda, kart hâlinde
   ya da kısa tam ekran ara sahne olarak.
 
+## 6b. Matematik görselleri — Manim (3Blue1Brown tarzı)
+
+Matematik/ML konularında ekran sadece yazı olmaz: koordinat düzlemleri, x-y-z eksenleri, oklar, matrisler, dönüşümler, grafikler gösterilir. Araç: **Manim Community** (3Blue1Brown'un kütüphanesinin topluluk sürümü), `/opt/manim-venv/bin/manim` (ortam kurulum betiği kurar; yoksa: `apt-get install -y libpango1.0-dev`, `python3 -m venv /opt/manim-venv && /opt/manim-venv/bin/pip install manim==0.22.1`, Newsreader TTF'leri `/usr/local/share/fonts/newsreader/` + `fc-cache -f`; TTF'ler `assets/fonts-ttf/` içinde de var).
+
+- Sahne ayarı (dikey): `config.pixel_width, config.pixel_height = 1080, 1920`, `config.frame_width, config.frame_height = 9, 16` (1 birim = 120 px), `config.background_color` = paletin `--bg`'si. Renkler palet token'larından.
+- Yazı: yalnızca `Text(..., font="Newsreader")` / `MarkupText`. **`MathTex`/`Tex` kullanma** (LaTeX fontu Newsreader değil). Matris için `Matrix(..., element_to_mobject=lambda x: Text(str(x), font="Newsreader"))`.
+- Güvenli bant: içerik y +5,6 … −1,0 birim (piksel 280–1080), x ±3,9 birim. Altyazı HyperFrames'te, Manim'de değil.
+- Render: `manim -qh --fps 30 sahne.py Sinif` → mp4 (opak, zemin = palet bg). Hızlı bakış: `-ql -s` (son kare PNG).
+- HyperFrames'e: `<video class="clip" src="assets/manim/X.mp4" muted playsinline data-start=… data-duration=…>` (süre = mp4 süresi). Video oynatma/seek kodu yazma; framework kare kare seek eder (test edildi).
+- Animasyon zamanlaması sese göre: transkriptteki kelime zamanlarından `self.wait()` / `run_time` hesapla; her konuşma cümlesine bir Manim sahnesi.
+- 3D: `ThreeDScene` + `ThreeDAxes`, `set_camera_orientation(phi=…, theta=…)`, yavaş `begin_ambient_camera_rotation`. 3D'yi kanıt için değil anlamak için kullan; abartılı dönüş yok.
+
 ## 7. Kapak (Reels cover)
 
 Her videoda sor (AskUserQuestion), 2–3 seçenek sun, ör.:
