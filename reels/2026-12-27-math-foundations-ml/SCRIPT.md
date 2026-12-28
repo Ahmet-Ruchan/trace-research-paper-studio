@@ -58,3 +58,26 @@ Ana terimlerin İngilizcesi: matrices, shape, matrix multiplication.
 - Sayıları metindeki gibi oku: “1, 2 satırı ile 3, 1 sütunu”; “2'ye 3”, “3'e 4”.
 - “A, at işareti, B” = `A @ B` (NumPy'da matris çarpımı). İstersen “A et B” de diyebilirsin.
 - “yamultur” = shear; ekranda ızgaranın eğildiği an.
+
+## Video 3 · Normlar · Norms (192 kelime, ≈ 83 sn)
+
+| # | Okunacak metin | Ekranda |
+|---|---|---|
+| 1 | Vektörleri ve matrisleri gördük. Şimdi soru şu: bir vektör ne kadar büyük? Cevap: norm. | Seri başlığı, “3 · Normlar · Norms”; ‖x‖ sembolü büyük. |
+| 2 | Norm, bir vektörün büyüklüğünü tek bir sayıyla ölçer. Ama ölçmenin birden fazla yolu var. | **Manim:** düzlemde x = [3, 4] oku; yanında “‖x‖ = ?”. |
+| 3 | En bilineni L2 norm. Pisagor'u hatırla: 3, 4 vektörünün uzunluğu, karelerin toplamının karekökü. Yani 5. | Başlık “L2 norm”. **Manim:** 3 ve 4 kenarlı dik üçgen çizilir; √(3² + 4²) = 5; ok boyunca “5”. |
+| 4 | L1 norm ise mutlak değerleri toplar: 3 artı 4, yani 7. Şehirde bloklar arasında yürümek gibi; çapraz gidemezsin. | Başlık “L1 norm”. **Manim:** ızgara üstünde merdiven yol (sağa 3, yukarı 4) yanar; |3| + |4| = 7. |
+| 5 | L sonsuz norm ise en büyük mutlak değeri alır. Burada 4. | Başlık “L∞ norm”. [3, 4] içinde 4 vurgulanır; max(|3|, |4|) = 4. |
+| 6 | Üçünü yan yana görmek için, normu 1 olan bütün noktaları çiz: L2 bir daire, L1 bir elmas, L sonsuz bir kare. | **Manim:** aynı düzlemde birim daire, elmas ve kare sırayla çizilir, her biri kendi renginde ve etiketiyle. |
+| 7 | Makine öğrenmesinde bu fark önemli. Buna düzenlileştirme, regularization deniyor: L1 bazı ağırlıkları tam sıfıra iter, L2 ise hepsini biraz küçültür. | Başlık “düzenlileştirme · regularization”. Ağırlık çubukları: L1 tarafında bazıları sıfıra iner, L2 tarafında hepsi biraz kısalır. |
+| 8 | Matrisler için de bir norm var: Frobenius norm. Bütün elemanların karelerini toplar, karekökünü alırsın. | Başlık “Frobenius norm”. Matris [[1, 2], [2, 4]]; hücreler tek tek kareye döner: 1 + 4 + 4 + 16 = 25 → √25 = 5. |
+| 9 | Son kavram: doğrusal bağımsızlık, linear independence. Bir vektör, diğerlerinin katı ya da toplamı olarak yazılamıyorsa, bu vektörler bağımsızdır. | Başlık “doğrusal bağımsızlık · linear independence”. |
+| 10 | 1, 2 ile 2, 4'e bak: ikincisi birincinin tam iki katı. Aynı doğru üzerindeler, yani bağımlılar. 1, 2 ile 3, 1 ise bütün düzleme ulaşabilir. | **Manim:** [1, 2] ve [2, 4] aynı doğruda, doğru boyunca ince şerit → “bağımlı”. Sonra [1, 2] ve [3, 1]; bileşimleri bütün ızgarayı renklendirir → “bağımsız”. |
+| 11 | Bağımsız vektörler, verinin kaç farklı yönde gerçekten yeni bilgi taşıdığını söyler. | İki bağımsız ok, “2 yön = 2 yeni bilgi”. |
+| 12 | Kodda: n p nokta linalg nokta norm. Sıradaki konuda görüşmek üzere. | Kod kartı: `np.linalg.norm(x)  # 5.0`, `np.linalg.norm(x, 1)  # 7.0`, `np.linalg.norm(x, np.inf)  # 4.0`. Seri başlığı. |
+
+### Kayıt notları
+
+- “L sonsuz” = L∞ (max norm); “L2”yi “el iki” diye oku.
+- “n p nokta linalg nokta norm” = `np.linalg.norm`; “linalg”ı “lin alg” diye okuyabilirsin.
+- Sayıları metindeki gibi oku: “3, 4 vektörü”, “1, 2 ile 2, 4”.
