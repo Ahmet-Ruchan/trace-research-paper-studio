@@ -124,6 +124,8 @@ cp -r ../.claude/skills/reels-edit/assets/fonts <YYYY-MM-DD-konu>/assets/fonts
 - Grafikler kullanıcıyı kapatmaz: konuşan kafa varsa grafikler üst/yan alanda, kart hâlinde
   ya da kısa tam ekran ara sahne olarak.
 
+- **Her yeni metin dosya olarak verilir:** metni sohbete yazmanın yanında, seri klasöründe `metinler/<video>.md` (önce numaralı okunacak metin, sonra Ekranda tablosu ve kayıt notları) oluştur ve SendUserFile ile gönder.
+
 ## 6b. Matematik görselleri — Manim (3Blue1Brown tarzı)
 
 Matematik/ML konularında ekran sadece yazı olmaz: koordinat düzlemleri, x-y-z eksenleri, oklar, matrisler, dönüşümler, grafikler gösterilir. Araç: **Manim Community** (3Blue1Brown'un kütüphanesinin topluluk sürümü), `/opt/manim-venv/bin/manim` (ortam kurulum betiği kurar; yoksa: `apt-get install -y libpango1.0-dev`, `python3 -m venv /opt/manim-venv && /opt/manim-venv/bin/pip install manim==0.22.1`, Newsreader TTF'leri `/usr/local/share/fonts/newsreader/` + `fc-cache -f`; TTF'ler `assets/fonts-ttf/` içinde de var).
