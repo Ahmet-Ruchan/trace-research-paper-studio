@@ -16,4 +16,4 @@
   | 5 · Matris işlemleri | 9 · Transpose, 10 · Scalar Multiplication of a Matrix, 11 · Matrix-Vector Product |
   | 6 · Türev ve gradyan | 13 · Derivatives and Gradients |
   | 7 · Gradient descent | 14 · Gradient Descent Updates |
-- Durum: Video 1, 2, 3 tamam (video 3 final 99,9 sn, -20,4 LUFS, tepe -1,9). Video 4 ses geldi, storyboard + kapak hazır. Video 5 metni verildi.
+- Durum: Video 1, 2, 3 tamam (video 3 final 99,9 sn, -20,4 LUFS, tepe -1,9). Video 4 tamam (73,7 sn, -21,3 LUFS, tepe -2,0). Video 5 metni verildi, ses bekleniyor.
