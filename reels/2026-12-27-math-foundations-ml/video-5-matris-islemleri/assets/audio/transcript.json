@@ -1,0 +1,1070 @@
+[
+  {
+    "text": "Matrisleri",
+    "start": 0.18,
+    "end": 0.51,
+    "id": "w0"
+  },
+  {
+    "text": "ve",
+    "start": 0.61,
+    "end": 0.72,
+    "id": "w1"
+  },
+  {
+    "text": "matris",
+    "start": 0.72,
+    "end": 1.08,
+    "id": "w2"
+  },
+  {
+    "text": "çarpımını",
+    "start": 1.08,
+    "end": 1.62,
+    "id": "w3"
+  },
+  {
+    "text": "gördük.",
+    "start": 1.62,
+    "end": 2.26,
+    "id": "w4"
+  },
+  {
+    "text": "Bugün",
+    "start": 2.47,
+    "end": 2.59,
+    "id": "w5"
+  },
+  {
+    "text": "matrislerle",
+    "start": 2.65,
+    "end": 3.33,
+    "id": "w6"
+  },
+  {
+    "text": "yapılan",
+    "start": 3.33,
+    "end": 3.75,
+    "id": "w7"
+  },
+  {
+    "text": "3",
+    "start": 3.8,
+    "end": 3.99,
+    "id": "w8"
+  },
+  {
+    "text": "temel",
+    "start": 4,
+    "end": 4.28,
+    "id": "w9"
+  },
+  {
+    "text": "işlem",
+    "start": 4.32,
+    "end": 4.66,
+    "id": "w10"
+  },
+  {
+    "text": "var.",
+    "start": 4.78,
+    "end": 5.08,
+    "id": "w11"
+  },
+  {
+    "text": "Birincisi",
+    "start": 5.37,
+    "end": 5.91,
+    "id": "w12"
+  },
+  {
+    "text": "devrik",
+    "start": 5.91,
+    "end": 6.41,
+    "id": "w13"
+  },
+  {
+    "text": "matris,",
+    "start": 6.41,
+    "end": 7.06,
+    "id": "w14"
+  },
+  {
+    "text": "transpos.",
+    "start": 7.06,
+    "end": 7.98,
+    "id": "w15"
+  },
+  {
+    "text": "Satırlar",
+    "start": 8.21,
+    "end": 8.51,
+    "id": "w16"
+  },
+  {
+    "text": "sütün",
+    "start": 8.61,
+    "end": 8.93,
+    "id": "w17"
+  },
+  {
+    "text": "olur,",
+    "start": 8.93,
+    "end": 9.36,
+    "id": "w18"
+  },
+  {
+    "text": "sütunlar",
+    "start": 9.36,
+    "end": 9.91,
+    "id": "w19"
+  },
+  {
+    "text": "satır.",
+    "start": 9.92,
+    "end": 10.6,
+    "id": "w20"
+  },
+  {
+    "text": "2",
+    "start": 10.81,
+    "end": 10.85,
+    "id": "w21"
+  },
+  {
+    "text": "yaşlık",
+    "start": 10.85,
+    "end": 11.34,
+    "id": "w22"
+  },
+  {
+    "text": "bir",
+    "start": 11.34,
+    "end": 11.59,
+    "id": "w23"
+  },
+  {
+    "text": "matris",
+    "start": 11.59,
+    "end": 12.08,
+    "id": "w24"
+  },
+  {
+    "text": "3'e",
+    "start": 12.08,
+    "end": 12.49,
+    "id": "w25"
+  },
+  {
+    "text": "2",
+    "start": 12.49,
+    "end": 12.68,
+    "id": "w26"
+  },
+  {
+    "text": "olur.",
+    "start": 12.68,
+    "end": 13.25,
+    "id": "w27"
+  },
+  {
+    "text": "Köşe",
+    "start": 13.25,
+    "end": 13.39,
+    "id": "w28"
+  },
+  {
+    "text": "geleni",
+    "start": 13.39,
+    "end": 13.83,
+    "id": "w29"
+  },
+  {
+    "text": "bir",
+    "start": 13.83,
+    "end": 14.05,
+    "id": "w30"
+  },
+  {
+    "text": "ayna",
+    "start": 14.05,
+    "end": 14.35,
+    "id": "w31"
+  },
+  {
+    "text": "gibi",
+    "start": 14.35,
+    "end": 14.65,
+    "id": "w32"
+  },
+  {
+    "text": "düşün,",
+    "start": 14.65,
+    "end": 15.2,
+    "id": "w33"
+  },
+  {
+    "text": "her",
+    "start": 15.2,
+    "end": 15.41,
+    "id": "w34"
+  },
+  {
+    "text": "sayı",
+    "start": 15.61,
+    "end": 15.67,
+    "id": "w35"
+  },
+  {
+    "text": "aynanın",
+    "start": 15.67,
+    "end": 16.12,
+    "id": "w36"
+  },
+  {
+    "text": "karşı",
+    "start": 16.12,
+    "end": 16.43,
+    "id": "w37"
+  },
+  {
+    "text": "tarafına",
+    "start": 16.47,
+    "end": 16.93,
+    "id": "w38"
+  },
+  {
+    "text": "geçer.",
+    "start": 16.99,
+    "end": 17.4,
+    "id": "w39"
+  },
+  {
+    "text": "İkincisi",
+    "start": 17.4,
+    "end": 17.91,
+    "id": "w40"
+  },
+  {
+    "text": "scalar",
+    "start": 18.01,
+    "end": 18.46,
+    "id": "w41"
+  },
+  {
+    "text": "ile",
+    "start": 18.46,
+    "end": 18.69,
+    "id": "w42"
+  },
+  {
+    "text": "çarpma,",
+    "start": 18.69,
+    "end": 19.31,
+    "id": "w43"
+  },
+  {
+    "text": "scalar",
+    "start": 19.34,
+    "end": 19.58,
+    "id": "w44"
+  },
+  {
+    "text": "multiplication.",
+    "start": 19.92,
+    "end": 21.01,
+    "id": "w45"
+  },
+  {
+    "text": "Matrisin",
+    "start": 21.31,
+    "end": 21.61,
+    "id": "w46"
+  },
+  {
+    "text": "her",
+    "start": 21.71,
+    "end": 21.9,
+    "id": "w47"
+  },
+  {
+    "text": "elemanı",
+    "start": 21.95,
+    "end": 22.47,
+    "id": "w48"
+  },
+  {
+    "text": "aynı",
+    "start": 22.47,
+    "end": 22.78,
+    "id": "w49"
+  },
+  {
+    "text": "sayıyla",
+    "start": 22.78,
+    "end": 23.2,
+    "id": "w50"
+  },
+  {
+    "text": "çarpılır.",
+    "start": 23.31,
+    "end": 24,
+    "id": "w51"
+  },
+  {
+    "text": "2",
+    "start": 24,
+    "end": 24.21,
+    "id": "w52"
+  },
+  {
+    "text": "ile",
+    "start": 24.21,
+    "end": 24.33,
+    "id": "w53"
+  },
+  {
+    "text": "çarparsan",
+    "start": 24.39,
+    "end": 24.94,
+    "id": "w54"
+  },
+  {
+    "text": "bütün",
+    "start": 24.94,
+    "end": 25.25,
+    "id": "w55"
+  },
+  {
+    "text": "sayılar",
+    "start": 25.25,
+    "end": 25.69,
+    "id": "w56"
+  },
+  {
+    "text": "2",
+    "start": 25.69,
+    "end": 25.88,
+    "id": "w57"
+  },
+  {
+    "text": "katına",
+    "start": 25.88,
+    "end": 26.26,
+    "id": "w58"
+  },
+  {
+    "text": "çıkar.",
+    "start": 26.52,
+    "end": 26.79,
+    "id": "w59"
+  },
+  {
+    "text": "Geometri",
+    "start": 26.95,
+    "end": 27.31,
+    "id": "w60"
+  },
+  {
+    "text": "de",
+    "start": 27.41,
+    "end": 27.56,
+    "id": "w61"
+  },
+  {
+    "text": "bu,",
+    "start": 27.56,
+    "end": 27.86,
+    "id": "w62"
+  },
+  {
+    "text": "düzleme",
+    "start": 27.86,
+    "end": 28.39,
+    "id": "w63"
+  },
+  {
+    "text": "her",
+    "start": 28.39,
+    "end": 28.62,
+    "id": "w64"
+  },
+  {
+    "text": "yöne",
+    "start": 28.62,
+    "end": 28.9,
+    "id": "w65"
+  },
+  {
+    "text": "aynı",
+    "start": 28.9,
+    "end": 29.21,
+    "id": "w66"
+  },
+  {
+    "text": "oranda",
+    "start": 29.32,
+    "end": 29.63,
+    "id": "w67"
+  },
+  {
+    "text": "büyütmek",
+    "start": 29.81,
+    "end": 30.29,
+    "id": "w68"
+  },
+  {
+    "text": "demek.",
+    "start": 30.29,
+    "end": 30.8,
+    "id": "w69"
+  },
+  {
+    "text": "Üçüncüsü",
+    "start": 30.8,
+    "end": 31.46,
+    "id": "w70"
+  },
+  {
+    "text": "matris",
+    "start": 31.46,
+    "end": 31.9,
+    "id": "w71"
+  },
+  {
+    "text": "çarpı",
+    "start": 31.98,
+    "end": 32.4,
+    "id": "w72"
+  },
+  {
+    "text": "vektör,",
+    "start": 32.4,
+    "end": 33.14,
+    "id": "w73"
+  },
+  {
+    "text": "matrix",
+    "start": 33.32,
+    "end": 33.56,
+    "id": "w74"
+  },
+  {
+    "text": "vektör",
+    "start": 33.56,
+    "end": 33.92,
+    "id": "w75"
+  },
+  {
+    "text": "product.",
+    "start": 34.01,
+    "end": 34.6,
+    "id": "w76"
+  },
+  {
+    "text": "Matrisin",
+    "start": 34.81,
+    "end": 35.11,
+    "id": "w77"
+  },
+  {
+    "text": "her",
+    "start": 35.21,
+    "end": 35.4,
+    "id": "w78"
+  },
+  {
+    "text": "satırı",
+    "start": 35.45,
+    "end": 35.89,
+    "id": "w79"
+  },
+  {
+    "text": "vektör",
+    "start": 35.89,
+    "end": 36.33,
+    "id": "w80"
+  },
+  {
+    "text": "ile",
+    "start": 36.34,
+    "end": 36.57,
+    "id": "w81"
+  },
+  {
+    "text": "nokta",
+    "start": 36.57,
+    "end": 36.94,
+    "id": "w82"
+  },
+  {
+    "text": "çarpımı",
+    "start": 36.95,
+    "end": 37.42,
+    "id": "w83"
+  },
+  {
+    "text": "yapar.",
+    "start": 37.61,
+    "end": 38.2,
+    "id": "w84"
+  },
+  {
+    "text": "Sonuç",
+    "start": 38.41,
+    "end": 38.52,
+    "id": "w85"
+  },
+  {
+    "text": "yeni",
+    "start": 38.59,
+    "end": 38.87,
+    "id": "w86"
+  },
+  {
+    "text": "bir",
+    "start": 38.87,
+    "end": 39.09,
+    "id": "w87"
+  },
+  {
+    "text": "vektör.",
+    "start": 39.09,
+    "end": 39.8,
+    "id": "w88"
+  },
+  {
+    "text": "Örnek,",
+    "start": 39.81,
+    "end": 40.57,
+    "id": "w89"
+  },
+  {
+    "text": "satırları",
+    "start": 40.57,
+    "end": 41.56,
+    "id": "w90"
+  },
+  {
+    "text": "2'ye",
+    "start": 41.56,
+    "end": 42.21,
+    "id": "w91"
+  },
+  {
+    "text": "1",
+    "start": 42.32,
+    "end": 42.59,
+    "id": "w92"
+  },
+  {
+    "text": "ve",
+    "start": 42.6,
+    "end": 42.63,
+    "id": "w93"
+  },
+  {
+    "text": "0'a",
+    "start": 42.81,
+    "end": 43.25,
+    "id": "w94"
+  },
+  {
+    "text": "1",
+    "start": 43.25,
+    "end": 43.53,
+    "id": "w95"
+  },
+  {
+    "text": "olan",
+    "start": 43.53,
+    "end": 43.84,
+    "id": "w96"
+  },
+  {
+    "text": "bir",
+    "start": 43.93,
+    "end": 44.19,
+    "id": "w97"
+  },
+  {
+    "text": "matris",
+    "start": 44.19,
+    "end": 44.79,
+    "id": "w98"
+  },
+  {
+    "text": "ve",
+    "start": 44.79,
+    "end": 45,
+    "id": "w99"
+  },
+  {
+    "text": "1'e",
+    "start": 45.19,
+    "end": 45.52,
+    "id": "w100"
+  },
+  {
+    "text": "2",
+    "start": 45.52,
+    "end": 45.72,
+    "id": "w101"
+  },
+  {
+    "text": "vektörü.",
+    "start": 45.9,
+    "end": 46.6,
+    "id": "w102"
+  },
+  {
+    "text": "İlk",
+    "start": 46.62,
+    "end": 46.93,
+    "id": "w103"
+  },
+  {
+    "text": "satır",
+    "start": 46.99,
+    "end": 47.59,
+    "id": "w104"
+  },
+  {
+    "text": "2",
+    "start": 47.59,
+    "end": 47.96,
+    "id": "w105"
+  },
+  {
+    "text": "artı",
+    "start": 47.99,
+    "end": 48.48,
+    "id": "w106"
+  },
+  {
+    "text": "2",
+    "start": 48.48,
+    "end": 48.7,
+    "id": "w107"
+  },
+  {
+    "text": "yani",
+    "start": 49.12,
+    "end": 49.37,
+    "id": "w108"
+  },
+  {
+    "text": "4.",
+    "start": 49.37,
+    "end": 49.8,
+    "id": "w109"
+  },
+  {
+    "text": "İkinci",
+    "start": 49.82,
+    "end": 50.52,
+    "id": "w110"
+  },
+  {
+    "text": "satır",
+    "start": 50.52,
+    "end": 51.1,
+    "id": "w111"
+  },
+  {
+    "text": "0",
+    "start": 51.13,
+    "end": 51.48,
+    "id": "w112"
+  },
+  {
+    "text": "artı",
+    "start": 51.48,
+    "end": 51.96,
+    "id": "w113"
+  },
+  {
+    "text": "2",
+    "start": 51.96,
+    "end": 52.32,
+    "id": "w114"
+  },
+  {
+    "text": "yani",
+    "start": 52.32,
+    "end": 52.63,
+    "id": "w115"
+  },
+  {
+    "text": "2.",
+    "start": 52.81,
+    "end": 53.2,
+    "id": "w116"
+  },
+  {
+    "text": "Sonuç",
+    "start": 53.41,
+    "end": 53.67,
+    "id": "w117"
+  },
+  {
+    "text": "4'e",
+    "start": 53.67,
+    "end": 54.13,
+    "id": "w118"
+  },
+  {
+    "text": "2",
+    "start": 54.13,
+    "end": 54.3,
+    "id": "w119"
+  },
+  {
+    "text": "yani",
+    "start": 54.41,
+    "end": 54.79,
+    "id": "w120"
+  },
+  {
+    "text": "matris",
+    "start": 54.79,
+    "end": 55.28,
+    "id": "w121"
+  },
+  {
+    "text": "vektörü",
+    "start": 55.28,
+    "end": 56.01,
+    "id": "w122"
+  },
+  {
+    "text": "alıp",
+    "start": 56.01,
+    "end": 56.32,
+    "id": "w123"
+  },
+  {
+    "text": "başka",
+    "start": 56.41,
+    "end": 56.82,
+    "id": "w124"
+  },
+  {
+    "text": "bir",
+    "start": 56.88,
+    "end": 57.15,
+    "id": "w125"
+  },
+  {
+    "text": "yere",
+    "start": 57.15,
+    "end": 57.53,
+    "id": "w126"
+  },
+  {
+    "text": "taşır.",
+    "start": 57.53,
+    "end": 58.4,
+    "id": "w127"
+  },
+  {
+    "text": "Matrisler",
+    "start": 58.61,
+    "end": 59.15,
+    "id": "w128"
+  },
+  {
+    "text": "videosundaki",
+    "start": 59.15,
+    "end": 60.14,
+    "id": "w129"
+  },
+  {
+    "text": "dönüşüm",
+    "start": 60.14,
+    "end": 60.72,
+    "id": "w130"
+  },
+  {
+    "text": "tam",
+    "start": 60.92,
+    "end": 60.97,
+    "id": "w131"
+  },
+  {
+    "text": "olarak",
+    "start": 60.97,
+    "end": 61.47,
+    "id": "w132"
+  },
+  {
+    "text": "buydu.",
+    "start": 61.47,
+    "end": 62.2,
+    "id": "w133"
+  },
+  {
+    "text": "Matris",
+    "start": 62.41,
+    "end": 62.68,
+    "id": "w134"
+  },
+  {
+    "text": "çarpı",
+    "start": 62.68,
+    "end": 63.08,
+    "id": "w135"
+  },
+  {
+    "text": "matris",
+    "start": 63.08,
+    "end": 63.56,
+    "id": "w136"
+  },
+  {
+    "text": "de",
+    "start": 63.56,
+    "end": 63.69,
+    "id": "w137"
+  },
+  {
+    "text": "aslında",
+    "start": 63.74,
+    "end": 64.18,
+    "id": "w138"
+  },
+  {
+    "text": "bunun",
+    "start": 64.18,
+    "end": 64.72,
+    "id": "w139"
+  },
+  {
+    "text": "tekrarı.",
+    "start": 64.72,
+    "end": 65.6,
+    "id": "w140"
+  },
+  {
+    "text": "İkinci",
+    "start": 65.6,
+    "end": 66.08,
+    "id": "w141"
+  },
+  {
+    "text": "matrisin",
+    "start": 66.08,
+    "end": 66.7,
+    "id": "w142"
+  },
+  {
+    "text": "her",
+    "start": 66.79,
+    "end": 66.96,
+    "id": "w143"
+  },
+  {
+    "text": "sütünü",
+    "start": 66.96,
+    "end": 67.44,
+    "id": "w144"
+  },
+  {
+    "text": "ayrı",
+    "start": 67.44,
+    "end": 67.76,
+    "id": "w145"
+  },
+  {
+    "text": "bir",
+    "start": 67.76,
+    "end": 68,
+    "id": "w146"
+  },
+  {
+    "text": "vektör",
+    "start": 68.12,
+    "end": 68.43,
+    "id": "w147"
+  },
+  {
+    "text": "gibi",
+    "start": 68.61,
+    "end": 68.72,
+    "id": "w148"
+  },
+  {
+    "text": "çarpılır.",
+    "start": 68.81,
+    "end": 69.8,
+    "id": "w149"
+  },
+  {
+    "text": "Kodda",
+    "start": 70.01,
+    "end": 71.2,
+    "id": "w150"
+  },
+  {
+    "text": "a",
+    "start": 71.2,
+    "end": 71.29,
+    "id": "w151"
+  },
+  {
+    "text": "nokta",
+    "start": 71.34,
+    "end": 71.9,
+    "id": "w152"
+  },
+  {
+    "text": "büyük",
+    "start": 72.32,
+    "end": 72.64,
+    "id": "w153"
+  },
+  {
+    "text": "t",
+    "start": 72.81,
+    "end": 72.85,
+    "id": "w154"
+  },
+  {
+    "text": "ile",
+    "start": 72.85,
+    "end": 73.26,
+    "id": "w155"
+  },
+  {
+    "text": "transpos,",
+    "start": 73.26,
+    "end": 74.6,
+    "id": "w156"
+  },
+  {
+    "text": "2",
+    "start": 74.6,
+    "end": 74.93,
+    "id": "w157"
+  },
+  {
+    "text": "çarpı",
+    "start": 74.93,
+    "end": 75.45,
+    "id": "w158"
+  },
+  {
+    "text": "a",
+    "start": 75.45,
+    "end": 75.53,
+    "id": "w159"
+  },
+  {
+    "text": "ile",
+    "start": 75.55,
+    "end": 75.72,
+    "id": "w160"
+  },
+  {
+    "text": "scalar",
+    "start": 75.88,
+    "end": 76.46,
+    "id": "w161"
+  },
+  {
+    "text": "çarpım,",
+    "start": 76.5,
+    "end": 77.2,
+    "id": "w162"
+  },
+  {
+    "text": "a",
+    "start": 77.2,
+    "end": 77.28,
+    "id": "w163"
+  },
+  {
+    "text": "et",
+    "start": 77.41,
+    "end": 77.48,
+    "id": "w164"
+  },
+  {
+    "text": "işareti",
+    "start": 77.48,
+    "end": 78.14,
+    "id": "w165"
+  },
+  {
+    "text": "x",
+    "start": 78.14,
+    "end": 78.23,
+    "id": "w166"
+  },
+  {
+    "text": "ile",
+    "start": 78.23,
+    "end": 78.49,
+    "id": "w167"
+  },
+  {
+    "text": "de",
+    "start": 78.51,
+    "end": 78.69,
+    "id": "w168"
+  },
+  {
+    "text": "matris",
+    "start": 78.74,
+    "end": 79.18,
+    "id": "w169"
+  },
+  {
+    "text": "çarpı",
+    "start": 79.26,
+    "end": 79.72,
+    "id": "w170"
+  },
+  {
+    "text": "vektörü",
+    "start": 79.73,
+    "end": 80.32,
+    "id": "w171"
+  },
+  {
+    "text": "yazabiliriz.",
+    "start": 80.41,
+    "end": 81.77,
+    "id": "w172"
+  },
+  {
+    "text": "Sırada",
+    "start": 81.8,
+    "end": 82.31,
+    "id": "w173"
+  },
+  {
+    "text": "Türeb",
+    "start": 82.31,
+    "end": 82.73,
+    "id": "w174"
+  },
+  {
+    "text": "ve",
+    "start": 82.73,
+    "end": 82.9,
+    "id": "w175"
+  },
+  {
+    "text": "Gradian",
+    "start": 82.9,
+    "end": 83.5,
+    "id": "w176"
+  },
+  {
+    "text": "var.",
+    "start": 83.5,
+    "end": 83.8,
+    "id": "w177"
+  }
+]

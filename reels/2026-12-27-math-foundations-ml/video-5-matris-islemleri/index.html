@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="tr" data-resolution="portrait">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=1080, height=1920" />
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+<style>
+/* Newsreader (SIL OFL 1.1), variable weight 200-800, opsz 6-72. Paste these rules into the style block of every HTML file that uses the font: lint needs the @font-face in the same file. Paths are project-relative (assets/fonts/). */
+/* latin-ext */
+@font-face {
+  font-family: 'Newsreader';
+  font-style: italic;
+  font-weight: 200 800;
+  font-display: swap;
+  src: url('assets/fonts/newsreader-italic-latin-ext.woff2') format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Newsreader';
+  font-style: italic;
+  font-weight: 200 800;
+  font-display: swap;
+  src: url('assets/fonts/newsreader-italic-latin.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Newsreader';
+  font-style: normal;
+  font-weight: 200 800;
+  font-display: swap;
+  src: url('assets/fonts/newsreader-normal-latin-ext.woff2') format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Newsreader';
+  font-style: normal;
+  font-weight: 200 800;
+  font-display: swap;
+  src: url('assets/fonts/newsreader-normal-latin.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html, body { width: 1080px; height: 1920px; overflow: hidden; background: #FBF8F1; }
+#root { position: relative; width: 100%; height: 100%; overflow: hidden;
+  --bg: #FBF8F1; --surface: #EFEAE0; --text: #141414; --muted: #6B6760; --accent: #2A3FBF; --accent2: #A86A0E;
+  background: var(--bg); color: var(--text); font-family: 'Newsreader', serif; font-optical-sizing: auto; }
+.mv { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; z-index: 1; }
+.lay { position: absolute; z-index: 5; }
+.ic { width: 100%; height: 100%; display: block; }
+.hd { left: 80px; top: 290px; width: 920px; text-align: center; }
+.hd .k { font-size: 36px; line-height: 1.15; color: var(--muted); font-weight: 450; margin-bottom: 6px; }
+.hd .k em { color: var(--accent); font-style: italic; font-weight: 500; }
+.hd .t { font-size: 60px; line-height: 1.15; font-weight: 560; white-space: nowrap; }
+#intro { left: 80px; top: 330px; width: 920px; text-align: center; }
+#intro .s { font-size: 36px; color: var(--muted); font-weight: 450; }
+#intro .n { font-size: 104px; font-weight: 600; line-height: 1.05; margin-top: 28px; }
+#intro .e { font-size: 64px; font-style: italic; color: var(--accent); font-weight: 450; margin-top: 4px; }
+.card { left: 110px; width: 860px; background: var(--surface); border-radius: 28px; padding: 30px 44px; }
+.code { font-size: 38px; line-height: 1.45; white-space: nowrap; }
+.code .c { color: var(--muted); }
+.code .r { color: var(--accent); font-weight: 600; }
+.code .x { color: var(--accent2); font-weight: 600; }
+.code .ln { display: block; border-radius: 10px; margin: 0 -10px; padding: 0 10px; }
+.code .ln b { font-weight: 400; display: inline-block; width: 300px; }
+.inf { width: 0.62em; height: 0.3em; display: inline-block; vertical-align: -0.02em; margin-left: 0.04em; }
+.hd sub { font-size: 0.8em; }
+.note { font-size: 36px; color: var(--accent2); margin-top: 10px; }
+.chips { left: 80px; top: 400px; width: 920px; display: flex; justify-content: center; gap: 28px; }
+.chip { display: flex; align-items: center; gap: 16px; background: var(--surface); border-radius: 999px;
+  padding: 16px 30px; font-size: 38px; font-weight: 500; white-space: nowrap; }
+.chip .i { width: 44px; height: 44px; color: var(--accent); flex: none; }
+#next { left: 80px; top: 840px; width: 920px; text-align: center; }
+#next .s { font-size: 36px; color: var(--muted); }
+#next .e2 { font-size: 60px; font-style: italic; color: var(--accent); font-weight: 450; }
+#next .n { font-size: 84px; font-weight: 600; line-height: 1.1; }
+#next .n em { font-size: 60px; font-style: italic; color: var(--accent); font-weight: 450; }
+.cap { position: absolute; left: 80px; width: 860px; bottom: 680px; text-align: center; z-index: 9; }
+.cap span { display: inline-block; font-size: 58px; font-weight: 560; line-height: 1.2; color: var(--text); }
+
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="84.5" data-width="1080" data-height="1920">
+<video id="m1" class="clip mv" src="assets/manim/S1Giris.mp4" muted playsinline data-start="0.00" data-duration="5.37" data-track-index="0"></video>
+<video id="m2" class="clip mv" src="assets/manim/S2Devrik.mp4" muted playsinline data-start="5.37" data-duration="12.03" data-track-index="0"></video>
+<video id="m3" class="clip mv" src="assets/manim/S3Skaler.mp4" muted playsinline data-start="17.40" data-duration="13.40" data-track-index="0"></video>
+<video id="m4" class="clip mv" src="assets/manim/S4MatVek.mp4" muted playsinline data-start="30.80" data-duration="31.61" data-track-index="0"></video>
+<video id="m5" class="clip mv" src="assets/manim/S5MatMat.mp4" muted playsinline data-start="62.41" data-duration="7.60" data-track-index="0"></video>
+<div id="intro" class="clip lay" data-start="0.00" data-duration="5.37" data-track-index="1"><div class="s">Math Foundations for Machine Learning</div><div class="n">5 · Matris işlemleri</div><div class="e">Matrix Operations</div></div>
+<div id="h2" class="clip lay hd" data-start="5.37" data-duration="12.03" data-track-index="1"><div class="k"><em>transpose</em></div><div class="t">devrik matris</div></div>
+<div id="h3" class="clip lay hd" data-start="17.40" data-duration="13.40" data-track-index="1"><div class="k"><em>scalar multiplication</em></div><div class="t">skalerle çarpma</div></div>
+<div id="h4" class="clip lay hd" data-start="30.80" data-duration="31.61" data-track-index="1"><div class="k"><em>matrix-vector product</em></div><div class="t">matris çarpı vektör</div></div>
+<div id="h5" class="clip lay hd" data-start="62.41" data-duration="7.60" data-track-index="1"><div class="k">aslında</div><div class="t">matris çarpı matris: sütun sütun</div></div>
+<div id="h6" class="clip lay hd" data-start="70.01" data-duration="14.49" data-track-index="1"><div class="k">kod · NumPy</div><div class="t">üç işlem, üç satır</div></div>
+<div id="card1" class="clip lay card" style="top:450px" data-start="70.05" data-duration="14.45" data-track-index="2"><div class="code"><span class="ln c">import numpy as np</span><span class="ln">A = np.array([[2, 1], [0, 1]])</span><span class="ln">x = np.array([1, 2])</span><span class="ln" id="c1a"><b>A.T</b><span class="c"># <span class="r">[[2 0] [1 1]]</span></span></span><span class="ln" id="c1b"><b>2 * A</b><span class="c"># <span class="r">[[4 2] [0 2]]</span></span></span><span class="ln" id="c1c"><b>A @ x</b><span class="c"># <span class="r">[4 2]</span></span></span></div></div>
+<div id="next" class="clip lay" style="top:900px" data-start="81.85" data-duration="2.65" data-track-index="2"><div class="s">sırada · 6</div><div class="n">Türev ve gradyan</div><div class="e2">Derivatives and Gradients</div></div>
+<div id="cap-01" class="clip cap" data-start="0.18" data-duration="2.29" data-track-index="3"><span>Matrisleri ve matris çarpımını gördük.</span></div>
+<div id="cap-02" class="clip cap" data-start="2.47" data-duration="2.90" data-track-index="3"><span>Bugün matrislerle yapılan 3 temel işlem var.</span></div>
+<div id="cap-03" class="clip cap" data-start="5.37" data-duration="2.84" data-track-index="3"><span>Birincisi devrik matris, transpose.</span></div>
+<div id="cap-04" class="clip cap" data-start="8.21" data-duration="2.60" data-track-index="3"><span>Satırlar sütun olur, sütunlar satır.</span></div>
+<div id="cap-05" class="clip cap" data-start="10.81" data-duration="2.44" data-track-index="3"><span>2&#x27;ye 3&#x27;lük bir matris 3&#x27;e 2 olur.</span></div>
+<div id="cap-06" class="clip cap" data-start="13.25" data-duration="4.15" data-track-index="3"><span>Köşegeni bir ayna gibi düşün: her sayı aynanın karşı tarafına geçer.</span></div>
+<div id="cap-07" class="clip cap" data-start="17.40" data-duration="3.91" data-track-index="3"><span>İkincisi skaler ile çarpma, scalar multiplication.</span></div>
+<div id="cap-08" class="clip cap" data-start="21.31" data-duration="2.69" data-track-index="3"><span>Matrisin her elemanı aynı sayıyla çarpılır.</span></div>
+<div id="cap-09" class="clip cap" data-start="24.00" data-duration="2.95" data-track-index="3"><span>2 ile çarparsan bütün sayılar 2 katına çıkar.</span></div>
+<div id="cap-10" class="clip cap" data-start="26.95" data-duration="3.85" data-track-index="3"><span>Geometride bu, düzlemi her yöne aynı oranda büyütmek demek.</span></div>
+<div id="cap-11" class="clip cap" data-start="30.80" data-duration="4.01" data-track-index="3"><span>Üçüncüsü matris çarpı vektör, matrix-vector product.</span></div>
+<div id="cap-12" class="clip cap" data-start="34.81" data-duration="3.60" data-track-index="3"><span>Matrisin her satırı vektör ile nokta çarpımı yapar.</span></div>
+<div id="cap-13" class="clip cap" data-start="38.41" data-duration="1.40" data-track-index="3"><span>Sonuç yeni bir vektör.</span></div>
+<div id="cap-14" class="clip cap" data-start="39.81" data-duration="6.81" data-track-index="3"><span>Örnek: satırları 2, 1 ve 0, 1 olan bir matris ve 1, 2 vektörü.</span></div>
+<div id="cap-15" class="clip cap" data-start="46.62" data-duration="3.20" data-track-index="3"><span>İlk satır: 2 artı 2, yani 4.</span></div>
+<div id="cap-16" class="clip cap" data-start="49.82" data-duration="3.59" data-track-index="3"><span>İkinci satır: 0 artı 2, yani 2.</span></div>
+<div id="cap-17" class="clip cap" data-start="53.41" data-duration="5.20" data-track-index="3"><span>Sonuç 4, 2. Yani matris vektörü alıp başka bir yere taşır.</span></div>
+<div id="cap-18" class="clip cap" data-start="58.61" data-duration="3.80" data-track-index="3"><span>Matrisler videosundaki dönüşüm tam olarak buydu.</span></div>
+<div id="cap-19" class="clip cap" data-start="62.41" data-duration="3.19" data-track-index="3"><span>Matris çarpı matris de aslında bunun tekrarı:</span></div>
+<div id="cap-20" class="clip cap" data-start="65.60" data-duration="4.41" data-track-index="3"><span>ikinci matrisin her sütunu ayrı bir vektör gibi çarpılır.</span></div>
+<div id="cap-21" class="clip cap" data-start="70.01" data-duration="4.59" data-track-index="3"><span>Kodda A.T ile transpose,</span></div>
+<div id="cap-22" class="clip cap" data-start="74.60" data-duration="2.60" data-track-index="3"><span>2 çarpı A ile skaler çarpım,</span></div>
+<div id="cap-23" class="clip cap" data-start="77.20" data-duration="4.60" data-track-index="3"><span>A @ x ile de matris çarpı vektörü yazabiliriz.</span></div>
+<div id="cap-24" class="clip cap" data-start="81.80" data-duration="2.70" data-track-index="3"><span>Sırada türev ve gradyan var.</span></div>
+<audio id="vo" src="assets/audio/voice.m4a" data-start="0" data-duration="83.99" data-track-index="8"></audio>
+</div>
+<script>
+window.__timelines = window.__timelines || {};
+const tl = gsap.timeline({ paused: true });
+tl.to("#intro", {opacity: 0, duration: 0.3}, 5.05);
+tl.fromTo("#h2", {opacity: 0, y: 14}, {opacity: 1, y: 0, duration: 0.4, ease: "power2.out"}, 5.42);
+tl.to("#h2", {opacity: 0, duration: 0.25}, 17.10);
+tl.fromTo("#h3", {opacity: 0, y: 14}, {opacity: 1, y: 0, duration: 0.4, ease: "power2.out"}, 17.45);
+tl.to("#h3", {opacity: 0, duration: 0.25}, 30.50);
+tl.fromTo("#h4", {opacity: 0, y: 14}, {opacity: 1, y: 0, duration: 0.4, ease: "power2.out"}, 30.85);
+tl.to("#h4", {opacity: 0, duration: 0.25}, 62.11);
+tl.fromTo("#h5", {opacity: 0, y: 14}, {opacity: 1, y: 0, duration: 0.4, ease: "power2.out"}, 62.46);
+tl.to("#h5", {opacity: 0, duration: 0.25}, 69.71);
+tl.fromTo("#h6", {opacity: 0, y: 14}, {opacity: 1, y: 0, duration: 0.4, ease: "power2.out"}, 70.06);
+tl.fromTo("#card1", {opacity: 0, y: 20}, {opacity: 1, y: 0, duration: 0.45, ease: "power2.out"}, 70.05);
+tl.fromTo("#c1a", {opacity: 0}, {opacity: 1, duration: 0.3}, 71.3);
+tl.fromTo("#c1b", {opacity: 0}, {opacity: 1, duration: 0.3}, 74.7);
+tl.fromTo("#c1c", {opacity: 0}, {opacity: 1, duration: 0.3}, 77.3);
+tl.fromTo("#c1c", {backgroundColor: "rgba(42,63,191,0)"}, {backgroundColor: "rgba(42,63,191,0.12)", duration: 0.5}, 79.4);
+tl.fromTo("#next", {opacity: 0, y: 18}, {opacity: 1, y: 0, duration: 0.45, ease: "power2.out"}, 81.9);
+window.__timelines["main"] = tl;
+</script>
+</body>
+</html>
