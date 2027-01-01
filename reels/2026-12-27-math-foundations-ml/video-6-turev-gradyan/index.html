@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="tr" data-resolution="portrait">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=1080, height=1920" />
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+<style>
+/* Newsreader (SIL OFL 1.1), variable weight 200-800, opsz 6-72. Paste these rules into the style block of every HTML file that uses the font: lint needs the @font-face in the same file. Paths are project-relative (assets/fonts/). */
+/* latin-ext */
+@font-face {
+  font-family: 'Newsreader';
+  font-style: italic;
+  font-weight: 200 800;
+  font-display: swap;
+  src: url('assets/fonts/newsreader-italic-latin-ext.woff2') format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Newsreader';
+  font-style: italic;
+  font-weight: 200 800;
+  font-display: swap;
+  src: url('assets/fonts/newsreader-italic-latin.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Newsreader';
+  font-style: normal;
+  font-weight: 200 800;
+  font-display: swap;
+  src: url('assets/fonts/newsreader-normal-latin-ext.woff2') format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Newsreader';
+  font-style: normal;
+  font-weight: 200 800;
+  font-display: swap;
+  src: url('assets/fonts/newsreader-normal-latin.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html, body { width: 1080px; height: 1920px; overflow: hidden; background: #FBF8F1; }
+#root { position: relative; width: 100%; height: 100%; overflow: hidden;
+  --bg: #FBF8F1; --surface: #EFEAE0; --text: #141414; --muted: #6B6760; --accent: #2A3FBF; --accent2: #A86A0E;
+  background: var(--bg); color: var(--text); font-family: 'Newsreader', serif; font-optical-sizing: auto; }
+.mv { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; z-index: 1; }
+.lay { position: absolute; z-index: 5; }
+.ic { width: 100%; height: 100%; display: block; }
+.hd { left: 80px; top: 290px; width: 920px; text-align: center; }
+.hd .k { font-size: 36px; line-height: 1.15; color: var(--muted); font-weight: 450; margin-bottom: 6px; }
+.hd .k em { color: var(--accent); font-style: italic; font-weight: 500; }
+.hd .t { font-size: 60px; line-height: 1.15; font-weight: 560; white-space: nowrap; }
+#intro { left: 80px; top: 330px; width: 920px; text-align: center; }
+#intro .s { font-size: 36px; color: var(--muted); font-weight: 450; }
+#intro .n { font-size: 104px; font-weight: 600; line-height: 1.05; margin-top: 28px; }
+#intro .e { font-size: 64px; font-style: italic; color: var(--accent); font-weight: 450; margin-top: 4px; }
+.card { left: 110px; width: 860px; background: var(--surface); border-radius: 28px; padding: 30px 44px; }
+.code { font-size: 38px; line-height: 1.45; white-space: nowrap; }
+.code .c { color: var(--muted); }
+.code .r { color: var(--accent); font-weight: 600; }
+.code .x { color: var(--accent2); font-weight: 600; }
+.code .ln { display: block; border-radius: 10px; margin: 0 -10px; padding: 0 10px; }
+.code .ln b { font-weight: 400; display: inline-block; width: 300px; }
+.inf { width: 0.62em; height: 0.3em; display: inline-block; vertical-align: -0.02em; margin-left: 0.04em; }
+.hd sub { font-size: 0.8em; }
+.note { font-size: 36px; color: var(--accent2); margin-top: 10px; }
+.chips { left: 80px; top: 400px; width: 920px; display: flex; justify-content: center; gap: 28px; }
+.chip { display: flex; align-items: center; gap: 16px; background: var(--surface); border-radius: 999px;
+  padding: 16px 30px; font-size: 38px; font-weight: 500; white-space: nowrap; }
+.chip .i { width: 44px; height: 44px; color: var(--accent); flex: none; }
+#next { left: 80px; top: 840px; width: 920px; text-align: center; }
+#next .s { font-size: 36px; color: var(--muted); }
+#next .e2 { font-size: 60px; font-style: italic; color: var(--accent); font-weight: 450; }
+#next .n { font-size: 84px; font-weight: 600; line-height: 1.1; }
+#next .n em { font-size: 60px; font-style: italic; color: var(--accent); font-weight: 450; }
+.cap { position: absolute; left: 80px; width: 860px; bottom: 680px; text-align: center; z-index: 9; }
+.cap span { display: inline-block; font-size: 58px; font-weight: 560; line-height: 1.2; color: var(--text); }
+
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="84.5" data-width="1080" data-height="1920">
+<video id="m1" class="clip mv" src="assets/manim/T1Giris.mp4" muted playsinline data-start="0.00" data-duration="4.55" data-track-index="0"></video>
+<video id="m2" class="clip mv" src="assets/manim/S2Turev.mp4" muted playsinline data-start="4.55" data-duration="12.61" data-track-index="0"></video>
+<video id="m3" class="clip mv" src="assets/manim/S3Kare.mp4" muted playsinline data-start="17.16" data-duration="10.90" data-track-index="0"></video>
+<video id="m4" class="clip mv" src="assets/manim/S4Isaret.mp4" muted playsinline data-start="28.06" data-duration="8.10" data-track-index="0"></video>
+<video id="m5" class="clip mv" src="assets/manim/T5Gradyan.mp4" muted playsinline data-start="36.16" data-duration="37.00" data-track-index="0"></video>
+<div id="intro" class="clip lay" data-start="0.00" data-duration="4.55" data-track-index="1"><div class="s">Math Foundations for Machine Learning</div><div class="n">6 · Türev ve gradyan</div><div class="e">Derivatives and Gradients</div></div>
+<div id="h2" class="clip lay hd" data-start="4.55" data-duration="12.61" data-track-index="1"><div class="k"><em>derivative</em></div><div class="t">türev</div></div>
+<div id="h3" class="clip lay hd" data-start="17.16" data-duration="10.90" data-track-index="1"><div class="k"><em>derivative</em></div><div class="t">örnek: x kare</div></div>
+<div id="h4" class="clip lay hd" data-start="28.06" data-duration="8.10" data-track-index="1"><div class="k"><em>derivative</em></div><div class="t">eğimin işareti</div></div>
+<div id="h5" class="clip lay hd" data-start="36.16" data-duration="8.00" data-track-index="1"><div class="k">iki değişken</div><div class="t">her değişken için ayrı türev</div></div>
+<div id="h6" class="clip lay hd" data-start="44.16" data-duration="21.94" data-track-index="1"><div class="k"><em>gradient</em></div><div class="t">gradyan</div></div>
+<div id="h7" class="clip lay hd" data-start="66.10" data-duration="7.00" data-track-index="1"><div class="k">makine öğrenmesi</div><div class="t">gradyanın tersine: yokuş aşağı</div></div>
+<div id="h8" class="clip lay hd" data-start="73.10" data-duration="11.40" data-track-index="1"><div class="k">kod · Python</div><div class="t">türevi yaklaşık bul</div></div>
+<div id="card1" class="clip lay card" style="top:470px" data-start="73.15" data-duration="11.35" data-track-index="2"><div class="code"><span class="ln">def f(x): return x**2</span><span class="ln" id="c1a">x, h = 3, 0.00001</span><span class="ln" id="c1b">(f(x + h) - f(x)) / h</span><span class="ln" id="c1c"><span class="c"># <span class="r">6.00001</span></span></span></div></div>
+<div id="next" class="clip lay" style="top:870px" data-start="81.25" data-duration="3.25" data-track-index="2"><div class="s">sırada · 7</div><div class="n">Gradient descent</div></div>
+<div id="cap-01" class="clip cap" data-start="0.06" data-duration="2.12" data-track-index="3"><span>Vektörleri ve matrisleri bitirdik.</span></div>
+<div id="cap-02" class="clip cap" data-start="2.18" data-duration="2.37" data-track-index="3"><span>Şimdi öğrenmenin matematiğine geçiyoruz:</span></div>
+<div id="cap-03" class="clip cap" data-start="4.55" data-duration="2.01" data-track-index="3"><span>türev, derivative.</span></div>
+<div id="cap-04" class="clip cap" data-start="6.56" data-duration="2.60" data-track-index="3"><span>Türev, bir şeyin ne kadar hızlı değiştiğini söyler.</span></div>
+<div id="cap-05" class="clip cap" data-start="9.16" data-duration="2.95" data-track-index="3"><span>Grafikte bu, eğrinin o noktadaki eğimi.</span></div>
+<div id="cap-06" class="clip cap" data-start="12.11" data-duration="3.33" data-track-index="3"><span>Eğriye o noktada değen çizgiye teğet denir.</span></div>
+<div id="cap-07" class="clip cap" data-start="15.44" data-duration="1.72" data-track-index="3"><span>Türev, teğetin eğimidir.</span></div>
+<div id="cap-08" class="clip cap" data-start="17.16" data-duration="3.63" data-track-index="3"><span>Örnek: f(x) eşittir x kare.</span></div>
+<div id="cap-09" class="clip cap" data-start="20.79" data-duration="1.33" data-track-index="3"><span>Türevi 2x.</span></div>
+<div id="cap-10" class="clip cap" data-start="22.12" data-duration="2.05" data-track-index="3"><span>x 3&#x27;teyken türev 6.</span></div>
+<div id="cap-11" class="clip cap" data-start="24.17" data-duration="3.89" data-track-index="3"><span>Yani x biraz artarsa, f yaklaşık 6 katı kadar artar.</span></div>
+<div id="cap-12" class="clip cap" data-start="28.06" data-duration="2.14" data-track-index="3"><span>Eğim pozitifse eğri yükseliyor,</span></div>
+<div id="cap-13" class="clip cap" data-start="30.20" data-duration="1.88" data-track-index="3"><span>negatifse alçalıyor.</span></div>
+<div id="cap-14" class="clip cap" data-start="32.08" data-duration="4.08" data-track-index="3"><span>Sıfırsa düz: orası bir dip ya da tepe noktası.</span></div>
+<div id="cap-15" class="clip cap" data-start="36.16" data-duration="2.04" data-track-index="3"><span>Peki birden fazla değişken varsa?</span></div>
+<div id="cap-16" class="clip cap" data-start="38.20" data-duration="2.82" data-track-index="3"><span>Mesela f hem x&#x27;e hem y&#x27;ye bağlıysa.</span></div>
+<div id="cap-17" class="clip cap" data-start="41.02" data-duration="3.14" data-track-index="3"><span>O zaman her değişken için ayrı türev alırız.</span></div>
+<div id="cap-18" class="clip cap" data-start="44.16" data-duration="4.94" data-track-index="3"><span>Bunları bir vektörde toplarsak gradyan, gradient elde ederiz.</span></div>
+<div id="cap-19" class="clip cap" data-start="49.10" data-duration="5.13" data-track-index="3"><span>Örnek: f eşittir x kare artı y kare.</span></div>
+<div id="cap-20" class="clip cap" data-start="54.23" data-duration="1.87" data-track-index="3"><span>Gradyan 2x, 2y.</span></div>
+<div id="cap-21" class="clip cap" data-start="56.10" data-duration="3.06" data-track-index="3"><span>1, 2 noktasında gradyan 2, 4.</span></div>
+<div id="cap-22" class="clip cap" data-start="59.16" data-duration="2.99" data-track-index="3"><span>Gradyan, yüzeyde en dik yokuş yukarı yönü gösterir.</span></div>
+<div id="cap-23" class="clip cap" data-start="62.15" data-duration="3.97" data-track-index="3"><span>Uzunluğu da yokuşun ne kadar dik olduğunu söyler.</span></div>
+<div id="cap-24" class="clip cap" data-start="66.12" data-duration="2.90" data-track-index="3"><span>Makine öğrenmesinde hatayı küçültmek istiyoruz.</span></div>
+<div id="cap-25" class="clip cap" data-start="69.02" data-duration="4.08" data-track-index="3"><span>O yüzden gradyanın tersine gideriz: yokuş aşağı.</span></div>
+<div id="cap-26" class="clip cap" data-start="73.10" data-duration="3.98" data-track-index="3"><span>Kodda küçük bir h kadar ilerle, farkı h&#x27;ye böl.</span></div>
+<div id="cap-27" class="clip cap" data-start="77.08" data-duration="1.98" data-track-index="3"><span>Türevi yaklaşık bulursun.</span></div>
+<div id="cap-28" class="clip cap" data-start="79.06" data-duration="5.44" data-track-index="3"><span>Sırada bunu adım adım yapan yöntem var: gradient descent.</span></div>
+<audio id="vo" src="assets/audio/voice.m4a" data-start="0" data-duration="84.05" data-track-index="8"></audio>
+</div>
+<script>
+window.__timelines = window.__timelines || {};
+const tl = gsap.timeline({ paused: true });
+tl.to("#intro", {opacity: 0, duration: 0.3}, 4.25);
+tl.fromTo("#h2", {opacity: 0, y: 14}, {opacity: 1, y: 0, duration: 0.4, ease: "power2.out"}, 4.60);
+tl.to("#h2", {opacity: 0, duration: 0.25}, 16.86);
+tl.fromTo("#h3", {opacity: 0, y: 14}, {opacity: 1, y: 0, duration: 0.4, ease: "power2.out"}, 17.21);
+tl.to("#h3", {opacity: 0, duration: 0.25}, 27.76);
+tl.fromTo("#h4", {opacity: 0, y: 14}, {opacity: 1, y: 0, duration: 0.4, ease: "power2.out"}, 28.11);
+tl.to("#h4", {opacity: 0, duration: 0.25}, 35.86);
+tl.fromTo("#h5", {opacity: 0, y: 14}, {opacity: 1, y: 0, duration: 0.4, ease: "power2.out"}, 36.21);
+tl.to("#h5", {opacity: 0, duration: 0.25}, 43.86);
+tl.fromTo("#h6", {opacity: 0, y: 14}, {opacity: 1, y: 0, duration: 0.4, ease: "power2.out"}, 44.21);
+tl.to("#h6", {opacity: 0, duration: 0.25}, 65.80);
+tl.fromTo("#h7", {opacity: 0, y: 14}, {opacity: 1, y: 0, duration: 0.4, ease: "power2.out"}, 66.15);
+tl.to("#h7", {opacity: 0, duration: 0.25}, 72.80);
+tl.fromTo("#h8", {opacity: 0, y: 14}, {opacity: 1, y: 0, duration: 0.4, ease: "power2.out"}, 73.15);
+tl.fromTo("#card1", {opacity: 0, y: 20}, {opacity: 1, y: 0, duration: 0.45, ease: "power2.out"}, 73.15);
+tl.fromTo("#c1a", {opacity: 0}, {opacity: 1, duration: 0.3}, 73.9);
+tl.fromTo("#c1b", {opacity: 0}, {opacity: 1, duration: 0.3}, 75.1);
+tl.fromTo("#c1c", {opacity: 0}, {opacity: 1, duration: 0.3}, 77.2);
+tl.fromTo("#c1c", {backgroundColor: "rgba(42,63,191,0)"}, {backgroundColor: "rgba(42,63,191,0.12)", duration: 0.5}, 78.0);
+tl.fromTo("#next", {opacity: 0, y: 18}, {opacity: 1, y: 0, duration: 0.45, ease: "power2.out"}, 81.3);
+window.__timelines["main"] = tl;
+</script>
+</body>
+</html>
