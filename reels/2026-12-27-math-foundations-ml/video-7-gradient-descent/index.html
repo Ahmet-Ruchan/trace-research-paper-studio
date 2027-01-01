@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="tr" data-resolution="portrait">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=1080, height=1920" />
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+<style>
+/* Newsreader (SIL OFL 1.1), variable weight 200-800, opsz 6-72. Paste these rules into the style block of every HTML file that uses the font: lint needs the @font-face in the same file. Paths are project-relative (assets/fonts/). */
+/* latin-ext */
+@font-face {
+  font-family: 'Newsreader';
+  font-style: italic;
+  font-weight: 200 800;
+  font-display: swap;
+  src: url('assets/fonts/newsreader-italic-latin-ext.woff2') format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Newsreader';
+  font-style: italic;
+  font-weight: 200 800;
+  font-display: swap;
+  src: url('assets/fonts/newsreader-italic-latin.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Newsreader';
+  font-style: normal;
+  font-weight: 200 800;
+  font-display: swap;
+  src: url('assets/fonts/newsreader-normal-latin-ext.woff2') format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Newsreader';
+  font-style: normal;
+  font-weight: 200 800;
+  font-display: swap;
+  src: url('assets/fonts/newsreader-normal-latin.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html, body { width: 1080px; height: 1920px; overflow: hidden; background: #FBF8F1; }
+#root { position: relative; width: 100%; height: 100%; overflow: hidden;
+  --bg: #FBF8F1; --surface: #EFEAE0; --text: #141414; --muted: #6B6760; --accent: #2A3FBF; --accent2: #A86A0E;
+  background: var(--bg); color: var(--text); font-family: 'Newsreader', serif; font-optical-sizing: auto; }
+.mv { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; z-index: 1; }
+.lay { position: absolute; z-index: 5; }
+.ic { width: 100%; height: 100%; display: block; }
+.hd { left: 80px; top: 290px; width: 920px; text-align: center; }
+.hd .k { font-size: 36px; line-height: 1.15; color: var(--muted); font-weight: 450; margin-bottom: 6px; }
+.hd .k em { color: var(--accent); font-style: italic; font-weight: 500; }
+.hd .t { font-size: 60px; line-height: 1.15; font-weight: 560; white-space: nowrap; }
+#intro { left: 80px; top: 330px; width: 920px; text-align: center; }
+#intro .s { font-size: 36px; color: var(--muted); font-weight: 450; }
+#intro .n { font-size: 104px; font-weight: 600; line-height: 1.05; margin-top: 28px; }
+#intro .e { font-size: 64px; font-style: italic; color: var(--accent); font-weight: 450; margin-top: 4px; }
+.card { left: 110px; width: 860px; background: var(--surface); border-radius: 28px; padding: 30px 44px; }
+.code { font-size: 50px; line-height: 1.45; white-space: nowrap; }
+.code .c { color: var(--muted); }
+.code .r { color: var(--accent); font-weight: 600; }
+.code .x { color: var(--accent2); font-weight: 600; }
+.code .ln { display: block; border-radius: 10px; margin: 0 -10px; padding: 0 10px; }
+.code .ln b { font-weight: 400; display: inline-block; width: 300px; }
+.inf { width: 0.62em; height: 0.3em; display: inline-block; vertical-align: -0.02em; margin-left: 0.04em; }
+.hd sub { font-size: 0.8em; }
+.note { font-size: 36px; color: var(--accent2); margin-top: 10px; }
+.chips { left: 80px; top: 400px; width: 920px; display: flex; justify-content: center; gap: 28px; }
+.chip { display: flex; align-items: center; gap: 16px; background: var(--surface); border-radius: 999px;
+  padding: 16px 30px; font-size: 38px; font-weight: 500; white-space: nowrap; }
+.chip .i { width: 44px; height: 44px; color: var(--accent); flex: none; }
+#next { left: 80px; top: 840px; width: 920px; text-align: center; }
+#next .s { font-size: 36px; color: var(--muted); }
+#next .e2 { font-size: 60px; font-style: italic; color: var(--accent); font-weight: 450; }
+#next .n { font-size: 84px; font-weight: 600; line-height: 1.1; }
+#next .n em { font-size: 60px; font-style: italic; color: var(--accent); font-weight: 450; }
+.cap { position: absolute; left: 80px; width: 860px; bottom: 680px; text-align: center; z-index: 9; }
+.cap span { display: inline-block; font-size: 58px; font-weight: 560; line-height: 1.2; color: var(--text); }
+
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="94.3" data-width="1080" data-height="1920">
+<video id="m1" class="clip mv" src="assets/manim/T1Dag.mp4" muted playsinline data-start="0.00" data-duration="34.25" data-track-index="0"></video>
+<video id="m2" class="clip mv" src="assets/manim/T2Ornek.mp4" muted playsinline data-start="34.25" data-duration="37.45" data-track-index="0"></video>
+<video id="m3" class="clip mv" src="assets/manim/T3Agirliklar.mp4" muted playsinline data-start="71.70" data-duration="8.75" data-track-index="0"></video>
+<video id="m4" class="clip mv" src="assets/manim/T4Kapanis.mp4" muted playsinline data-start="86.35" data-duration="7.95" data-track-index="0"></video>
+<div id="intro" class="clip lay" data-start="0.00" data-duration="6.72" data-track-index="1"><div class="s">Math Foundations for Machine Learning</div><div class="n">7 · Gradient descent</div><div class="e">Bir model nasıl öğrenir?</div></div>
+<div id="h2" class="clip lay hd" data-start="6.72" data-duration="11.13" data-track-index="1"><div class="k"><em>gradient descent</em></div><div class="t">yokuş aşağı, küçük adımlar</div></div>
+<div id="h3" class="clip lay hd" data-start="17.85" data-duration="3.45" data-track-index="1"><div class="k"><em>loss</em></div><div class="t">yükseklik = modelin hatası</div></div>
+<div id="h4" class="clip lay hd" data-start="21.30" data-duration="8.60" data-track-index="1"><div class="k"><em>gradient descent</em></div><div class="t">güncelleme formülü</div></div>
+<div id="h5" class="clip lay hd" data-start="29.90" data-duration="4.35" data-track-index="1"><div class="k"><em>learning rate</em></div><div class="t">öğrenme oranı</div></div>
+<div id="h6" class="clip lay hd" data-start="34.25" data-duration="19.80" data-track-index="1"><div class="k">örnek</div><div class="t">bir adım hesaplayalım</div></div>
+<div id="h7" class="clip lay hd" data-start="54.05" data-duration="9.55" data-track-index="1"><div class="k">aynı adımı tekrarla</div><div class="t">dibe yaklaştıkça küçülür</div></div>
+<div id="h8" class="clip lay hd" data-start="63.60" data-duration="8.10" data-track-index="1"><div class="k"><em>learning rate</em></div><div class="t">adım boyu önemli</div></div>
+<div id="h9" class="clip lay hd" data-start="71.70" data-duration="8.75" data-track-index="1"><div class="k">gerçek modeller</div><div class="t">milyonlarca ağırlık, aynı kural</div></div>
+<div id="h10" class="clip lay hd" data-start="80.45" data-duration="5.90" data-track-index="1"><div class="k">kod · Python</div><div class="t">tek satır</div></div>
+<div id="h11" class="clip lay hd" data-start="86.35" data-duration="7.95" data-track-index="1"><div class="k">Math Foundations for Machine Learning</div><div class="t">vektörden öğrenen modele</div></div>
+<div id="card1" class="clip lay card" style="top:500px" data-start="80.50" data-duration="5.85" data-track-index="2"><div class="code"><span class="ln">w, eta = 3.0, 0.1</span><span class="ln" id="c1a">grad = 2 * w</span><span class="ln" id="c1b">w -= eta * grad</span><span class="ln" id="c1c">print(w)&nbsp; <span class="c"># <span class="r">2.4</span></span></span></div></div>
+<div id="cap-01" class="clip cap" data-start="0.12" data-duration="1.24" data-track-index="3"><span>Geçen videoda gradyanın</span></div>
+<div id="cap-02" class="clip cap" data-start="1.36" data-duration="2.59" data-track-index="3"><span>en dik yokuş yukarı yönü gösterdiğini gördük.</span></div>
+<div id="cap-03" class="clip cap" data-start="3.95" data-duration="2.90" data-track-index="3"><span>Bugün tersine gidiyoruz: gradient descent.</span></div>
+<div id="cap-04" class="clip cap" data-start="6.85" data-duration="2.43" data-track-index="3"><span>Sisli bir dağdasın ve vadiye inmek istiyorsun.</span></div>
+<div id="cap-05" class="clip cap" data-start="9.28" data-duration="0.97" data-track-index="3"><span>Önünü göremiyorsun</span></div>
+<div id="cap-06" class="clip cap" data-start="10.25" data-duration="2.65" data-track-index="3"><span>ama ayağının altındaki eğimi hissediyorsun.</span></div>
+<div id="cap-07" class="clip cap" data-start="12.90" data-duration="2.90" data-track-index="3"><span>Yokuş aşağı küçük bir adım at, sonra tekrar bak.</span></div>
+<div id="cap-08" class="clip cap" data-start="15.80" data-duration="2.08" data-track-index="3"><span>Gradient descent tam olarak bunu yapar.</span></div>
+<div id="cap-09" class="clip cap" data-start="17.88" data-duration="3.46" data-track-index="3"><span>Buradaki yükseklik modelin hatası, yani loss.</span></div>
+<div id="cap-10" class="clip cap" data-start="21.34" data-duration="1.32" data-track-index="3"><span>Formül kısa:</span></div>
+<div id="cap-11" class="clip cap" data-start="22.66" data-duration="5.28" data-track-index="3"><span>yeni w, eşittir w eksi eta çarpı gradyan.</span></div>
+<div id="cap-12" class="clip cap" data-start="27.94" data-duration="1.96" data-track-index="3"><span>w modelin ağırlığı.</span></div>
+<div id="cap-13" class="clip cap" data-start="29.90" data-duration="4.38" data-track-index="3"><span>Eta ise adımın boyu: öğrenme oranı, learning rate.</span></div>
+<div id="cap-14" class="clip cap" data-start="34.28" data-duration="3.22" data-track-index="3"><span>Örnek: hata w kare olsun.</span></div>
+<div id="cap-15" class="clip cap" data-start="37.50" data-duration="4.05" data-track-index="3"><span>w 3&#x27;ten başlasın, eta 0,1 olsun.</span></div>
+<div id="cap-16" class="clip cap" data-start="41.55" data-duration="3.13" data-track-index="3"><span>Gradyan 2w, yani 6.</span></div>
+<div id="cap-17" class="clip cap" data-start="44.68" data-duration="5.72" data-track-index="3"><span>Yeni w: 3 eksi 0,6, yani 2,4.</span></div>
+<div id="cap-18" class="clip cap" data-start="50.40" data-duration="3.70" data-track-index="3"><span>Hata 9&#x27;dan 5,76&#x27;ya indi.</span></div>
+<div id="cap-19" class="clip cap" data-start="54.10" data-duration="1.60" data-track-index="3"><span>Aynı adımı tekrarla:</span></div>
+<div id="cap-20" class="clip cap" data-start="55.70" data-duration="3.32" data-track-index="3"><span>1,92, sonra 1,54.</span></div>
+<div id="cap-21" class="clip cap" data-start="59.02" data-duration="2.56" data-track-index="3"><span>Dibe yaklaştıkça eğim azalır,</span></div>
+<div id="cap-22" class="clip cap" data-start="61.58" data-duration="2.07" data-track-index="3"><span>adımlar da kendiliğinden küçülür.</span></div>
+<div id="cap-23" class="clip cap" data-start="63.65" data-duration="3.75" data-track-index="3"><span>Learning rate çok küçükse öğrenme çok yavaş ilerler.</span></div>
+<div id="cap-24" class="clip cap" data-start="67.40" data-duration="4.32" data-track-index="3"><span>Çok büyükse dibi atlar, her adımda daha da uzaklaşırsın.</span></div>
+<div id="cap-25" class="clip cap" data-start="71.72" data-duration="3.60" data-track-index="3"><span>Gerçek modellerde bir değil, milyonlarca ağırlık var.</span></div>
+<div id="cap-26" class="clip cap" data-start="75.32" data-duration="1.98" data-track-index="3"><span>Ama kural aynı:</span></div>
+<div id="cap-27" class="clip cap" data-start="77.30" data-duration="3.15" data-track-index="3"><span>hepsi her adımda gradyanın tersine güncellenir.</span></div>
+<div id="cap-28" class="clip cap" data-start="80.45" data-duration="1.95" data-track-index="3"><span>Kodda tek satır:</span></div>
+<div id="cap-29" class="clip cap" data-start="82.40" data-duration="3.96" data-track-index="3"><span>w eksi eşittir eta çarpı gradyan.</span></div>
+<div id="cap-30" class="clip cap" data-start="86.36" data-duration="3.59" data-track-index="3"><span>Vektörlerle başladık, bir modelin nasıl öğrendiğine geldik.</span></div>
+<div id="cap-31" class="clip cap" data-start="89.95" data-duration="2.00" data-track-index="3"><span>Serinin tamamı profilde.</span></div>
+<div id="cap-32" class="clip cap" data-start="91.95" data-duration="2.35" data-track-index="3"><span>Ve devam edeceğiz.</span></div>
+<audio id="vo" src="assets/audio/voice.m4a" data-start="0" data-duration="93.78" data-track-index="8"></audio>
+</div>
+<script>
+window.__timelines = window.__timelines || {};
+const tl = gsap.timeline({ paused: true });
+tl.to("#intro", {opacity: 0, duration: 0.3}, 6.42);
+tl.fromTo("#h2", {opacity: 0, y: 14}, {opacity: 1, y: 0, duration: 0.4, ease: "power2.out"}, 6.77);
+tl.to("#h2", {opacity: 0, duration: 0.25}, 17.55);
+tl.fromTo("#h3", {opacity: 0, y: 14}, {opacity: 1, y: 0, duration: 0.4, ease: "power2.out"}, 17.90);
+tl.to("#h3", {opacity: 0, duration: 0.25}, 21.00);
+tl.fromTo("#h4", {opacity: 0, y: 14}, {opacity: 1, y: 0, duration: 0.4, ease: "power2.out"}, 21.35);
+tl.to("#h4", {opacity: 0, duration: 0.25}, 29.60);
+tl.fromTo("#h5", {opacity: 0, y: 14}, {opacity: 1, y: 0, duration: 0.4, ease: "power2.out"}, 29.95);
+tl.to("#h5", {opacity: 0, duration: 0.25}, 33.95);
+tl.fromTo("#h6", {opacity: 0, y: 14}, {opacity: 1, y: 0, duration: 0.4, ease: "power2.out"}, 34.30);
+tl.to("#h6", {opacity: 0, duration: 0.25}, 53.75);
+tl.fromTo("#h7", {opacity: 0, y: 14}, {opacity: 1, y: 0, duration: 0.4, ease: "power2.out"}, 54.10);
+tl.to("#h7", {opacity: 0, duration: 0.25}, 63.30);
+tl.fromTo("#h8", {opacity: 0, y: 14}, {opacity: 1, y: 0, duration: 0.4, ease: "power2.out"}, 63.65);
+tl.to("#h8", {opacity: 0, duration: 0.25}, 71.40);
+tl.fromTo("#h9", {opacity: 0, y: 14}, {opacity: 1, y: 0, duration: 0.4, ease: "power2.out"}, 71.75);
+tl.to("#h9", {opacity: 0, duration: 0.25}, 80.15);
+tl.fromTo("#h10", {opacity: 0, y: 14}, {opacity: 1, y: 0, duration: 0.4, ease: "power2.out"}, 80.50);
+tl.to("#h10", {opacity: 0, duration: 0.25}, 86.05);
+tl.fromTo("#h11", {opacity: 0, y: 14}, {opacity: 1, y: 0, duration: 0.4, ease: "power2.out"}, 86.40);
+tl.fromTo("#card1", {opacity: 0, y: 20}, {opacity: 1, y: 0, duration: 0.45, ease: "power2.out"}, 80.5);
+tl.fromTo("#c1a", {opacity: 0}, {opacity: 1, duration: 0.3}, 81.3);
+tl.fromTo("#c1b", {opacity: 0}, {opacity: 1, duration: 0.3}, 82.4);
+tl.fromTo("#c1b", {backgroundColor: "rgba(42,63,191,0)"}, {backgroundColor: "rgba(42,63,191,0.12)", duration: 0.5}, 83.1);
+tl.fromTo("#c1c", {opacity: 0}, {opacity: 1, duration: 0.3}, 84.8);
+tl.to("#card1", {opacity: 0, duration: 0.25}, 86.05);
+window.__timelines["main"] = tl;
+</script>
+</body>
+</html>

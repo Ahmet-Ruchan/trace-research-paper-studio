@@ -1,0 +1,52 @@
+<!doctype html><html lang="tr"><head><meta charset="utf-8"><style>/* Newsreader (SIL OFL 1.1), variable weight 200-800, opsz 6-72. Paste these rules into the style block of every HTML file that uses the font: lint needs the @font-face in the same file. Paths are project-relative (assets/fonts/). */
+/* latin-ext */
+@font-face {
+  font-family: 'Newsreader';
+  font-style: italic;
+  font-weight: 200 800;
+  font-display: swap;
+  src: url('../assets/fonts/newsreader-italic-latin-ext.woff2') format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Newsreader';
+  font-style: italic;
+  font-weight: 200 800;
+  font-display: swap;
+  src: url('../assets/fonts/newsreader-italic-latin.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Newsreader';
+  font-style: normal;
+  font-weight: 200 800;
+  font-display: swap;
+  src: url('../assets/fonts/newsreader-normal-latin-ext.woff2') format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Newsreader';
+  font-style: normal;
+  font-weight: 200 800;
+  font-display: swap;
+  src: url('../assets/fonts/newsreader-normal-latin.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+body{margin:0;padding:56px 60px;width:1480px;background:#FBF8F1;color:#141414;font-family:'Newsreader',serif}
+h1{font-size:54px;font-weight:500;margin:0} .sub{font-size:26px;color:#6B6760;margin:8px 0 30px}
+.sw{display:inline-flex;gap:8px;vertical-align:middle;margin-left:14px} .sw i{width:26px;height:26px;border-radius:6px;display:block;border:1px solid #ccc}
+.g{display:grid;grid-template-columns:repeat(4,1fr);gap:34px 30px}
+.ph{position:relative;width:300px;height:533px;border:1px solid #DDD6C8;overflow:hidden} .ph img{width:100%;height:100%;display:block}
+.sz{position:absolute;left:18.1px;width:263.9px;top:74.7px;height:271.8px;border:1.5px dashed #A86A0E;box-sizing:border-box}
+.cell{display:flex;flex-direction:column;gap:8px} .m{font-size:25px} .m span{color:#6B6760;font-size:21px;margin-left:6px} .d{font-size:20px;color:#444;width:320px;line-height:1.3}
+.n{margin-top:34px;font-size:22px;color:#444;line-height:1.45}
+</style></head><body>
+<h1>Math Foundations for ML · 7 · Gradient descent — storyboard</h1>
+<div class="sub">94,3 sn · 1080×1920 · Newsreader · Kâğıt &amp; ultramarin<span class="sw"><i style="background:#FBF8F1"></i><i style="background:#EFEAE0"></i><i style="background:#141414"></i><i style="background:#6B6760"></i><i style="background:#2A3FBF"></i><i style="background:#A86A0E"></i></span> · kesikli çizgi = Instagram güvenli alanı · 3D</div>
+<div class="g"><div class="cell"><div class="ph"><img src="frame-01-at-3s.png"><i class="sz"></i></div><div class="m"><b>1 · Giriş</b> <span>0:00–0:07</span></div><div class="d">“7 · Gradient descent · Bir model nasıl öğrenir?”; yokuş yukarı ok tersine döner.</div></div><div class="cell"><div class="ph"><img src="frame-03-at-8.3s.png"><i class="sz"></i></div><div class="m"><b>2 · Sisli dağ</b> <span>0:07–0:10</span></div><div class="d">3D dağ ve vadi; dipte bayrak. “Önünü göremiyorsun” denince sis iner.</div></div><div class="cell"><div class="ph"><img src="frame-04-at-12.2s.png"><i class="sz"></i></div><div class="m"><b>3 · Ayağının altındaki eğim</b> <span>0:10–0:13</span></div><div class="d">Kamera yaklaşır; figürün altında eğim diski ve yokuş aşağı ok.</div></div><div class="cell"><div class="ph"><img src="frame-05-at-16.9s.png"><i class="sz"></i></div><div class="m"><b>4 · Küçük adımlar</b> <span>0:13–0:18</span></div><div class="d">Adım at, tekrar bak; sisin içinde iz bırakarak iner (adımlar gerçek gradyandan hesaplandı).</div></div><div class="cell"><div class="ph"><img src="frame-06-at-20s.png"><i class="sz"></i></div><div class="m"><b>5 · Yükseklik = loss</b> <span>0:18–0:21</span></div><div class="d">Sis kalkar; yükseklik ekseni “hata · loss”, figürün seviyesi işaretli.</div></div><div class="cell"><div class="ph"><img src="frame-07-at-32.6s.png"><i class="sz"></i></div><div class="m"><b>6 · Formül ve learning rate</b> <span>0:21–0:34</span></div><div class="d">yeni w = w − η · ∇L parça parça; η okun boyunu değiştirir.</div></div><div class="cell"><div class="ph"><img src="frame-08-at-44.2s.png"><i class="sz"></i></div><div class="m"><b>7 · Örnek: gradyan</b> <span>0:34–0:45</span></div><div class="d">L = w², w = 3, η = 0,1; ∇L = 2w = 6.</div></div><div class="cell"><div class="ph"><img src="frame-09-at-52.9s.png"><i class="sz"></i></div><div class="m"><b>8 · Örnek: bir adım</b> <span>0:45–0:54</span></div><div class="d">3 − 0,1 × 6 = 2,4; hata 9 → 5,76.</div></div><div class="cell"><div class="ph"><img src="frame-10-at-57.9s.png"><i class="sz"></i></div><div class="m"><b>9 · Tekrarla</b> <span>0:54–1:04</span></div><div class="d">2,4 → 1,92 → 1,54; oklar kendiliğinden kısalır.</div></div><div class="cell"><div class="ph"><img src="frame-12-at-71.2s.png"><i class="sz"></i></div><div class="m"><b>10 · Çok küçük / çok büyük η</b> <span>1:04–1:12</span></div><div class="d">η = 0,01 neredeyse yerinde sayar; η = 1,1 dibi atlayıp uzaklaşır.</div></div><div class="cell"><div class="ph"><img src="frame-13-at-79.5s.png"><i class="sz"></i></div><div class="m"><b>11 · Milyonlarca ağırlık</b> <span>1:12–1:20</span></div><div class="d">Tek ağırlıktan nokta bulutuna; her adımda hepsi birlikte güncellenir.</div></div><div class="cell"><div class="ph"><img src="frame-15-at-92s.png"><i class="sz"></i></div><div class="m"><b>12 · Kod + kapanış</b> <span>1:20–1:34</span></div><div class="d">w -= eta * grad; yedi sembol vadiye inen yolda. “Ve devam edeceğiz.”</div></div></div>
+<div class="n">Ses: uzun duraklamalar kısaltıldı (105,4 → 93,8 sn), −3,1 dB, filtre yok, müzik yok.</div>
+</body></html>
