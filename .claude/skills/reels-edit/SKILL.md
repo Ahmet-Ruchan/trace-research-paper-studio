@@ -82,11 +82,21 @@ cp -r ../.claude/skills/reels-edit/assets/fonts <YYYY-MM-DD-konu>/assets/fonts
   Newsreader değişken font: `font-weight: 200–800`, `font-optical-sizing: auto` (büyük
   başlıklarda opsz otomatik display kesimine geçer).
 - Format: **1080×1920, 9:16, 30 fps**, H.264 MP4. Kullanıcı videosu dikey değilse sor.
-- **Güvenli alan (Instagram arayüzü, HyperFrames `check` ölçüsü):** yazı ve önemli grafik
-  y **269–1248 px**, x 65–1015 px bandında kalır (üst %14, alt %35, yanlar %6). Sağdaki butonlar
-  için metni x ≤ 940'ta bitir. `npx hyperframes check` çıktısında "Instagram Reels" uyarısı
-  kalmamalı (TikTok/YouTube uyarıları bu kanal için önemsiz). Pratik düzen: grafikler
-  y 280–1080, altyazı altı 1240 (`bottom: 680px`).
+- **Yerleşim: bütün ekrana yayıl (kullanıcı kuralı, 2027-01-01).** Kullanıcı Math serisinin ilk
+  7 videosunda alt tarafın boş kaldığını, her şeyin yukarı sıkıştığını söyledi. Bundan sonra:
+  - Kompozisyon 1080×1920'nin tamamına göre kurulur ve **dikeyde ortalanır**; ekranın alt yarısı
+    boş bırakılmaz. Ana görsel büyük olur ve ekranın ortasında durur.
+  - Başlangıç ölçüleri: başlık y ≈ 200–340, ana görsel y ≈ 380–1280 (merkez ≈ 850), altyazı
+    alt kenarı y ≈ 1500 (`bottom: 420px`). Yazı ve önemli öğeler y **200–1500**, x 65–1015.
+  - 3D sahneler, yüzeyler ve arka plan grafikleri kenarlara kadar uzayabilir (tam ekran, y 0–1920);
+    yalnızca okunması gereken şeyler bandın içinde kalır.
+  - Instagram arayüzü: en altta (y > ~1540) kullanıcı adı/açıklama, sağ altta (y > ~1000, x > ~940)
+    butonlar var. Oraya yazı koyma; görselin kendisi geçebilir.
+  - Öğeler birbirine yapışmaz: başlık, görsel ve altyazı arasında en az 40 px boşluk. Boşluk
+    kalıyorsa görseli büyüt, yeni yazı ekleme.
+  - `npx hyperframes check` eski dar banda (y 269–1248) göre "Instagram Reels" `safe_zone` uyarısı
+    verir; bu düzende beklenir, diğer hatalar 0 olmalı. Storyboard'daki kesikli çizgi de yeni
+    bandı gösterir (y 200–1500).
 - Kullanıcı footage'ını `--keep-original` olmadan init ile ya da `assets/`a koyarak ekle;
   footage'ı yeniden renklendiren hiçbir dönüştürme yapma.
 - Ham footage, render'lar ve `.hyperframes/` git'e girmez (`reels/.gitignore`).
@@ -105,7 +115,7 @@ cp -r ../.claude/skills/reels-edit/assets/fonts <YYYY-MM-DD-konu>/assets/fonts
   renk `--text` (koyu), kutu/bant yok (`display: inline-block`). Kullanıcı sarı kutulu altyazıyı
   denedi ve bu sade hâli daha güzel buldu; renk değiştirme. Görüntü üstünde gerekirse metnin
   boyutunda %30–40 scrim. Blend modu kullanma.
-- Konum: `bottom: 680px` (alt kenar y≈1240), `left: 80px; width: 860px`, güvenli alanın içinde, yüzün üstüne asla gelmez.
+- Konum: `bottom: 420px` (alt kenar y≈1500), `left: 80px; width: 860px`, güvenli alanın içinde (§4 yerleşim), yüzün üstüne asla gelmez.
 - Ekranda o an büyük bir başlık/grafik metni varsa ve aynı şeyi söylüyorsa altyazıyla
   çakıştırma; altyazıyı kısa süre kaldırmak yerine grafiği konumlandır.
 
@@ -132,7 +142,7 @@ Matematik/ML konularında ekran sadece yazı olmaz: koordinat düzlemleri, x-y-z
 
 - Sahne ayarı (dikey): `config.pixel_width, config.pixel_height = 1080, 1920`, `config.frame_width, config.frame_height = 9, 16` (1 birim = 120 px), `config.background_color` = paletin `--bg`'si. Renkler palet token'larından.
 - Yazı: yalnızca `Text(..., font="Newsreader")` / `MarkupText`. **`MathTex`/`Tex` kullanma** (LaTeX fontu Newsreader değil). Matris için `Matrix(..., element_to_mobject=lambda x: Text(str(x), font="Newsreader"))`.
-- Güvenli bant: içerik y +5,6 … −1,0 birim (piksel 280–1080), x ±3,9 birim. Altyazı HyperFrames'te, Manim'de değil.
+- Yerleşim (§4): ana içerik y +4,8 … −2,7 birim (piksel 380–1280), x ±3,9 birim; ekranın ortasında, büyük. Altyazı HyperFrames'te, Manim'de değil.
 - Render: `manim -qh --fps 30 sahne.py Sinif` → mp4 (opak, zemin = palet bg). Hızlı bakış: `-ql -s` (son kare PNG).
 - HyperFrames'e: `<video class="clip" src="assets/manim/X.mp4" muted playsinline data-start=… data-duration=…>` (süre = mp4 süresi). Video oynatma/seek kodu yazma; framework kare kare seek eder (test edildi).
 - Animasyon zamanlaması sese göre: transkriptteki kelime zamanlarından `self.wait()` / `run_time` hesapla; her konuşma cümlesine bir Manim sahnesi.
@@ -228,5 +238,6 @@ Kullanıcı yatay YouTube videosu istediğinde (ilk örnek: 8–9 dk, `youtube/<
 - [ ] Footage'a hiçbir filtre/treatment/grade uygulanmadı
 - [ ] §2 yasak listesinden hiçbir şey yok; metin kullanıcının sözlerinden
 - [ ] Altyazı tüm konuşmayı kapsıyor, senkron, güvenli alanda, yüzün üstünde değil
+- [ ] Ekranın tamamı kullanıldı: içerik dikeyde ortalı, alt yarı boş değil, hiçbir şey yukarı sıkışmamış
 - [ ] Palet log'a yazıldı, önceki 2 videodan farklı
 - [ ] Storyboard ve kapak kullanıcı tarafından onaylandı

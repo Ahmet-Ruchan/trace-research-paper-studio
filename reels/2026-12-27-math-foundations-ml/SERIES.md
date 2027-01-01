@@ -7,6 +7,7 @@
 - Altyazı: sade cümle, her videoda (Reels kuralı).
 - Görseller: Manim (2D düzlem, 3D x-y-z eksenleri, oklar, matrisler); yazı yalnızca destek.
 - 3D (video 6'dan itibaren, kullanıcı isteği): yüzeyler ve kamera hareketi three.js ile (`video-6-turev-gradyan/three/scene.html` + `render.cjs`; `THREE_DIR=<node_modules/three/build> node three/render.cjs çıktı.mp4 t0 t1`). 2D grafik ve denklemler Manim.
+- Yerleşim (video 8'den itibaren, kullanıcı isteği): bütün ekrana yayıl, içerik dikeyde ortalı, alt taraf boş kalmaz. Ölçüler: reels-edit skill §4. Video 1–7'nin `build.py` / `scene.html` yerleşimi (grafik y 400–1090, altyazı `bottom: 680px`) şablon alınırken buna göre büyütülür.
 - Gruplama (kurs konuları 1–14):
   | Video | Konular |
   |---|---|
