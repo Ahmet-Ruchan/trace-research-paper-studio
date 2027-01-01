@@ -17,6 +17,8 @@ const eslintConfig = defineConfig([
     "src/generated/**",
     "plugins/**/scripts/generated/**",
     "plugins/**/assets/viewer.html",
+    // Video üretim projeleri (HyperFrames, three.js, Manim); uygulamanın parçası değil.
+    "reels/**",
   ]),
   {
     /**
